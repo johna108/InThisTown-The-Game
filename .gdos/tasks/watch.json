@@ -1,0 +1,14 @@
+{
+  "id": "watch",
+  "title": "Check Night Watch branch coverage",
+  "scope": [
+    "stories/curfew",
+    "tests/test_story.gd"
+  ],
+  "deps": [],
+  "state": "open",
+  "owner": "",
+  "progress": "",
+  "outputs": [],
+  "acceptance": "Prove both beam outcomes, archive keys and score lifecycle. Check narrator2 and witness voice mapping."
+}

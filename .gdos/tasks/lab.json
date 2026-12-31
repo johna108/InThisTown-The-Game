@@ -1,0 +1,15 @@
+{
+  "id": "lab",
+  "title": "Observe new player on BRIEF route",
+  "scope": [
+    "shared/scripts/player.gd",
+    "scenes/Player.tscn",
+    "BRIEF.md"
+  ],
+  "deps": [],
+  "state": "open",
+  "owner": "",
+  "progress": "",
+  "outputs": [],
+  "acceptance": "Record repeated runs, jump timing and camera occlusion with human evidence. Preserve exported tuning."
+}

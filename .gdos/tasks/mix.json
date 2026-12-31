@@ -1,0 +1,19 @@
+{
+  "id": "mix",
+  "title": "Run desktop mix and replay checks",
+  "scope": [
+    "shared/audio",
+    "tests/test_mix.gd",
+    "tests/test_story_mix.gd"
+  ],
+  "deps": [
+    "watch",
+    "lost",
+    "recordings"
+  ],
+  "state": "open",
+  "owner": "",
+  "progress": "",
+  "outputs": [],
+  "acceptance": "Record audible dialogue, volume, mute, score restart and exit for all four stories."
+}

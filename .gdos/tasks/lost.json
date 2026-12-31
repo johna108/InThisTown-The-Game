@@ -1,0 +1,14 @@
+{
+  "id": "lost",
+  "title": "Audit Lost Property branches",
+  "scope": [
+    "stories/lost_property",
+    "tests/test_lost.gd"
+  ],
+  "deps": [],
+  "state": "open",
+  "owner": "",
+  "progress": "",
+  "outputs": [],
+  "acceptance": "Document both endings, optional whistle use, failures, speaker continuity and restart."
+}

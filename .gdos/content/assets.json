@@ -1,0 +1,1500 @@
+[
+  {
+    "id": "asset.music.inthistown.numbers",
+    "name": "inthistown_numbers",
+    "kind": "asset",
+    "file": "file.audio.inthistown.numbers.mp3",
+    "origin": "Supplied Numbers by Temporex",
+    "purpose": "Default episode soundtrack",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.architecture.basil",
+    "name": "Basil",
+    "kind": "asset",
+    "file": "file.shared.assets.architecture.basil.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Old Town building, interior or door",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.oldtown.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.architecture.cardinal",
+    "name": "Cardinal",
+    "kind": "asset",
+    "file": "file.shared.assets.architecture.cardinal.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Old Town building, interior or door",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.oldtown.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.architecture.grocer",
+    "name": "Grocer",
+    "kind": "asset",
+    "file": "file.shared.assets.architecture.grocer.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Old Town building, interior or door",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.oldtown.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.architecture.juniper",
+    "name": "Juniper",
+    "kind": "asset",
+    "file": "file.shared.assets.architecture.juniper.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Old Town building, interior or door",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.oldtown.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.architecture.mariner",
+    "name": "Mariner",
+    "kind": "asset",
+    "file": "file.shared.assets.architecture.mariner.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Old Town building, interior or door",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.oldtown.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.architecture.mercantile",
+    "name": "Mercantile",
+    "kind": "asset",
+    "file": "file.shared.assets.architecture.mercantile.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Old Town building, interior or door",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.oldtown.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.architecture.parlor",
+    "name": "Parlor",
+    "kind": "asset",
+    "file": "file.shared.assets.architecture.parlor.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Old Town building, interior or door",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.oldtown.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.architecture.saltbox",
+    "name": "Saltbox",
+    "kind": "asset",
+    "file": "file.shared.assets.architecture.saltbox.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Old Town building, interior or door",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.oldtown.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.architecture.seaglass",
+    "name": "SeaGlass",
+    "kind": "asset",
+    "file": "file.shared.assets.architecture.seaglass.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Old Town building, interior or door",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.oldtown.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.source.harbor",
+    "name": "Harbor",
+    "kind": "asset",
+    "file": "file.shared.assets.harbor.blend",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Editable Blender library",
+    "status": "unverified",
+    "deps": [
+      "file.tools.build.py"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.harbor.arm",
+    "name": "Arm",
+    "kind": "asset",
+    "file": "file.shared.assets.harbor.kit.arm.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Harbor scenery or creature part",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.harbor.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.harbor.basalt",
+    "name": "Basalt",
+    "kind": "asset",
+    "file": "file.shared.assets.harbor.kit.basalt.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Harbor scenery or creature part",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.harbor.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.harbor.beacon",
+    "name": "Beacon",
+    "kind": "asset",
+    "file": "file.shared.assets.harbor.kit.beacon.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Harbor scenery or creature part",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.harbor.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.harbor.bell",
+    "name": "Bell",
+    "kind": "asset",
+    "file": "file.shared.assets.harbor.kit.bell.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Harbor scenery or creature part",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.harbor.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.harbor.elm",
+    "name": "Elm",
+    "kind": "asset",
+    "file": "file.shared.assets.harbor.kit.elm.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Harbor scenery or creature part",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.harbor.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.harbor.forearm",
+    "name": "Forearm",
+    "kind": "asset",
+    "file": "file.shared.assets.harbor.kit.forearm.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Harbor scenery or creature part",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.harbor.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.harbor.gooseneck",
+    "name": "Gooseneck",
+    "kind": "asset",
+    "file": "file.shared.assets.harbor.kit.gooseneck.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Harbor scenery or creature part",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.harbor.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.harbor.hand",
+    "name": "Hand",
+    "kind": "asset",
+    "file": "file.shared.assets.harbor.kit.hand.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Harbor scenery or creature part",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.harbor.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.harbor.hydrangea",
+    "name": "Hydrangea",
+    "kind": "asset",
+    "file": "file.shared.assets.harbor.kit.hydrangea.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Harbor scenery or creature part",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.harbor.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.harbor.lantern",
+    "name": "Lantern",
+    "kind": "asset",
+    "file": "file.shared.assets.harbor.kit.lantern.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Harbor scenery or creature part",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.harbor.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.harbor.pickets",
+    "name": "Pickets",
+    "kind": "asset",
+    "file": "file.shared.assets.harbor.kit.pickets.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Harbor scenery or creature part",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.harbor.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.harbor.postbox",
+    "name": "Postbox",
+    "kind": "asset",
+    "file": "file.shared.assets.harbor.kit.postbox.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Harbor scenery or creature part",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.harbor.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.harbor.ribs",
+    "name": "Ribs",
+    "kind": "asset",
+    "file": "file.shared.assets.harbor.kit.ribs.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Harbor scenery or creature part",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.harbor.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.harbor.seasidebench",
+    "name": "SeasideBench",
+    "kind": "asset",
+    "file": "file.shared.assets.harbor.kit.seasidebench.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Harbor scenery or creature part",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.harbor.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.harbor.shin",
+    "name": "Shin",
+    "kind": "asset",
+    "file": "file.shared.assets.harbor.kit.shin.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Harbor scenery or creature part",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.harbor.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.harbor.stripedcanvas",
+    "name": "StripedCanvas",
+    "kind": "asset",
+    "file": "file.shared.assets.harbor.kit.stripedcanvas.glb",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Harbor scenery or creature part",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.harbor.blend"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.source.oldtown",
+    "name": "OldTown",
+    "kind": "asset",
+    "file": "file.shared.assets.oldtown.blend",
+    "origin": "Associated Blender pipeline from design notes, export parity unverified",
+    "purpose": "Editable Blender library",
+    "status": "unverified",
+    "deps": [
+      "file.tools.houses.py"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.coastal.latch",
+    "name": "latch",
+    "kind": "asset",
+    "file": "file.shared.audio.coastal.latch.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Shared environment or interaction effect",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.coastal.step0",
+    "name": "step0",
+    "kind": "asset",
+    "file": "file.shared.audio.coastal.step0.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Shared environment or interaction effect",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.coastal.step1",
+    "name": "step1",
+    "kind": "asset",
+    "file": "file.shared.audio.coastal.step1.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Shared environment or interaction effect",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.coastal.step2",
+    "name": "step2",
+    "kind": "asset",
+    "file": "file.shared.audio.coastal.step2.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Shared environment or interaction effect",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.coastal.step3",
+    "name": "step3",
+    "kind": "asset",
+    "file": "file.shared.audio.coastal.step3.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Shared environment or interaction effect",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.coastal.step4",
+    "name": "step4",
+    "kind": "asset",
+    "file": "file.shared.audio.coastal.step4.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Shared environment or interaction effect",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.coastal.timber",
+    "name": "timber",
+    "kind": "asset",
+    "file": "file.shared.audio.coastal.timber.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Shared environment or interaction effect",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.coastal.toll",
+    "name": "toll",
+    "kind": "asset",
+    "file": "file.shared.audio.coastal.toll.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Shared environment or interaction effect",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.coastal.wash",
+    "name": "wash",
+    "kind": "asset",
+    "file": "file.shared.audio.coastal.wash.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Shared environment or interaction effect",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.shader.canvas.weave",
+    "name": "canvas_weave",
+    "kind": "asset",
+    "file": "file.shared.shaders.canvas.weave.gdshader",
+    "origin": "Project shader source",
+    "purpose": "Runtime surface or sky shader",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.shader.coast.sky",
+    "name": "coast_sky",
+    "kind": "asset",
+    "file": "file.shared.shaders.coast.sky.gdshader",
+    "origin": "Project shader source",
+    "purpose": "Runtime surface or sky shader",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.shader.pavement",
+    "name": "pavement",
+    "kind": "asset",
+    "file": "file.shared.shaders.pavement.gdshader",
+    "origin": "Project shader source",
+    "purpose": "Runtime surface or sky shader",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.shader.siding",
+    "name": "siding",
+    "kind": "asset",
+    "file": "file.shared.shaders.siding.gdshader",
+    "origin": "Project shader source",
+    "purpose": "Runtime surface or sky shader",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.adam0",
+    "name": "adam0",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.adam0.wav",
+    "origin": "ElevenLabs Adam per Adam.txt",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.audio.adam.txt"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.adam1",
+    "name": "adam1",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.adam1.wav",
+    "origin": "ElevenLabs Adam per Adam.txt",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.audio.adam.txt"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.adam10",
+    "name": "adam10",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.adam10.wav",
+    "origin": "ElevenLabs Adam per Adam.txt",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.audio.adam.txt"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.adam11",
+    "name": "adam11",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.adam11.wav",
+    "origin": "ElevenLabs Adam per Adam.txt",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.audio.adam.txt"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.adam12",
+    "name": "adam12",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.adam12.wav",
+    "origin": "ElevenLabs Adam per Adam.txt",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.audio.adam.txt"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.adam13",
+    "name": "adam13",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.adam13.wav",
+    "origin": "ElevenLabs Adam per Adam.txt",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.audio.adam.txt"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.adam14",
+    "name": "adam14",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.adam14.wav",
+    "origin": "ElevenLabs Adam per Adam.txt",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.audio.adam.txt"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.adam15",
+    "name": "adam15",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.adam15.wav",
+    "origin": "ElevenLabs Adam per Adam.txt",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.audio.adam.txt"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.adam16",
+    "name": "adam16",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.adam16.wav",
+    "origin": "ElevenLabs Adam per Adam.txt",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.audio.adam.txt"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.adam17",
+    "name": "adam17",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.adam17.wav",
+    "origin": "ElevenLabs Adam per Adam.txt",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.audio.adam.txt"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.adam2",
+    "name": "adam2",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.adam2.wav",
+    "origin": "ElevenLabs Adam per Adam.txt",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.audio.adam.txt"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.adam3",
+    "name": "adam3",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.adam3.wav",
+    "origin": "ElevenLabs Adam per Adam.txt",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.audio.adam.txt"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.adam4",
+    "name": "adam4",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.adam4.wav",
+    "origin": "ElevenLabs Adam per Adam.txt",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.audio.adam.txt"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.adam5",
+    "name": "adam5",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.adam5.wav",
+    "origin": "ElevenLabs Adam per Adam.txt",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.audio.adam.txt"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.adam6",
+    "name": "adam6",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.adam6.wav",
+    "origin": "ElevenLabs Adam per Adam.txt",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.audio.adam.txt"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.adam7",
+    "name": "adam7",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.adam7.wav",
+    "origin": "ElevenLabs Adam per Adam.txt",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.audio.adam.txt"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.adam8",
+    "name": "adam8",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.adam8.wav",
+    "origin": "ElevenLabs Adam per Adam.txt",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.audio.adam.txt"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.adam9",
+    "name": "adam9",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.adam9.wav",
+    "origin": "ElevenLabs Adam per Adam.txt",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.audio.adam.txt"
+    ],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.buzz",
+    "name": "buzz",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.buzz.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Director sound effect",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.knock",
+    "name": "knock",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.knock.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Director sound effect",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.mom0",
+    "name": "mom0",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.mom0.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.mom1",
+    "name": "mom1",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.mom1.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.mom2",
+    "name": "mom2",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.mom2.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.mom3",
+    "name": "mom3",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.mom3.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.mom4",
+    "name": "mom4",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.mom4.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.mom5",
+    "name": "mom5",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.mom5.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.mom6",
+    "name": "mom6",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.mom6.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.mom7",
+    "name": "mom7",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.mom7.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.narrator0",
+    "name": "narrator0",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.narrator0.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Unconfirmed alternate take",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.narrator1",
+    "name": "narrator1",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.narrator1.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Unconfirmed alternate take",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.narrator2",
+    "name": "narrator2",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.narrator2.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Unconfirmed alternate take",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.narrator3",
+    "name": "narrator3",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.narrator3.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Unconfirmed alternate take",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.narrator4",
+    "name": "narrator4",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.narrator4.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Unconfirmed alternate take",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.narrator5",
+    "name": "narrator5",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.narrator5.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Unconfirmed alternate take",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.narrator6",
+    "name": "narrator6",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.narrator6.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Unconfirmed alternate take",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.narrator7",
+    "name": "narrator7",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.narrator7.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Unconfirmed alternate take",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.narrator8",
+    "name": "narrator8",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.narrator8.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Unconfirmed alternate take",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.narrator9",
+    "name": "narrator9",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.narrator9.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Unconfirmed alternate take",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.static",
+    "name": "static",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.static.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Director sound effect",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.vale0",
+    "name": "vale0",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.vale0.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.vale1",
+    "name": "vale1",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.vale1.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.vale2",
+    "name": "vale2",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.vale2.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.vale3",
+    "name": "vale3",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.vale3.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.vale4",
+    "name": "vale4",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.vale4.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.vale5",
+    "name": "vale5",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.vale5.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Unconfirmed alternate take",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.vale6",
+    "name": "vale6",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.vale6.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.curfew.vale7",
+    "name": "vale7",
+    "kind": "asset",
+    "file": "file.stories.curfew.audio.vale7.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "curfew voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.adam.air",
+    "name": "adam_air",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.adam.air.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.adam.badges",
+    "name": "adam_badges",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.adam.badges.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.adam.bowing",
+    "name": "adam_bowing",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.adam.bowing.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.adam.brass",
+    "name": "adam_brass",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.adam.brass.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.adam.coat",
+    "name": "adam_coat",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.adam.coat.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.adam.copies",
+    "name": "adam_copies",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.adam.copies.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.adam.desk",
+    "name": "adam_desk",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.adam.desk.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.adam.initial",
+    "name": "adam_initial",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.adam.initial.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.adam.owners",
+    "name": "adam_owners",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.adam.owners.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.adam.rain",
+    "name": "adam_rain",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.adam.rain.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.adam.reverse",
+    "name": "adam_reverse",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.adam.reverse.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.adam.rule",
+    "name": "adam_rule",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.adam.rule.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.adam.school",
+    "name": "adam_school",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.adam.school.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.adam.shop",
+    "name": "adam_shop",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.adam.shop.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.adam.silence",
+    "name": "adam_silence",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.adam.silence.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.adam.sleeve",
+    "name": "adam_sleeve",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.adam.sleeve.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.adam.stop",
+    "name": "adam_stop",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.adam.stop.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.adam.tooth",
+    "name": "adam_tooth",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.adam.tooth.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.adam.tooth.back",
+    "name": "adam_tooth_back",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.adam.tooth.back.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.adam.uniforms",
+    "name": "adam_uniforms",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.adam.uniforms.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.adam.window",
+    "name": "adam_window",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.adam.window.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.lost.property.voice.preview",
+    "name": "Lost Property - Voice Preview",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.previews.lost.property.voice.preview.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "Voice preview only",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.sully.present",
+    "name": "sully_present",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.sully.present.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.valf.arms",
+    "name": "valf_arms",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.valf.arms.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.valf.bow",
+    "name": "valf_bow",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.valf.bow.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.valf.detention",
+    "name": "valf_detention",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.valf.detention.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.valf.duck",
+    "name": "valf_duck",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.valf.duck.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.valf.finals",
+    "name": "valf_finals",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.valf.finals.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.valf.initial",
+    "name": "valf_initial",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.valf.initial.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.valf.now",
+    "name": "valf_now",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.valf.now.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.valf.pin",
+    "name": "valf_pin",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.valf.pin.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.valf.test",
+    "name": "valf_test",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.valf.test.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.lost.valf.warning",
+    "name": "valf_warning",
+    "kind": "asset",
+    "file": "file.stories.lost.property.audio.valf.warning.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "lost voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.jars.adam0",
+    "name": "adam0",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.adam0.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "jars voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.jars.adam1",
+    "name": "adam1",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.adam1.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "jars voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.jars.adam2",
+    "name": "adam2",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.adam2.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "jars voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.jars.adam3",
+    "name": "adam3",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.adam3.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "jars voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.jars.adam4",
+    "name": "adam4",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.adam4.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "jars voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.jars.adam5",
+    "name": "adam5",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.adam5.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "jars voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  },
+  {
+    "id": "asset.jars.adam6",
+    "name": "adam6",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.adam6.wav",
+    "origin": "Existing project file, source provenance unverified",
+    "purpose": "jars voice bank",
+    "status": "unverified",
+    "deps": [],
+    "evidence": ""
+  }
+]

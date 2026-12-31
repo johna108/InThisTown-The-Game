@@ -1,0 +1,13 @@
+{
+  "id": "h.8fd1c4f838194bdc9d42c23f36f678c4",
+  "task": "jars",
+  "owner": "codex",
+  "branch": "local",
+  "state": "done",
+  "time": "2026-12-31T11:38:30.100962+00:00",
+  "progress": "87 runtime keys across seven voices, including the speaking Driver in contrast to draft. Preserve seven narration WAVs. User requested ElevenLabs completion. Cast Leo Adam, Milo Will, Mom Sarah, Vale Bill, Finch Alice, Pike Roger and Driver Callum.",
+  "next": "Produce and check the 87 mapped lines under recordings.",
+  "outputs": [
+    "story.jars"
+  ]
+}

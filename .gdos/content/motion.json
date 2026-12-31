@@ -1,0 +1,72 @@
+[
+  {
+    "id": "animation.face",
+    "name": "Thursday expressions",
+    "kind": "animation",
+    "script": "file.stories.thursday.jars.scripts.cinema.gd",
+    "method": "expression",
+    "deps": [],
+    "evidence": "",
+    "status": "unverified"
+  },
+  {
+    "id": "animation.direction",
+    "name": "Thursday scene direction",
+    "kind": "animation",
+    "script": "file.stories.thursday.jars.scripts.cinema.gd",
+    "method": "direct",
+    "deps": [],
+    "evidence": "",
+    "status": "unverified"
+  },
+  {
+    "id": "animation.ambient",
+    "name": "Thursday set movement",
+    "kind": "animation",
+    "script": "file.stories.thursday.jars.scripts.cinema.gd",
+    "method": "live_set",
+    "deps": [],
+    "evidence": "",
+    "status": "unverified"
+  },
+  {
+    "id": "animation.spill",
+    "name": "Spill pose",
+    "kind": "animation",
+    "script": "file.stories.thursday.jars.scripts.cinema.gd",
+    "method": "spill_pose",
+    "deps": [],
+    "evidence": "",
+    "status": "unverified"
+  },
+  {
+    "id": "animation.stage",
+    "name": "Thursday stage rendering",
+    "kind": "animation",
+    "script": "file.stories.thursday.jars.scripts.stage.gd",
+    "method": "render",
+    "deps": [],
+    "evidence": "",
+    "status": "unverified"
+  },
+  {
+    "id": "animation.bow",
+    "name": "Lost poses",
+    "kind": "animation",
+    "script": "file.stories.lost.property.scripts.lost.property.gd",
+    "method": "pose",
+    "deps": [],
+    "evidence": "",
+    "status": "unverified"
+  },
+  {
+    "id": "animation.doors",
+    "name": "Harbor proximity doors",
+    "kind": "animation",
+    "script": "file.shared.scripts.harbor.gd",
+    "method": "update_doors",
+    "deps": [],
+    "evidence": "",
+    "status": "unverified"
+  }
+]

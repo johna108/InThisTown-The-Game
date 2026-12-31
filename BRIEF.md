@@ -1,0 +1,1 @@
+Can a new player run from the street over the training course and through the blue door without fighting the camera? Keep the controls if they can repeat the route comfortably. Retune if jumps feel late or walls hide the player. Pending human playtest.

@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="Script" path="res://shared/scripts/player.gd" id="1"]
+[ext_resource type="Script" path="res://shared/scripts/hero.gd" id="hero"]
+[sub_resource type="CapsuleShape3D" id="body"]
+radius = 0.36
+height = 1.8
+[node name="Player" type="CharacterBody3D"]
+script = ExtResource("1")
+floor_snap_length = 0.35
+floor_constant_speed = true
+[node name="Collider" type="CollisionShape3D" parent="."]
+position = Vector3(0,0.9,0)
+shape = SubResource("body")
+[node name="Model" type="Node3D" parent="."]
+script = ExtResource("hero")
+[node name="Pivot" type="Node3D" parent="."]
+position = Vector3(0,1.45,0)
+[node name="Arm" type="SpringArm3D" parent="Pivot"]
+rotation = Vector3(-0.28,0,0)
+spring_length = 5.2
+margin = 0.15
+[node name="Camera" type="Camera3D" parent="Pivot/Arm"]
+current = true
+near = 0.05

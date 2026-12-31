@@ -1,0 +1,16 @@
+{
+  "id": "h.6fa7fe4e897f4cadb915b22f4183a6d7",
+  "task": "foundation",
+  "owner": "codex",
+  "branch": "local",
+  "state": "done",
+  "time": "2026-12-31T11:27:09.103535+00:00",
+  "progress": "Indexed 187 source files and 128 art, model, source and audio assets. Python validator and isolated Git worktree tests passed. Godot 4.8 stable fixed 60 headless passed lab, hero, harbor, rooms, keeper, curfew, story, lost and jars. Strict gaps remain in Jars dialogue and Curfew narrator2. No gameplay edits, paid generation, rendered review, desktop mix or human acceptance.",
+  "next": "Read MEMORY.md, run tasks and claim an available audit. Prioritize Jars voice coverage before any generation. Git metadata was absent here. Coordinate locally.",
+  "outputs": [
+    "story.curfew",
+    "story.jars",
+    "story.lost",
+    "story.watch"
+  ]
+}

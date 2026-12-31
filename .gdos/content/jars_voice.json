@@ -1,0 +1,1133 @@
+[
+  {
+    "id": "asset.jars.milo.1cd936261b416bdd",
+    "name": "milo_1cd936261b416bdd.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.milo.1cd936261b416bdd.wav",
+    "purpose": "Thursday Jars dialogue for Milo",
+    "origin": "ElevenLabs eleven_v4, Will, generation yoAb7KS9zXs7tTQyBhcO",
+    "status": "partial",
+    "deps": [
+      "character.milo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.milo.a60f340d548e6c30",
+    "name": "milo_a60f340d548e6c30.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.milo.a60f340d548e6c30.wav",
+    "purpose": "Thursday Jars dialogue for Milo",
+    "origin": "ElevenLabs eleven_v4, Will, generation DnM6t2dd45zhbCi4fXAK",
+    "status": "partial",
+    "deps": [
+      "character.milo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.c5f485740d74f43a",
+    "name": "leo_c5f485740d74f43a.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.c5f485740d74f43a.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation YmW3TWJTzO0FQWzQ3wh9",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.milo.6d3221ec58b5860c",
+    "name": "milo_6d3221ec58b5860c.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.milo.6d3221ec58b5860c.wav",
+    "purpose": "Thursday Jars dialogue for Milo",
+    "origin": "ElevenLabs eleven_v4, Will, generation XpVlINeWjJhK6irF2iMR",
+    "status": "partial",
+    "deps": [
+      "character.milo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.milo.fcbb11d6ce3b0da8",
+    "name": "milo_fcbb11d6ce3b0da8.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.milo.fcbb11d6ce3b0da8.wav",
+    "purpose": "Thursday Jars dialogue for Milo",
+    "origin": "ElevenLabs eleven_v4, Will, generation zVj1EeIfDcMSDHexZq8l",
+    "status": "partial",
+    "deps": [
+      "character.milo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.ffcc136ed64b4448",
+    "name": "leo_ffcc136ed64b4448.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.ffcc136ed64b4448.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation UfBPZaHQBctSr8YGBZfj",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.45b6f75c122a2fee",
+    "name": "leo_45b6f75c122a2fee.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.45b6f75c122a2fee.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation iwcGi6lRY6RQAGMM0Ptv",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.f6a7bf339c5f8292",
+    "name": "leo_f6a7bf339c5f8292.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.f6a7bf339c5f8292.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation XExj6h6ev5VUcahywo3j",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.0ef116ac72cc1f9b",
+    "name": "leo_0ef116ac72cc1f9b.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.0ef116ac72cc1f9b.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation LOWHDlTiOX3JMmq4sjPu",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.c0fb0a13a54dc0ce",
+    "name": "leo_c0fb0a13a54dc0ce.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.c0fb0a13a54dc0ce.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation tTvisjUR1al7J6NVQCwx",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.8ffa1f05f40f9d0d",
+    "name": "leo_8ffa1f05f40f9d0d.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.8ffa1f05f40f9d0d.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation R0Nm64Pl4cspEs2NL9eX",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.84462cd48f9bd80c",
+    "name": "leo_84462cd48f9bd80c.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.84462cd48f9bd80c.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation 7SOTW3onJaPQZHGPkY0v",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.vale.2121265968ff3d76",
+    "name": "vale_2121265968ff3d76.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.vale.2121265968ff3d76.wav",
+    "purpose": "Thursday Jars dialogue for Vale",
+    "origin": "ElevenLabs eleven_v4, Bill, generation DPbkyKT6B6Uw1DmlVkRR",
+    "status": "partial",
+    "deps": [
+      "character.vale"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.vale.52697f7932584574",
+    "name": "vale_52697f7932584574.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.vale.52697f7932584574.wav",
+    "purpose": "Thursday Jars dialogue for Vale",
+    "origin": "ElevenLabs eleven_v4, Bill, generation a4lxZUIxSsChvB8YwU2c",
+    "status": "partial",
+    "deps": [
+      "character.vale"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.vale.2a3630885373cb14",
+    "name": "vale_2a3630885373cb14.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.vale.2a3630885373cb14.wav",
+    "purpose": "Thursday Jars dialogue for Vale",
+    "origin": "ElevenLabs eleven_v4, Bill, generation AVUT1wfak2FeBFiLzEka",
+    "status": "partial",
+    "deps": [
+      "character.vale"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.vale.9d91a5f9767093f4",
+    "name": "vale_9d91a5f9767093f4.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.vale.9d91a5f9767093f4.wav",
+    "purpose": "Thursday Jars dialogue for Vale",
+    "origin": "ElevenLabs eleven_v4, Bill, generation pTdpaRBJoGg1MLibHnVQ",
+    "status": "partial",
+    "deps": [
+      "character.vale"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.e9d49b7dcc6c3a86",
+    "name": "leo_e9d49b7dcc6c3a86.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.e9d49b7dcc6c3a86.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation kb9HjbBCP0H7hD7uwWbP",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.788614d1ca62496d",
+    "name": "leo_788614d1ca62496d.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.788614d1ca62496d.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation 1gAm7WOPad0daGlrumw3",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.7657bb18b1daab41",
+    "name": "leo_7657bb18b1daab41.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.7657bb18b1daab41.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation TpsqRGe6HwtaZGnk7pbI",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.driver.434551938540c747",
+    "name": "driver_434551938540c747.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.driver.434551938540c747.wav",
+    "purpose": "Thursday Jars dialogue for Driver",
+    "origin": "ElevenLabs eleven_v4, Callum, generation YBLxMyZ3OJjwkxrHJIoc",
+    "status": "partial",
+    "deps": [
+      "character.driver"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.milo.a32751093dc0103d",
+    "name": "milo_a32751093dc0103d.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.milo.a32751093dc0103d.wav",
+    "purpose": "Thursday Jars dialogue for Milo",
+    "origin": "ElevenLabs eleven_v4, Will, generation VyGeGO611YSBzEqv1mr1 with pronunciation edit from oNkRLd2lv87nNrANwF8o",
+    "status": "partial",
+    "deps": [
+      "character.milo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.milo.e9c1e780a3ddea7e",
+    "name": "milo_e9c1e780a3ddea7e.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.milo.e9c1e780a3ddea7e.wav",
+    "purpose": "Thursday Jars dialogue for Milo",
+    "origin": "ElevenLabs eleven_v4, Will, generation 8xxoqau84ixZomrUQU0C",
+    "status": "partial",
+    "deps": [
+      "character.milo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.35f4812415251ebd",
+    "name": "leo_35f4812415251ebd.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.35f4812415251ebd.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation ABIHKsmrBRRP2ktDECKf",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.db136262761b5a48",
+    "name": "leo_db136262761b5a48.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.db136262761b5a48.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation KYJSt1qk9DTamTNRoYKZ",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.mom.822a91ef05a3d2fc",
+    "name": "mom_822a91ef05a3d2fc.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.mom.822a91ef05a3d2fc.wav",
+    "purpose": "Thursday Jars dialogue for Mom",
+    "origin": "ElevenLabs eleven_v4, Sarah, generation CLSYTGZcE9zYSZ86RBYz",
+    "status": "partial",
+    "deps": [
+      "character.mom"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.mom.cf30792ef5d0e0bb",
+    "name": "mom_cf30792ef5d0e0bb.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.mom.cf30792ef5d0e0bb.wav",
+    "purpose": "Thursday Jars dialogue for Mom",
+    "origin": "ElevenLabs eleven_v4, Sarah, generation t6RndzvOsdVcPAIsuFGF",
+    "status": "partial",
+    "deps": [
+      "character.mom"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.6dbcfe109c759c8f",
+    "name": "leo_6dbcfe109c759c8f.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.6dbcfe109c759c8f.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation 2RCbxesSecO5DenMKSOQ",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.3bbff0f6572506e6",
+    "name": "leo_3bbff0f6572506e6.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.3bbff0f6572506e6.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation rKrHsnL7EmwUzXJiFspm",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.mom.0a642d9d7033601f",
+    "name": "mom_0a642d9d7033601f.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.mom.0a642d9d7033601f.wav",
+    "purpose": "Thursday Jars dialogue for Mom",
+    "origin": "ElevenLabs eleven_v4, Sarah, generation 4GJaL52Xh6w4kIt0IAOn",
+    "status": "partial",
+    "deps": [
+      "character.mom"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.21cac7afc7569210",
+    "name": "leo_21cac7afc7569210.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.21cac7afc7569210.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation 3KQLMgivcY4ESLNGSyff",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.mom.ac0313c9e2383cb8",
+    "name": "mom_ac0313c9e2383cb8.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.mom.ac0313c9e2383cb8.wav",
+    "purpose": "Thursday Jars dialogue for Mom",
+    "origin": "ElevenLabs eleven_v4, Sarah, generation ib8feS5EKtG08xdkvmh6",
+    "status": "partial",
+    "deps": [
+      "character.mom"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.166a551866b5ef57",
+    "name": "leo_166a551866b5ef57.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.166a551866b5ef57.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation cC9ERfgUSQJ1iotxRXvf",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.6569cc4ed2122df4",
+    "name": "leo_6569cc4ed2122df4.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.6569cc4ed2122df4.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation GTqbiPviAp6Eb4pEhh9a",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.f458120e549317f5",
+    "name": "leo_f458120e549317f5.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.f458120e549317f5.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation ixCLiO32jAc5qYlfQwPj",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.1ddd6f423226af7f",
+    "name": "leo_1ddd6f423226af7f.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.1ddd6f423226af7f.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation zDVaEblMCbWArXzAefA7",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.mom.04ed9a6ac277e489",
+    "name": "mom_04ed9a6ac277e489.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.mom.04ed9a6ac277e489.wav",
+    "purpose": "Thursday Jars dialogue for Mom",
+    "origin": "ElevenLabs eleven_v4, Sarah, generation i4b3CvW0PFYD3xREiaoT",
+    "status": "partial",
+    "deps": [
+      "character.mom"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.mom.89b1e9d77d4a902f",
+    "name": "mom_89b1e9d77d4a902f.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.mom.89b1e9d77d4a902f.wav",
+    "purpose": "Thursday Jars dialogue for Mom",
+    "origin": "ElevenLabs eleven_v4, Sarah, generation h5lPoyzaqyiFyqk4XDhe",
+    "status": "partial",
+    "deps": [
+      "character.mom"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.mom.1cd928a246900b58",
+    "name": "mom_1cd928a246900b58.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.mom.1cd928a246900b58.wav",
+    "purpose": "Thursday Jars dialogue for Mom",
+    "origin": "ElevenLabs eleven_v4, Sarah, generation 6SYguAm4jRRne24mKPzp",
+    "status": "partial",
+    "deps": [
+      "character.mom"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.mom.d7ff35e721f272ff",
+    "name": "mom_d7ff35e721f272ff.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.mom.d7ff35e721f272ff.wav",
+    "purpose": "Thursday Jars dialogue for Mom",
+    "origin": "ElevenLabs eleven_v4, Sarah, generation c0EKXaWOF2NeJgHCr8sz",
+    "status": "partial",
+    "deps": [
+      "character.mom"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.mom.d5c2eb15811df169",
+    "name": "mom_d5c2eb15811df169.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.mom.d5c2eb15811df169.wav",
+    "purpose": "Thursday Jars dialogue for Mom",
+    "origin": "ElevenLabs eleven_v4, Sarah, generation t2xUN5u0DnnEMsCqXXll",
+    "status": "partial",
+    "deps": [
+      "character.mom"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.f57ca8a311039b2d",
+    "name": "leo_f57ca8a311039b2d.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.f57ca8a311039b2d.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation f4uHTG5BeUwFSKqq1BX7",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.2eda2abf83fbcc11",
+    "name": "leo_2eda2abf83fbcc11.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.2eda2abf83fbcc11.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation yHCFLEQo4SLrbkdrWaal",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.b09354155612b8cb",
+    "name": "leo_b09354155612b8cb.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.b09354155612b8cb.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation Mtl6tgSiyqNuvzM9b7XW",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.b73e3adca1b44466",
+    "name": "leo_b73e3adca1b44466.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.b73e3adca1b44466.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation c8USzfMcy5Hv13BXOuv4",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.milo.964b049da4259e57",
+    "name": "milo_964b049da4259e57.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.milo.964b049da4259e57.wav",
+    "purpose": "Thursday Jars dialogue for Milo",
+    "origin": "ElevenLabs eleven_v4, Will, generation SycRw5QgvsmGmG4sBKeD",
+    "status": "partial",
+    "deps": [
+      "character.milo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.milo.15d1e923da6f3d2c",
+    "name": "milo_15d1e923da6f3d2c.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.milo.15d1e923da6f3d2c.wav",
+    "purpose": "Thursday Jars dialogue for Milo",
+    "origin": "ElevenLabs eleven_v4, Will, generation bPaSTyRzW3wuiSUt5Gt8",
+    "status": "partial",
+    "deps": [
+      "character.milo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.milo.bce1b3eeffd86e71",
+    "name": "milo_bce1b3eeffd86e71.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.milo.bce1b3eeffd86e71.wav",
+    "purpose": "Thursday Jars dialogue for Milo",
+    "origin": "ElevenLabs eleven_v4, Will, generation OJlOrl7IVqabEcdLarta",
+    "status": "partial",
+    "deps": [
+      "character.milo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.milo.1ce9d44ba7ae6e00",
+    "name": "milo_1ce9d44ba7ae6e00.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.milo.1ce9d44ba7ae6e00.wav",
+    "purpose": "Thursday Jars dialogue for Milo",
+    "origin": "ElevenLabs eleven_v4, Will, generation VYJsw1cQESIYxyIYvDZd with pronunciation edit from oNkRLd2lv87nNrANwF8o",
+    "status": "partial",
+    "deps": [
+      "character.milo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.3d695663c525d73d",
+    "name": "leo_3d695663c525d73d.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.3d695663c525d73d.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation YbUDErEIds6XotmkfsoY",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.milo.0c6434bb8407e2c2",
+    "name": "milo_0c6434bb8407e2c2.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.milo.0c6434bb8407e2c2.wav",
+    "purpose": "Thursday Jars dialogue for Milo",
+    "origin": "ElevenLabs eleven_v4, Will, generation 06zdGHn8cO1mb0fIoRpL",
+    "status": "partial",
+    "deps": [
+      "character.milo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.milo.7b22b717d376a1f7",
+    "name": "milo_7b22b717d376a1f7.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.milo.7b22b717d376a1f7.wav",
+    "purpose": "Thursday Jars dialogue for Milo",
+    "origin": "ElevenLabs eleven_v4, Will, generation Cfki9PYqXnAXXqchD3Ja",
+    "status": "partial",
+    "deps": [
+      "character.milo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.milo.452f46716e440f47",
+    "name": "milo_452f46716e440f47.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.milo.452f46716e440f47.wav",
+    "purpose": "Thursday Jars dialogue for Milo",
+    "origin": "ElevenLabs eleven_v4, Will, generation 1tgXItjGo21rZNj5IuSM",
+    "status": "partial",
+    "deps": [
+      "character.milo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.milo.61aa06c5210676c2",
+    "name": "milo_61aa06c5210676c2.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.milo.61aa06c5210676c2.wav",
+    "purpose": "Thursday Jars dialogue for Milo",
+    "origin": "ElevenLabs eleven_v4, Will, generation csW8xzMWMQQS7bvPl5xf",
+    "status": "partial",
+    "deps": [
+      "character.milo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.milo.8d5e8d9271656acc",
+    "name": "milo_8d5e8d9271656acc.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.milo.8d5e8d9271656acc.wav",
+    "purpose": "Thursday Jars dialogue for Milo",
+    "origin": "ElevenLabs eleven_v4, Will, generation sTSdJ7h4dVwpgRfoDnfo",
+    "status": "partial",
+    "deps": [
+      "character.milo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.508aae82132bd56e",
+    "name": "leo_508aae82132bd56e.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.508aae82132bd56e.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation tV3J6rs8e4KwcYp7Q8q3",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.a2086d0a7c2470cf",
+    "name": "leo_a2086d0a7c2470cf.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.a2086d0a7c2470cf.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation NgU6i7dPy3CdTHVHpD5d",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.pike.c058d7f5115cf112",
+    "name": "pike_c058d7f5115cf112.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.pike.c058d7f5115cf112.wav",
+    "purpose": "Thursday Jars dialogue for Pike",
+    "origin": "ElevenLabs eleven_v4, Roger, generation iEIl3STVvAg4Rorstlhy with pronunciation edit from xBsrE0YDpboKL40jb5nj",
+    "status": "partial",
+    "deps": [
+      "character.pike"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.99475c34301c5ec1",
+    "name": "leo_99475c34301c5ec1.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.99475c34301c5ec1.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation ILP3gl2Z0QTDZLYzbASz with pronunciation edit from htSaQaRkB0SD4dAkAxs8",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.finch.8ae609687690b15d",
+    "name": "finch_8ae609687690b15d.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.finch.8ae609687690b15d.wav",
+    "purpose": "Thursday Jars dialogue for Finch",
+    "origin": "ElevenLabs eleven_v4, Alice, generation uOSQeN4ePTl0cdF4wSXg",
+    "status": "partial",
+    "deps": [
+      "character.finch"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.pike.ba02813a6424d311",
+    "name": "pike_ba02813a6424d311.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.pike.ba02813a6424d311.wav",
+    "purpose": "Thursday Jars dialogue for Pike",
+    "origin": "ElevenLabs eleven_v4, Roger, generation xBsrE0YDpboKL40jb5nj",
+    "status": "partial",
+    "deps": [
+      "character.pike"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.finch.1331ab6c7b606220",
+    "name": "finch_1331ab6c7b606220.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.finch.1331ab6c7b606220.wav",
+    "purpose": "Thursday Jars dialogue for Finch",
+    "origin": "ElevenLabs eleven_v4, Alice, generation QM7ty0yqqIndS8jT6slI",
+    "status": "partial",
+    "deps": [
+      "character.finch"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.finch.c13c2e30c9aab464",
+    "name": "finch_c13c2e30c9aab464.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.finch.c13c2e30c9aab464.wav",
+    "purpose": "Thursday Jars dialogue for Finch",
+    "origin": "ElevenLabs eleven_v4, Alice, generation kWVFxV7L32ZFeWlAz6Sy",
+    "status": "partial",
+    "deps": [
+      "character.finch"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.644722108c1c6370",
+    "name": "leo_644722108c1c6370.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.644722108c1c6370.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation yKIHODO6buRPKPwysaLj",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.f377dd759ab1a1fb",
+    "name": "leo_f377dd759ab1a1fb.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.f377dd759ab1a1fb.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation 44kVCjRPBiAB8wCZmv5B",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.vale.9a59d1dc0935a5bd",
+    "name": "vale_9a59d1dc0935a5bd.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.vale.9a59d1dc0935a5bd.wav",
+    "purpose": "Thursday Jars dialogue for Vale",
+    "origin": "ElevenLabs eleven_v4, Bill, generation bttogpFFsjFFmVtjQxSs",
+    "status": "partial",
+    "deps": [
+      "character.vale"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.vale.cf080134d58cf327",
+    "name": "vale_cf080134d58cf327.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.vale.cf080134d58cf327.wav",
+    "purpose": "Thursday Jars dialogue for Vale",
+    "origin": "ElevenLabs eleven_v4, Bill, generation m4laijg8qmZo6kKqE9wt",
+    "status": "partial",
+    "deps": [
+      "character.vale"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.c4e2bc43bfc2fade",
+    "name": "leo_c4e2bc43bfc2fade.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.c4e2bc43bfc2fade.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation 6KS1ybcUTJJ5ulfgwwlS",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.vale.ceaafa0565862eba",
+    "name": "vale_ceaafa0565862eba.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.vale.ceaafa0565862eba.wav",
+    "purpose": "Thursday Jars dialogue for Vale",
+    "origin": "ElevenLabs eleven_v4, Bill, generation wjpXneRjQiDpeCEyw63O",
+    "status": "partial",
+    "deps": [
+      "character.vale"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.vale.a52e3bfefad79be7",
+    "name": "vale_a52e3bfefad79be7.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.vale.a52e3bfefad79be7.wav",
+    "purpose": "Thursday Jars dialogue for Vale",
+    "origin": "ElevenLabs eleven_v4, Bill, generation 4JXrpPYo8uQ36BlFNhJm",
+    "status": "partial",
+    "deps": [
+      "character.vale"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.3809b755a8855336",
+    "name": "leo_3809b755a8855336.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.3809b755a8855336.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation SpXZ82IIJmHGop387C7B",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.c67f08330831eb48",
+    "name": "leo_c67f08330831eb48.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.c67f08330831eb48.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation cJm1quTIz4szI80RhOs6",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.milo.f17a1026acd8050b",
+    "name": "milo_f17a1026acd8050b.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.milo.f17a1026acd8050b.wav",
+    "purpose": "Thursday Jars dialogue for Milo",
+    "origin": "ElevenLabs eleven_v4, Will, generation TBDKa1Jqa05LXkN5eE3J",
+    "status": "partial",
+    "deps": [
+      "character.milo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.01a9d07d44507749",
+    "name": "leo_01a9d07d44507749.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.01a9d07d44507749.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation Qy1iKQAITcwb4AY4zDPa",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.ba681ebc629db5d0",
+    "name": "leo_ba681ebc629db5d0.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.ba681ebc629db5d0.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation P4ClyKuBI8Z6RGjzwG3M",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.810960b94e85e68a",
+    "name": "leo_810960b94e85e68a.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.810960b94e85e68a.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation 9WX6tyQDvRSAGVYCQxLG",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.44fd9fef76b9df0e",
+    "name": "leo_44fd9fef76b9df0e.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.44fd9fef76b9df0e.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation iQJH2vWskmNesYH79I4U",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.5d8369a86586675a",
+    "name": "leo_5d8369a86586675a.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.5d8369a86586675a.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation 1twW3960h0IRaYLe9j3p",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.638553a2f7678bd5",
+    "name": "leo_638553a2f7678bd5.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.638553a2f7678bd5.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation 9Y6A7G7JMOtTkBTWDqBL",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.milo.5bd794c62895428c",
+    "name": "milo_5bd794c62895428c.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.milo.5bd794c62895428c.wav",
+    "purpose": "Thursday Jars dialogue for Milo",
+    "origin": "ElevenLabs eleven_v4, Will, generation 9EqIOOdjoXGdpL50JTH8",
+    "status": "partial",
+    "deps": [
+      "character.milo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.eeca1078867f55eb",
+    "name": "leo_eeca1078867f55eb.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.eeca1078867f55eb.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation ulZ0HdgM1XPYedd9tQDa",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.milo.f9b4a192236778af",
+    "name": "milo_f9b4a192236778af.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.milo.f9b4a192236778af.wav",
+    "purpose": "Thursday Jars dialogue for Milo",
+    "origin": "ElevenLabs eleven_v4, Will, generation rodlZJJgDc48clHDWt7g",
+    "status": "partial",
+    "deps": [
+      "character.milo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.b8f33e118ee6efff",
+    "name": "leo_b8f33e118ee6efff.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.b8f33e118ee6efff.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation EjhjWMg6ZFM3pKXq9aAp",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.5dc54640e4716327",
+    "name": "leo_5dc54640e4716327.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.5dc54640e4716327.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation mQtNzPc1VR4X9urYyELw",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.driver.2163bc416c2170a5",
+    "name": "driver_2163bc416c2170a5.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.driver.2163bc416c2170a5.wav",
+    "purpose": "Thursday Jars dialogue for Driver",
+    "origin": "ElevenLabs eleven_v4, Callum, generation 5ErEGmBfI50QeR2RgT44",
+    "status": "partial",
+    "deps": [
+      "character.driver"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.acc517fb9460a1df",
+    "name": "leo_acc517fb9460a1df.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.acc517fb9460a1df.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation qKkHqJCQgWp4KxH7tyhp",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.leo.310516b9101ff10d",
+    "name": "leo_310516b9101ff10d.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.leo.310516b9101ff10d.wav",
+    "purpose": "Thursday Jars dialogue for Leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation PRq4GD1SyXIDO3TY5guV",
+    "status": "partial",
+    "deps": [
+      "character.leo"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  },
+  {
+    "id": "asset.jars.driver.464ef81f564935bb",
+    "name": "driver_464ef81f564935bb.wav",
+    "kind": "asset",
+    "file": "file.stories.thursday.jars.audio.driver.464ef81f564935bb.wav",
+    "purpose": "Thursday Jars dialogue for Driver",
+    "origin": "ElevenLabs eleven_v4, Callum, generation eolYsl1qLksR0EVk1vr6",
+    "status": "partial",
+    "deps": [
+      "character.driver"
+    ],
+    "evidence": "WAV decoded, speech and word timing checked. Full listening review pending."
+  }
+]

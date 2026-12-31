@@ -1,0 +1,21 @@
+{
+  "id": "foundation",
+  "title": "Establish offline project inventory, contracts, workflow and coordination",
+  "scope": [
+    ".gdos",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "GEMINI.md"
+  ],
+  "deps": [],
+  "state": "done",
+  "owner": "",
+  "progress": "Indexed 187 source files and 128 art, model, source and audio assets. Python validator and isolated Git worktree tests passed. Godot 4.8 stable fixed 60 headless passed lab, hero, harbor, rooms, keeper, curfew, story, lost and jars. Strict gaps remain in Jars dialogue and Curfew narrator2. No gameplay edits, paid generation, rendered review, desktop mix or human acceptance.",
+  "outputs": [
+    "story.curfew",
+    "story.jars",
+    "story.lost",
+    "story.watch"
+  ],
+  "acceptance": "Discover the four runtime packages, preserve playable files, record gaps and exercise validators, worktree reservations and headless tests."
+}

@@ -1,0 +1,6062 @@
+[
+  {
+    "id": "file.agents.skills.in.this.town.episode.craft.references.anatomy.of.shorts.md",
+    "path": ".agents/skills/in-this-town-episode-craft/references/anatomy-of-shorts.md",
+    "kind": "document",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "b8a08c2778cb958acc826c1b9ec90a4d4fec02496c3924a1b78a7717bc652cd7"
+  },
+  {
+    "id": "file.agents.skills.in.this.town.episode.craft.references.episode.template.md",
+    "path": ".agents/skills/in-this-town-episode-craft/references/episode-template.md",
+    "kind": "document",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "0c1b56b1a6af68b921ffcac279c115f6dd6603db9874c186837f87c2c0c8b311"
+  },
+  {
+    "id": "file.agents.skills.in.this.town.episode.craft.references.reel.cinematography.and.mechanics.md",
+    "path": ".agents/skills/in-this-town-episode-craft/references/reel-cinematography-and-mechanics.md",
+    "kind": "document",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "96f690308aa77d72db934f62260bd582980937945df3b08f0b8fb1a549dcf9b0"
+  },
+  {
+    "id": "file.agents.skills.in.this.town.episode.craft.skill.md",
+    "path": ".agents/skills/in-this-town-episode-craft/SKILL.md",
+    "kind": "document",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "b7a7fab84b496d7b3ca6a75391ed0718f34c305b370c1227c39764d47aff4d59"
+  },
+  {
+    "id": "file.agents.skills.town.stories.agents.openai.yaml",
+    "path": ".agents/skills/town-stories/agents/openai.yaml",
+    "kind": "document",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "9fb7b9abd9e4a053bd4c9165bd41dcf461890bf916105068d600a49dc7b3d23d"
+  },
+  {
+    "id": "file.agents.skills.town.stories.references.returns.md",
+    "path": ".agents/skills/town-stories/references/returns.md",
+    "kind": "document",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "16ebd5596ac03fc88f0e6ac2e9898bf2d5821ff4453d4842a6c1d72cfa3267a5"
+  },
+  {
+    "id": "file.agents.skills.town.stories.references.shorts.md",
+    "path": ".agents/skills/town-stories/references/shorts.md",
+    "kind": "document",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "7d1f70e98c8fca9b063c08d57d1a637661432ad98d5a458b5135916f2e2abedd"
+  },
+  {
+    "id": "file.agents.skills.town.stories.skill.md",
+    "path": ".agents/skills/town-stories/SKILL.md",
+    "kind": "document",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "789a0b43e86fffe16bb7235ec04f6ef6663191c6c430b86b273ba78ec78cadfa"
+  },
+  {
+    "id": "file.audio.inthistown.numbers.mp3",
+    "path": "audio/inthistown_numbers.mp3",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "f78dc85982e8102901570bfc11c09c53f9a3bafbc62c5f68fe2eb72ab06958c5"
+  },
+  {
+    "id": "file.brief.md",
+    "path": "BRIEF.md",
+    "kind": "document",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "8ec2d73aefad221fb2aca2d2834c35c6a7ed52d30427643afe92b8e4e18dc406"
+  },
+  {
+    "id": "file.docs.game.design.md",
+    "path": "docs/GAME_DESIGN.md",
+    "kind": "document",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "d8405aeec8ec9bd352428eec7eb6d34b64054d1eb5a2d0cf06d9f08ad4a924fd"
+  },
+  {
+    "id": "file.play.gameplaylab.cmd",
+    "path": "Play GameplayLab.cmd",
+    "kind": "tool",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "7d46de20dad99d5caa845a05dadd5f432ad9c8f370c373c731a26e9bfcbdc58f"
+  },
+  {
+    "id": "file.play.the.curfew.cmd",
+    "path": "Play The Curfew.cmd",
+    "kind": "tool",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "4fb331a568fbcec281eeaf11ce7ed0c45483f322a80916799b3d8a4512dc6444"
+  },
+  {
+    "id": "file.project.godot",
+    "path": "project.godot",
+    "kind": "project",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.curfew.tscn"
+    ],
+    "sha256": "69c2b841c1f14fa0b83424e0900c1baa48e034b13e9a2021ff558610cf6c0ad1"
+  },
+  {
+    "id": "file.scenes.gameplaylab.tscn",
+    "path": "scenes/GameplayLab.tscn",
+    "kind": "scene",
+    "status": "unverified",
+    "deps": [
+      "file.scenes.player.tscn",
+      "file.shared.scripts.lab.gd"
+    ],
+    "sha256": "804e41ddfc8d4eff5fd0470b895d6d5447a15a7bb983cc195d10e5f81dc3c63e"
+  },
+  {
+    "id": "file.scenes.player.tscn",
+    "path": "scenes/Player.tscn",
+    "kind": "scene",
+    "status": "unverified",
+    "deps": [
+      "file.shared.scripts.hero.gd",
+      "file.shared.scripts.player.gd"
+    ],
+    "sha256": "95cc2ca79b9dfe1a67de2228b91925ee638c78cec4c04ba64948208aad1a2765"
+  },
+  {
+    "id": "file.shared.assets.architecture.basil.glb",
+    "path": "shared/assets/architecture/Basil.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "efcf543d24c90190009aa97627c317a2665b43fd0946d76f1c67ef0dea059428",
+    "meshes": [
+      "Basil"
+    ],
+    "materials": [
+      "296258",
+      "ffdb8c",
+      "1e4942",
+      "b38249"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.architecture.cardinal.glb",
+    "path": "shared/assets/architecture/Cardinal.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "32af40f177e71758e05ebe6982612935e460845969a27618e002f71a3faf48c6",
+    "meshes": [
+      "Cardinal"
+    ],
+    "materials": [
+      "a62b24",
+      "ffdb8c",
+      "7c201b",
+      "b38249"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.architecture.grocer.glb",
+    "path": "shared/assets/architecture/Grocer.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "502addff162dd239c6b80efbef69d91ee85b13061383ee8020e3b815c577db6d",
+    "meshes": [
+      "Grocer"
+    ],
+    "materials": [
+      "8ea498",
+      "f9ead0",
+      "658779",
+      "f1d7ae",
+      "222634",
+      "ac6331",
+      "ffdb8c",
+      "ffe8ba",
+      "98674d",
+      "945430",
+      "ae442d",
+      "82955c",
+      "e5b748",
+      "c16d42",
+      "467988",
+      "77432b",
+      "965631",
+      "da5c29",
+      "e8b938",
+      "89a258",
+      "2e465a",
+      "ac804d",
+      "663824",
+      "b38249",
+      "b95441",
+      "d29053"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.architecture.juniper.glb",
+    "path": "shared/assets/architecture/Juniper.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "a2705e4ecbd086a107378719ddd2a72ff2d1acb25878ba3ce8d74aeae3e8e766",
+    "meshes": [
+      "Juniper"
+    ],
+    "materials": [
+      "56786c",
+      "663824",
+      "293346",
+      "527368",
+      "55776b",
+      "587a6e",
+      "527367",
+      "f9ead0",
+      "15283a",
+      "465469",
+      "774537",
+      "a86c51",
+      "4e6d62",
+      "293146",
+      "393e4c",
+      "323747",
+      "9ea7a1",
+      "222634",
+      "913f2b",
+      "a45743",
+      "834331",
+      "483b39",
+      "3c4352",
+      "aa7656",
+      "996549",
+      "c9ac8d"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.architecture.mariner.glb",
+    "path": "shared/assets/architecture/Mariner.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "99fe2ca1b843099659266cbcc2816675a4c30daf0ff60e582b8a723338e8d86d",
+    "meshes": [
+      "Mariner"
+    ],
+    "materials": [
+      "41618a",
+      "663824",
+      "293346",
+      "3e5d85",
+      "406089",
+      "42638d",
+      "3e5d84",
+      "f9ead0",
+      "15283a",
+      "465469",
+      "774537",
+      "a86c51",
+      "3b587d",
+      "293146",
+      "393e4c",
+      "323747",
+      "9ea7a1",
+      "222634",
+      "913f2b",
+      "a45743",
+      "834331",
+      "483b39",
+      "3c4352",
+      "aa7656",
+      "996549",
+      "c9ac8d"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.architecture.mercantile.glb",
+    "path": "shared/assets/architecture/Mercantile.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "3dc3bbc3ff4fb20efc30e9ffffe379d38fd32fdd612898478372f0a1cb9e62b3",
+    "meshes": [
+      "Mercantile"
+    ],
+    "materials": [
+      "80ad9d",
+      "663824",
+      "293346",
+      "7ba697",
+      "7fab9b",
+      "83b1a0",
+      "7aa696",
+      "f9ead0",
+      "15283a",
+      "465469",
+      "774537",
+      "a86c51",
+      "ffdb8c",
+      "824532",
+      "713e29",
+      "e6a13d",
+      "b38249",
+      "ffe8ba",
+      "6385ad",
+      "b4462b",
+      "517b74",
+      "74442d",
+      "7d241d",
+      "222634"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.architecture.parlor.glb",
+    "path": "shared/assets/architecture/Parlor.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "30b51e26ecbf0b6bc3523beab1c7756f85408c7fccf5cdc36440b2b8829fcf4e",
+    "meshes": [
+      "Parlor"
+    ],
+    "materials": [
+      "e1b990",
+      "f9ead0",
+      "b37557",
+      "f1d7ae",
+      "222634",
+      "ac6331",
+      "ffdb8c",
+      "ad704a",
+      "985b35",
+      "a3653a",
+      "803b32",
+      "ffe8ba",
+      "984236",
+      "c38455",
+      "285664",
+      "e5ba82",
+      "1f4d53",
+      "396864",
+      "529080",
+      "477e70",
+      "75442f",
+      "b37543",
+      "5d3323",
+      "231d23",
+      "444954",
+      "233a49",
+      "b38249",
+      "80654a",
+      "983734",
+      "345456",
+      "964534",
+      "244261",
+      "31738b",
+      "bb3622",
+      "2e465a",
+      "ac804d",
+      "bd8d62",
+      "573326",
+      "95623a",
+      "3e675a",
+      "a54024",
+      "345572",
+      "b58541"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.architecture.saltbox.glb",
+    "path": "shared/assets/architecture/Saltbox.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "3885cd0d1fe856eb8b5305b95ed0ece95e8ea1a4ff5e6b96e40b7e9761cbb428",
+    "meshes": [
+      "Saltbox"
+    ],
+    "materials": [
+      "bd7254",
+      "663824",
+      "293346",
+      "b66e51",
+      "bb7153",
+      "c17456",
+      "b56d50",
+      "f9ead0",
+      "15283a",
+      "465469",
+      "774537",
+      "a86c51",
+      "ab674c",
+      "293146",
+      "393e4c",
+      "323747",
+      "9ea7a1",
+      "222634",
+      "913f2b",
+      "a45743",
+      "834331",
+      "483b39",
+      "3c4352",
+      "aa7656",
+      "996549",
+      "c9ac8d"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.architecture.seaglass.glb",
+    "path": "shared/assets/architecture/SeaGlass.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "2f8c055e1e2ebd202f0414ccb221a428f1d4661327d4f577d8ab16bf5201e0ea",
+    "meshes": [
+      "SeaGlass"
+    ],
+    "materials": [
+      "18568c",
+      "ffdb8c",
+      "124069",
+      "b38249"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.harbor.blend",
+    "path": "shared/assets/Harbor.blend",
+    "kind": "source",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "7e3643f1c5bae1d3f8add813af942c7b2a2e2978be98b349452815730774c251"
+  },
+  {
+    "id": "file.shared.assets.harbor.kit.arm.glb",
+    "path": "shared/assets/harbor_kit/Arm.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "59a273a65176dde0292aadb0e7119001980d863e94cbb4ad6d8b2352c9f8f928",
+    "meshes": [
+      "Arm"
+    ],
+    "materials": [
+      "3a3732",
+      "292b2c",
+      "303335"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.harbor.kit.basalt.glb",
+    "path": "shared/assets/harbor_kit/Basalt.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "9531e7c6612de89445676580e00c5ca83795b1f6dff8131914edd3f890afe9ca",
+    "meshes": [
+      "Basalt"
+    ],
+    "materials": [
+      "555353",
+      "39452c",
+      "3d4753",
+      "444b52",
+      "3c434d",
+      "57606a"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.harbor.kit.beacon.glb",
+    "path": "shared/assets/harbor_kit/Beacon.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "af036e0f9ff5459f86b6f3975e4178c7b023241ff3b20daf5e5d06d1d8cd02f7",
+    "meshes": [
+      "Beacon"
+    ],
+    "materials": [
+      "f9ead0",
+      "222634",
+      "ffdb8c",
+      "bb3622"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.harbor.kit.bell.glb",
+    "path": "shared/assets/harbor_kit/Bell.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "0da432a28be7f870366ccb71fbc23ae153a51cfe733763b3cc6de5c435961f40",
+    "meshes": [
+      "Bell"
+    ],
+    "materials": [
+      "514032",
+      "b38249",
+      "ff9925",
+      "323b2b"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.harbor.kit.elm.glb",
+    "path": "shared/assets/harbor_kit/Elm.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "88d982d7028bdd7fbe782fe9ea2ff47938e8e86770736c087bb6032c6a26b3ee",
+    "meshes": [
+      "Elm"
+    ],
+    "materials": [
+      "663824",
+      "345420",
+      "445e27",
+      "729140",
+      "244728",
+      "608032",
+      "3f6b30",
+      "284724",
+      "203b25"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.harbor.kit.forearm.glb",
+    "path": "shared/assets/harbor_kit/Forearm.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "fdcba5933c8730dc69e328d9e614d03ca46da0d2865437197c9c240aa9af9ac2",
+    "meshes": [
+      "Forearm"
+    ],
+    "materials": [
+      "3a3732",
+      "292b2c",
+      "303335"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.harbor.kit.gooseneck.glb",
+    "path": "shared/assets/harbor_kit/Gooseneck.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "05c9fd20073884ae2fa7588acda57b9a045ffa2acaeb56274447cb73aba4297f",
+    "meshes": [
+      "Gooseneck"
+    ],
+    "materials": [
+      "222634",
+      "b38249",
+      "ffdb8c",
+      "647077",
+      "708376"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.harbor.kit.hand.glb",
+    "path": "shared/assets/harbor_kit/Hand.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "58f2211fbd224a496e87ac7425a5b172b3ac9cf22760d8e0792609cf1da997f5",
+    "meshes": [
+      "Hand"
+    ],
+    "materials": [
+      "343538",
+      "373431"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.harbor.kit.hydrangea.glb",
+    "path": "shared/assets/harbor_kit/Hydrangea.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "c774019d5a38601272cb3708fd8b60dae7d8a5f643865895a041d4f8555de436",
+    "meshes": [
+      "Hydrangea"
+    ],
+    "materials": [
+      "2a5024",
+      "4b7737",
+      "315c2f",
+      "355a2e",
+      "c3a7f6",
+      "b09de3",
+      "8774c9",
+      "e693ac",
+      "fcb5c5",
+      "d6749b"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.harbor.kit.lantern.glb",
+    "path": "shared/assets/harbor_kit/Lantern.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "cc2df0a864d387aa2691c6d11c4ffdf48fef32edfa90994ac00ebc3b6ae1661d",
+    "meshes": [
+      "Lantern"
+    ],
+    "materials": [
+      "222634",
+      "b38249",
+      "ffdb8c"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.harbor.kit.pickets.glb",
+    "path": "shared/assets/harbor_kit/Pickets.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "00377c351990a91498720251aea54267d11004494924db2972da50ce8f14b810",
+    "meshes": [
+      "Pickets"
+    ],
+    "materials": [
+      "f9ead0"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.harbor.kit.postbox.glb",
+    "path": "shared/assets/harbor_kit/Postbox.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "ebbd2dcf81ad969204ba515108df2ff4cff4f28b56b09372b007835133560642",
+    "meshes": [
+      "Postbox"
+    ],
+    "materials": [
+      "f9ead0",
+      "663824",
+      "222634",
+      "bb3622",
+      "b38249"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.harbor.kit.ribs.glb",
+    "path": "shared/assets/harbor_kit/Ribs.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "526a5df720066f156110ec1d743054b9a0035902b52ed95e417949fee82059c4",
+    "meshes": [
+      "Ribs"
+    ],
+    "materials": [
+      "342d29",
+      "202932",
+      "293334",
+      "2d3537",
+      "48423d",
+      "716754",
+      "2f382b"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.harbor.kit.seasidebench.glb",
+    "path": "shared/assets/harbor_kit/SeasideBench.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "0fa76db5951b6ab4da8c4b0db3af5801d99485ed3861fcb89a4c6138c8434459",
+    "meshes": [
+      "SeasideBench"
+    ],
+    "materials": [
+      "222634",
+      "a85e33"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.harbor.kit.shin.glb",
+    "path": "shared/assets/harbor_kit/Shin.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "50dfd4ef92dc31964a6373b5964f1491ab1caeaa31df31a7b76e50f9dbe7103c",
+    "meshes": [
+      "Shin"
+    ],
+    "materials": [
+      "3a3732",
+      "292b2c",
+      "303335"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.harbor.kit.stripedcanvas.glb",
+    "path": "shared/assets/harbor_kit/StripedCanvas.glb",
+    "kind": "model",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "30339684eaf79a8f5a6a420c8363e9cf40639bc33e1eb01138f35a54563b6f7e",
+    "meshes": [
+      "StripedCanvas"
+    ],
+    "materials": [
+      "bb3622",
+      "f0b879",
+      "ecd5a6",
+      "f9ead0"
+    ],
+    "animations": [],
+    "images": [],
+    "skins": []
+  },
+  {
+    "id": "file.shared.assets.oldtown.blend",
+    "path": "shared/assets/OldTown.blend",
+    "kind": "source",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "568c80a47052aa9e47620c0eb940862be744e56bf29ea30ec4ef507491121986"
+  },
+  {
+    "id": "file.shared.audio.coastal.latch.wav",
+    "path": "shared/audio/coastal/latch.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "f2321b1519abec766940ed01ac45548b3b2fb0edc4e5660bedf6241115279f42",
+    "hz": 32000,
+    "channels": 1,
+    "frames": 18240
+  },
+  {
+    "id": "file.shared.audio.coastal.step0.wav",
+    "path": "shared/audio/coastal/step0.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "1f68aed72b07cc832be12bc9285751ca7d2b42cd2f06530e92913066a1280952",
+    "hz": 32000,
+    "channels": 1,
+    "frames": 12480
+  },
+  {
+    "id": "file.shared.audio.coastal.step1.wav",
+    "path": "shared/audio/coastal/step1.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "aadd7d0624356ebe4903d3dfab400ecc28ec59509609b8b9bdcc60e66eaf82b6",
+    "hz": 32000,
+    "channels": 1,
+    "frames": 12480
+  },
+  {
+    "id": "file.shared.audio.coastal.step2.wav",
+    "path": "shared/audio/coastal/step2.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "8fc613a1f33243c2269f316febecca3a66c1106618284146c7db303f3c27133b",
+    "hz": 32000,
+    "channels": 1,
+    "frames": 12480
+  },
+  {
+    "id": "file.shared.audio.coastal.step3.wav",
+    "path": "shared/audio/coastal/step3.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "d8814a9fca2b1332facc8d655b8df37ed494d5e4dd3b6b2dcf8cb6b6e64c7255",
+    "hz": 32000,
+    "channels": 1,
+    "frames": 12480
+  },
+  {
+    "id": "file.shared.audio.coastal.step4.wav",
+    "path": "shared/audio/coastal/step4.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "0627a1d80fc972988f698ece0abe224509ff9ab48679253cbe0da32379e85d38",
+    "hz": 32000,
+    "channels": 1,
+    "frames": 12480
+  },
+  {
+    "id": "file.shared.audio.coastal.timber.wav",
+    "path": "shared/audio/coastal/timber.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "972bfa64c8cf978c3c701c581d7f51fa5ba4d411bd21f00a11e2d4d0620bc6f3",
+    "hz": 32000,
+    "channels": 1,
+    "frames": 84800
+  },
+  {
+    "id": "file.shared.audio.coastal.toll.wav",
+    "path": "shared/audio/coastal/toll.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "bd99abb1f32639e82c7dc21c25a024192d0b21a9387e7001968226ee8fa71cf5",
+    "hz": 32000,
+    "channels": 1,
+    "frames": 185600
+  },
+  {
+    "id": "file.shared.audio.coastal.wash.wav",
+    "path": "shared/audio/coastal/wash.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "5a16cff892ea9084065819cf087c464b70b6702348084055d4e93112c725b727",
+    "hz": 32000,
+    "channels": 2,
+    "frames": 639360
+  },
+  {
+    "id": "file.shared.scripts.blocks.gd",
+    "path": "shared/scripts/blocks.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "13de723857a2e0ca305fc51d8c3000483537b215a8511c6c727e25cdde1f314c",
+    "functions": [
+      "box"
+    ]
+  },
+  {
+    "id": "file.shared.scripts.harbor.gd",
+    "path": "shared/scripts/harbor.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [
+      "file.shared.assets.architecture.basil.glb",
+      "file.shared.assets.architecture.cardinal.glb",
+      "file.shared.assets.architecture.grocer.glb",
+      "file.shared.assets.architecture.juniper.glb",
+      "file.shared.assets.architecture.mariner.glb",
+      "file.shared.assets.architecture.mercantile.glb",
+      "file.shared.assets.architecture.parlor.glb",
+      "file.shared.assets.architecture.saltbox.glb",
+      "file.shared.assets.architecture.seaglass.glb",
+      "file.shared.assets.harbor.kit.arm.glb",
+      "file.shared.assets.harbor.kit.basalt.glb",
+      "file.shared.assets.harbor.kit.beacon.glb",
+      "file.shared.assets.harbor.kit.bell.glb",
+      "file.shared.assets.harbor.kit.elm.glb",
+      "file.shared.assets.harbor.kit.forearm.glb",
+      "file.shared.assets.harbor.kit.gooseneck.glb",
+      "file.shared.assets.harbor.kit.hand.glb",
+      "file.shared.assets.harbor.kit.hydrangea.glb",
+      "file.shared.assets.harbor.kit.lantern.glb",
+      "file.shared.assets.harbor.kit.pickets.glb",
+      "file.shared.assets.harbor.kit.postbox.glb",
+      "file.shared.assets.harbor.kit.ribs.glb",
+      "file.shared.assets.harbor.kit.seasidebench.glb",
+      "file.shared.assets.harbor.kit.shin.glb",
+      "file.shared.assets.harbor.kit.stripedcanvas.glb",
+      "file.shared.scripts.blocks.gd",
+      "file.shared.shaders.coast.sky.gdshader",
+      "file.shared.shaders.pavement.gdshader",
+      "file.shared.shaders.siding.gdshader"
+    ],
+    "sha256": "014b6b57f319da4df7d4f20b2183908f2504baec7d30872499fbb4d74dd25a54",
+    "functions": [
+      "part",
+      "b",
+      "ball",
+      "rod",
+      "build_batches",
+      "wall",
+      "light",
+      "sign_at",
+      "sill",
+      "flowers",
+      "building",
+      "furnished_room",
+      "update_doors",
+      "facade",
+      "bike",
+      "prop",
+      "coast",
+      "lamp",
+      "roadside",
+      "detour",
+      "lighting",
+      "_process",
+      "_ready"
+    ]
+  },
+  {
+    "id": "file.shared.scripts.harbor.audio.gd",
+    "path": "shared/scripts/harbor_audio.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [
+      "file.shared.audio.coastal.latch.wav",
+      "file.shared.audio.coastal.step0.wav",
+      "file.shared.audio.coastal.step1.wav",
+      "file.shared.audio.coastal.step2.wav",
+      "file.shared.audio.coastal.step3.wav",
+      "file.shared.audio.coastal.step4.wav",
+      "file.shared.audio.coastal.timber.wav",
+      "file.shared.audio.coastal.toll.wav",
+      "file.shared.audio.coastal.wash.wav"
+    ],
+    "sha256": "9b6b76f48d95ba555e0de9b24f414bcbce99153be812423d0c37af58ee740a75",
+    "functions": [
+      "_ready",
+      "_exit_tree",
+      "toggle",
+      "reset",
+      "click",
+      "tick"
+    ]
+  },
+  {
+    "id": "file.shared.scripts.harbor.detail.gd",
+    "path": "shared/scripts/harbor_detail.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [
+      "file.shared.scripts.harbor.gd"
+    ],
+    "sha256": "263de8e2a56609ffb26a3a88bec4b5732fbc99bd49860aff7c3a8d55d5f1e257",
+    "functions": [
+      "shrub",
+      "tree",
+      "waterfront",
+      "detail_front",
+      "_ready"
+    ]
+  },
+  {
+    "id": "file.shared.scripts.hero.gd",
+    "path": "shared/scripts/hero.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [
+      "file.shared.shaders.canvas.weave.gdshader"
+    ],
+    "sha256": "79f25f2cb7d3e0f631cf27678e2b757e42d138500fdca1d880853fb97f45805b",
+    "functions": [
+      "joint",
+      "paint",
+      "piece",
+      "box",
+      "oval",
+      "band",
+      "lock",
+      "build_head",
+      "stitch",
+      "build_pack",
+      "build_limb",
+      "_ready",
+      "animate"
+    ]
+  },
+  {
+    "id": "file.shared.scripts.keeper.gd",
+    "path": "shared/scripts/keeper.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [
+      "file.shared.scripts.hero.gd"
+    ],
+    "sha256": "190f46c096e78b8558840c054d63ab90ab5669a480f8ad16b3946f9130144e44",
+    "functions": [
+      "paint",
+      "_ready",
+      "_physics_process"
+    ]
+  },
+  {
+    "id": "file.shared.scripts.keeper.dialogue.gd",
+    "path": "shared/scripts/keeper_dialogue.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "0afa3890fc5ff927e6d07285578a2fdaa2ccf60b6b4080ef9a1f73322d3d5c55",
+    "functions": [
+      "reset",
+      "next_page",
+      "enter",
+      "choice",
+      "replies",
+      "message"
+    ]
+  },
+  {
+    "id": "file.shared.scripts.lab.gd",
+    "path": "shared/scripts/lab.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [
+      "file.shared.scripts.blocks.gd"
+    ],
+    "sha256": "7c5eeeaa6ebf0c23705e9330ce01eff2cf22a43538cbaea743327e01c1f88e42",
+    "functions": [
+      "block",
+      "sign_at",
+      "_ready",
+      "near_door",
+      "_unhandled_key_input",
+      "_physics_process"
+    ]
+  },
+  {
+    "id": "file.shared.scripts.player.gd",
+    "path": "shared/scripts/player.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "67fe31a205f9ae215d926c4fc48c48d58cce0ea10c2c9459ed26576120989413",
+    "functions": [
+      "_ready",
+      "reset",
+      "_unhandled_input",
+      "_physics_process"
+    ]
+  },
+  {
+    "id": "file.shared.scripts.resident.gd",
+    "path": "shared/scripts/resident.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [
+      "file.shared.scripts.hero.gd"
+    ],
+    "sha256": "eefe59b946b77cca50f7f849708743676fd1835d03ba83d21d20cff378c01a7a",
+    "functions": [
+      "paint",
+      "_ready",
+      "configure",
+      "restart",
+      "tick"
+    ]
+  },
+  {
+    "id": "file.shared.scripts.street.gd",
+    "path": "shared/scripts/street.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [
+      "file.shared.scripts.blocks.gd"
+    ],
+    "sha256": "43abf8b29b4e02cfc9c41af40c94d69070765215631a9a8b14024808cfe51f03",
+    "functions": [
+      "box",
+      "signpost",
+      "glow",
+      "house",
+      "_ready"
+    ]
+  },
+  {
+    "id": "file.shared.scripts.town.menu.gd",
+    "path": "shared/scripts/town_menu.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "13cfd86fcdb13cf46c4489ebed90916a80e0c2b38c01573d6429a8cfa8b37cfd",
+    "functions": [
+      "_ready",
+      "show_page",
+      "highlight",
+      "select",
+      "navigate",
+      "shape",
+      "_draw"
+    ]
+  },
+  {
+    "id": "file.shared.shaders.canvas.weave.gdshader",
+    "path": "shared/shaders/canvas_weave.gdshader",
+    "kind": "art",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "c976d7571bd6def33eddba012a040a04dff0dec3963dc04aa629b7e69ac26c53"
+  },
+  {
+    "id": "file.shared.shaders.coast.sky.gdshader",
+    "path": "shared/shaders/coast_sky.gdshader",
+    "kind": "art",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "8fde941c058327b40e59d0cb375c1e4f23270350b8174315a9c938e55e034e3c"
+  },
+  {
+    "id": "file.shared.shaders.pavement.gdshader",
+    "path": "shared/shaders/pavement.gdshader",
+    "kind": "art",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "32834a70af38ea30425c904d54f628ab595c231bc92922a83b3790cc30261037"
+  },
+  {
+    "id": "file.shared.shaders.siding.gdshader",
+    "path": "shared/shaders/siding.gdshader",
+    "kind": "art",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "c32400a0ebe623d95b3e801b850ad971a4e97db301a132f44699daa703cd199f"
+  },
+  {
+    "id": "file.stories.curfew.audio.adam.txt",
+    "path": "stories/curfew/audio/Adam.txt",
+    "kind": "document",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "a4814a24d1a569150a7cce6ad46b00e1fd3b7d538e9fd176eca22684b0e4789f"
+  },
+  {
+    "id": "file.stories.curfew.audio.adam0.wav",
+    "path": "stories/curfew/audio/adam0.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "b2cd2e502656724f41079cee4aa4b20ed83b4eebcb030fb6b5233ae8db3e404c",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 143325
+  },
+  {
+    "id": "file.stories.curfew.audio.adam1.wav",
+    "path": "stories/curfew/audio/adam1.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "fe85bed22e9670ff38a84f98f1747643ed2bfe3bcee739c3f4d1ba743f162e0f",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 158319
+  },
+  {
+    "id": "file.stories.curfew.audio.adam10.wav",
+    "path": "stories/curfew/audio/adam10.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "8f483008585ba0016dad2ca418a641b8283bdb274f2428b45d9497a525178f89",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 214326
+  },
+  {
+    "id": "file.stories.curfew.audio.adam11.wav",
+    "path": "stories/curfew/audio/adam11.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "14e031cb042fd8ca53f8afe6d24780a4fc3fcd8f79064d83305dd9bfeb1222d2",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 124803
+  },
+  {
+    "id": "file.stories.curfew.audio.adam12.wav",
+    "path": "stories/curfew/audio/adam12.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "b3fdcc0c71f6a935b58f80a076e4991f3676d02c7022fb3d6299112921e968d5",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 101871
+  },
+  {
+    "id": "file.stories.curfew.audio.adam13.wav",
+    "path": "stories/curfew/audio/adam13.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "0cd33f1a83eff6b66f2fec08ef4cbdf50dea8ebec3c6d91faf49c72294bea591",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 103194
+  },
+  {
+    "id": "file.stories.curfew.audio.adam14.wav",
+    "path": "stories/curfew/audio/adam14.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "928a786b9e9b0d429404a353e2fb527d1e092e982cce135373989043ed58de37",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 82908
+  },
+  {
+    "id": "file.stories.curfew.audio.adam15.wav",
+    "path": "stories/curfew/audio/adam15.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "50fc3a50ba5bec57f3efa064b409406b09b6eb4d4335c0cbc64a7c77f21dac31",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 185220
+  },
+  {
+    "id": "file.stories.curfew.audio.adam16.wav",
+    "path": "stories/curfew/audio/adam16.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "3711632103753f9b19b43359ffb92062465a13cdec70a94f4a6de690043315ef",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 183897
+  },
+  {
+    "id": "file.stories.curfew.audio.adam17.wav",
+    "path": "stories/curfew/audio/adam17.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "2f30de379de8c62af7bd4e4d7dbe23b06763a3e6049659f3cabd4ff3ca752348",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 123921
+  },
+  {
+    "id": "file.stories.curfew.audio.adam2.wav",
+    "path": "stories/curfew/audio/adam2.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "e66a6a7ff7fed48135c602c03950d392a23d73b3ac49bffc19505fd2220eeace",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 201096
+  },
+  {
+    "id": "file.stories.curfew.audio.adam3.wav",
+    "path": "stories/curfew/audio/adam3.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "2946a5b1e5d3d5f16a2375d94f6c6f86925ccee81c4d9214188cfed3e4dc0b95",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 135387
+  },
+  {
+    "id": "file.stories.curfew.audio.adam4.wav",
+    "path": "stories/curfew/audio/adam4.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "c99626ab3ceffc976188b0ad80b9ad0b1d651638a585e89588a192ca563b8840",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 133623
+  },
+  {
+    "id": "file.stories.curfew.audio.adam5.wav",
+    "path": "stories/curfew/audio/adam5.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "3c9ecd7ec911320780b012ae26ed2e52511c2bf78f54a64e304815b96f6f045e",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 173313
+  },
+  {
+    "id": "file.stories.curfew.audio.adam6.wav",
+    "path": "stories/curfew/audio/adam6.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "f1e9b35a963e49182e7a6b7db51c17c8eb6821572cf2d40db34219eea451b83a",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 165375
+  },
+  {
+    "id": "file.stories.curfew.audio.adam7.wav",
+    "path": "stories/curfew/audio/adam7.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "d5d3bb2f08c691c5922450c56edd79eb13c86579e7f5046bee6259659b48145a",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 143325
+  },
+  {
+    "id": "file.stories.curfew.audio.adam8.wav",
+    "path": "stories/curfew/audio/adam8.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "fbe7ce82eb3163037f174ddc403b17c72888ba68a0017d4035d9868c0f9718b6",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 152145
+  },
+  {
+    "id": "file.stories.curfew.audio.adam9.wav",
+    "path": "stories/curfew/audio/adam9.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "ff5ea05fa4d0ac6324661638cf56992821ebfc24792d64a96c0cdc8ffb036bb3",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 179928
+  },
+  {
+    "id": "file.stories.curfew.audio.buzz.wav",
+    "path": "stories/curfew/audio/buzz.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "77cba8686176e6f8484d6218423457692d1dd5e08d46c8ea5f0552dd1a1edb25",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 72000
+  },
+  {
+    "id": "file.stories.curfew.audio.knock.wav",
+    "path": "stories/curfew/audio/knock.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "4905e4233c7556ce7665f7b1da83770c346cbf5ccace5f565789042e432372eb",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 72000
+  },
+  {
+    "id": "file.stories.curfew.audio.mom0.wav",
+    "path": "stories/curfew/audio/mom0.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "61309376720312a8bf83044f59c0103e7dea6b1c97b70587098aae7a59edc4e2",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 105669
+  },
+  {
+    "id": "file.stories.curfew.audio.mom1.wav",
+    "path": "stories/curfew/audio/mom1.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "c3ba3995582ef9edcc5488e0b0439256fce08d74254a127e47276109520b4e07",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 104691
+  },
+  {
+    "id": "file.stories.curfew.audio.mom2.wav",
+    "path": "stories/curfew/audio/mom2.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "01a1160bbafdb3e7267d5a07d963fe4850e1ecc1f727a1f104878dfd53ea61d8",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 103688
+  },
+  {
+    "id": "file.stories.curfew.audio.mom3.wav",
+    "path": "stories/curfew/audio/mom3.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "5d8b8dd62c8536070cccb48b8301db75548f80dd0848f73defbf0e554428af6b",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 99882
+  },
+  {
+    "id": "file.stories.curfew.audio.mom4.wav",
+    "path": "stories/curfew/audio/mom4.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "0eb7ab0a8cf7207362356bf6111ab9309593c4029bf84f077080280b9b52c279",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 100447
+  },
+  {
+    "id": "file.stories.curfew.audio.mom5.wav",
+    "path": "stories/curfew/audio/mom5.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "22294f39388474ff45e540ac5fda06509a0f7bb6ef458055616c01afcd193c90",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 104083
+  },
+  {
+    "id": "file.stories.curfew.audio.mom6.wav",
+    "path": "stories/curfew/audio/mom6.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "078765f2de59e67d1e54f601d086d6d28cdd4b689874629fc8f235984b9a893c",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 101910
+  },
+  {
+    "id": "file.stories.curfew.audio.mom7.wav",
+    "path": "stories/curfew/audio/mom7.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "490d45a180d47abbabfadc734750b4edca06d8121e32d77cfd2b4b8f71961cd2",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 105354
+  },
+  {
+    "id": "file.stories.curfew.audio.narrator0.wav",
+    "path": "stories/curfew/audio/narrator0.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "550757fd4e5b641daa9fbb062be5d00059fa45db537870dbf600dc503bb28bec",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 112097
+  },
+  {
+    "id": "file.stories.curfew.audio.narrator1.wav",
+    "path": "stories/curfew/audio/narrator1.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "55a0c7d57f3faab9d959537f241afe8df8371bc96ee0bb406d4e66fc6b7667a3",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 100225
+  },
+  {
+    "id": "file.stories.curfew.audio.narrator2.wav",
+    "path": "stories/curfew/audio/narrator2.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "1c2880c463d0d4cf68991b1b67250caf666553401d7de1b80d727b8fafa71627",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 117468
+  },
+  {
+    "id": "file.stories.curfew.audio.narrator3.wav",
+    "path": "stories/curfew/audio/narrator3.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "5484a8812985cf2e9c363fcac551d5d7f32c0270afc72a4a0ad69fd4d243919d",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 107153
+  },
+  {
+    "id": "file.stories.curfew.audio.narrator4.wav",
+    "path": "stories/curfew/audio/narrator4.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "d46daf2a084110f789caf944b48100d1a10680ee0843e235e3145bb73f289dff",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 98670
+  },
+  {
+    "id": "file.stories.curfew.audio.narrator5.wav",
+    "path": "stories/curfew/audio/narrator5.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "20f7b4c8bf3d3f777d1b1a8069b8c89e888d7eebd406d7a5b77af1c8bf7f7d38",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 116987
+  },
+  {
+    "id": "file.stories.curfew.audio.narrator6.wav",
+    "path": "stories/curfew/audio/narrator6.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "c0ec211d45d003004b580ec5796cccc488d13b7fab84910f96beb0776b05362e",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 106605
+  },
+  {
+    "id": "file.stories.curfew.audio.narrator7.wav",
+    "path": "stories/curfew/audio/narrator7.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "f23788ae4192f303dfdbf6f43f1697ea271c6ed464dafb5ea7b10dff68a488b3",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 86666
+  },
+  {
+    "id": "file.stories.curfew.audio.narrator8.wav",
+    "path": "stories/curfew/audio/narrator8.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "27a79a3124e49baa4ea7a4f9c5a9636411bbfbb70b4552353b8121a14345cb16",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 100688
+  },
+  {
+    "id": "file.stories.curfew.audio.narrator9.wav",
+    "path": "stories/curfew/audio/narrator9.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "c612f8043cff9a6ec32276291f44975c78bb9e9736fd72475edd9100ba553e7c",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 105801
+  },
+  {
+    "id": "file.stories.curfew.audio.static.wav",
+    "path": "stories/curfew/audio/static.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "e3a7546322ebc9073f431390b2f8ab33594e4d6351a7720316475e7c9b74492f",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 72000
+  },
+  {
+    "id": "file.stories.curfew.audio.vale0.wav",
+    "path": "stories/curfew/audio/vale0.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "2be8686d32bb7e9222c8ed5523e44fd7bd64127aceb67f89aa466bbe63f3e07c",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 110748
+  },
+  {
+    "id": "file.stories.curfew.audio.vale1.wav",
+    "path": "stories/curfew/audio/vale1.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "09fd9ce84fcaba3bf48597fddfd6493593f69a2b1626a7eefccbd0a19ee1e5d5",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 107480
+  },
+  {
+    "id": "file.stories.curfew.audio.vale2.wav",
+    "path": "stories/curfew/audio/vale2.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "64da76c4d268c6fd48834ed54a88ca04c7ac34665829bd4a098c1f9552bb5e36",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 110226
+  },
+  {
+    "id": "file.stories.curfew.audio.vale3.wav",
+    "path": "stories/curfew/audio/vale3.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "860ebe68bb6d6c5581ab550791de6db06ada9d17e2ec0f10d55aa4b0b9d9fae3",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 107150
+  },
+  {
+    "id": "file.stories.curfew.audio.vale4.wav",
+    "path": "stories/curfew/audio/vale4.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "5327ce817645765cb38e1873b6f4ba4fef5057c8f567f87b10c71625a9dd9cde",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 110429
+  },
+  {
+    "id": "file.stories.curfew.audio.vale5.wav",
+    "path": "stories/curfew/audio/vale5.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "7f580743cd2ef10e76ddd9e9960de2085f46bea058c3d343da040eb0e9726661",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 108908
+  },
+  {
+    "id": "file.stories.curfew.audio.vale6.wav",
+    "path": "stories/curfew/audio/vale6.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "072df699186d00b60e0312299a4843fe549000bb7d11e790466e2505257c30eb",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 81096
+  },
+  {
+    "id": "file.stories.curfew.audio.vale7.wav",
+    "path": "stories/curfew/audio/vale7.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "18bbe89d022bf3cf4c18d006e9712a362f12ef64324d9b5bb27447d44a12a452",
+    "hz": 24000,
+    "channels": 1,
+    "frames": 104807
+  },
+  {
+    "id": "file.stories.curfew.curfew.gd",
+    "path": "stories/curfew/curfew.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [
+      "file.scenes.gameplaylab.tscn",
+      "file.shared.scripts.harbor.audio.gd",
+      "file.shared.scripts.harbor.detail.gd",
+      "file.shared.scripts.keeper.dialogue.gd",
+      "file.shared.scripts.keeper.gd",
+      "file.shared.scripts.resident.gd",
+      "file.shared.scripts.town.menu.gd",
+      "file.stories.curfew.story.director.gd",
+      "file.stories.lost.property.scripts.lost.prompt.gd",
+      "file.stories.lost.property.scripts.lost.property.gd",
+      "file.stories.thursday.jars.scripts.jars.gd"
+    ],
+    "sha256": "0484432c79af618faadcae5feb026f999c5c6e4a4d7e1af6600cfad52b16e09e",
+    "functions": [
+      "setup_portrait",
+      "talk",
+      "label",
+      "badge",
+      "_ready",
+      "library",
+      "menu_choice",
+      "toggle_audio",
+      "record_lost",
+      "close_lost",
+      "launch",
+      "scene_done",
+      "freeze",
+      "begin",
+      "finish",
+      "reveal",
+      "nearby",
+      "interact",
+      "record_jars",
+      "_input",
+      "_physics_process",
+      "update_story",
+      "_process"
+    ]
+  },
+  {
+    "id": "file.stories.curfew.curfew.tscn",
+    "path": "stories/curfew/Curfew.tscn",
+    "kind": "scene",
+    "status": "unverified",
+    "deps": [
+      "file.scenes.player.tscn",
+      "file.stories.curfew.curfew.gd"
+    ],
+    "sha256": "40dfd61b0074f247b79aaaaa2a01ed37ab45ceebe27a3b291d889b7e4385194f"
+  },
+  {
+    "id": "file.stories.curfew.story.director.gd",
+    "path": "stories/curfew/story_director.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [
+      "file.audio.inthistown.numbers.mp3",
+      "file.shared.scripts.hero.gd",
+      "file.shared.scripts.resident.gd",
+      "file.stories.curfew.story.words.gd",
+      "file.stories.lost.property.scripts.lost.prompt.gd",
+      "file.stories.curfew.audio.buzz.wav",
+      "file.stories.curfew.audio.static.wav",
+      "file.stories.curfew.audio.knock.wav"
+    ],
+    "sha256": "a92248f858f875480240adc25ac12dfae54bcd7f35ae4d505dec17549135d23e",
+    "functions": [
+      "signaling",
+      "flash_phone",
+      "setup",
+      "title",
+      "update_word",
+      "voice",
+      "start",
+      "show_line",
+      "frame_shot",
+      "choose",
+      "advance",
+      "stop",
+      "_process"
+    ]
+  },
+  {
+    "id": "file.stories.curfew.story.words.gd",
+    "path": "stories/curfew/story_words.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "319a35e57e0f8109fe722f4e5cceae9336356d8823e02c5feb8b9acb9540dc16",
+    "functions": []
+  },
+  {
+    "id": "file.stories.lost.property.audio.adam.air.wav",
+    "path": "stories/lost_property/audio/adam_air.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "f11d945bf7731d27d65665f8afc9213b014c775c1ba2778863bdd9866ea5c40b",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 90846
+  },
+  {
+    "id": "file.stories.lost.property.audio.adam.badges.wav",
+    "path": "stories/lost_property/audio/adam_badges.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "462b7d9e5da1295a56467d938461921083afe6ea8863aaf90ab15124f67ec56e",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 85995
+  },
+  {
+    "id": "file.stories.lost.property.audio.adam.bowing.wav",
+    "path": "stories/lost_property/audio/adam_bowing.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "a1e7d280acde838e0da29bd124e73105af88af568fa2e3680782af6669921e21",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 564480
+  },
+  {
+    "id": "file.stories.lost.property.audio.adam.brass.wav",
+    "path": "stories/lost_property/audio/adam_brass.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "a5900318afd92bad8f4e1a5dc156b6213e6c6c3757d6ce0da26abd077eb72f19",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 139797
+  },
+  {
+    "id": "file.stories.lost.property.audio.adam.coat.wav",
+    "path": "stories/lost_property/audio/adam_coat.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "a8fdeda5867c5fd861ae974c043a032a60d415283936217c909890f4207c5e86",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 82467
+  },
+  {
+    "id": "file.stories.lost.property.audio.adam.copies.wav",
+    "path": "stories/lost_property/audio/adam_copies.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "7dcaa740e73412a5d526332d58f12ce2cc989584b17a587e5d4913efc85151d3",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 684432
+  },
+  {
+    "id": "file.stories.lost.property.audio.adam.desk.wav",
+    "path": "stories/lost_property/audio/adam_desk.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "cfb821aa96855f854b7715e82797d2a0da2116f8d9904b394d41428795e71ad0",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 52919
+  },
+  {
+    "id": "file.stories.lost.property.audio.adam.initial.wav",
+    "path": "stories/lost_property/audio/adam_initial.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "e5a9ab4ef93ee27ee8df2e97776ef8e5fbbf223e173e00250ae8a1ae482eaf30",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 112896
+  },
+  {
+    "id": "file.stories.lost.property.audio.adam.owners.wav",
+    "path": "stories/lost_property/audio/adam_owners.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "2c55a61416b7a4dc573ddf8949d140281d6138f0191c077292070796083ed329",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 102312
+  },
+  {
+    "id": "file.stories.lost.property.audio.adam.rain.wav",
+    "path": "stories/lost_property/audio/adam_rain.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "1bd67a52d5846cf98d81fe4bcba7b8b58f99c765195d4e7fc2022c343a38ab1d",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 125685
+  },
+  {
+    "id": "file.stories.lost.property.audio.adam.reverse.wav",
+    "path": "stories/lost_property/audio/adam_reverse.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "d16a209678b1594e0fb418af7c857dcbafd0b9c0b7fa155c2830defa3f9da08b",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 698544
+  },
+  {
+    "id": "file.stories.lost.property.audio.adam.rule.wav",
+    "path": "stories/lost_property/audio/adam_rule.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "39f62ae5049b18eab1557f95e5d1768de26343487190ce1fdd4a1dbd40266156",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 184779
+  },
+  {
+    "id": "file.stories.lost.property.audio.adam.school.wav",
+    "path": "stories/lost_property/audio/adam_school.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "c2e5925124cab0a36d87f686f5703a78fab6025c4b16edfe1a950874282c2bcc",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 83088
+  },
+  {
+    "id": "file.stories.lost.property.audio.adam.shop.wav",
+    "path": "stories/lost_property/audio/adam_shop.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "00766791d6707270a5ad7bf758c6fdd111478030d52ae0f901ae4d6e3e2e591a",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 76733
+  },
+  {
+    "id": "file.stories.lost.property.audio.adam.silence.wav",
+    "path": "stories/lost_property/audio/adam_silence.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "5ce3a604bb7aabd2457fb2c9326d2e2e085054fcdfa824128599c835e58a0318",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 47187
+  },
+  {
+    "id": "file.stories.lost.property.audio.adam.sleeve.wav",
+    "path": "stories/lost_property/audio/adam_sleeve.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "d167416b1c3139524888886faacdb659020ead4a8694da2720d9feb46bb055f4",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 56007
+  },
+  {
+    "id": "file.stories.lost.property.audio.adam.stop.wav",
+    "path": "stories/lost_property/audio/adam_stop.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "328e65714c5bc0ce791240de08d237ab36f68d865b4c921751175b935c1701fb",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 56889
+  },
+  {
+    "id": "file.stories.lost.property.audio.adam.tooth.wav",
+    "path": "stories/lost_property/audio/adam_tooth.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "4738b5fdf1d43e4aa6c206e54baea2863f902bf79a754ed38c1fc70d2ab83513",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 105400
+  },
+  {
+    "id": "file.stories.lost.property.audio.adam.tooth.back.wav",
+    "path": "stories/lost_property/audio/adam_tooth_back.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "85515582dd26e5a541f6e55f8d250f6c131385af299488c05c577066683c8126",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 59094
+  },
+  {
+    "id": "file.stories.lost.property.audio.adam.uniforms.wav",
+    "path": "stories/lost_property/audio/adam_uniforms.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "3d4b555d6593ea9e80f1297a076c026e56aeec5aab67424cd7eab8a3b0fec67c",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 79380
+  },
+  {
+    "id": "file.stories.lost.property.audio.adam.window.wav",
+    "path": "stories/lost_property/audio/adam_window.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "3c914591fcce103339a6981d742d74550d30a8708061c446cc31804cbe506341",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 86436
+  },
+  {
+    "id": "file.stories.lost.property.audio.previews.lost.property.voice.preview.wav",
+    "path": "stories/lost_property/audio/previews/Lost Property - Voice Preview.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "4b9d41bc942e9169db453943008d2f17a2245594154128a0a9d2b6f8759147ea",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 854764
+  },
+  {
+    "id": "file.stories.lost.property.audio.sully.present.wav",
+    "path": "stories/lost_property/audio/sully_present.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "e1355b56ccae27e5fe8380407d3daa82311b1f3fbaf74e349deddd3a850823b0",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 135936
+  },
+  {
+    "id": "file.stories.lost.property.audio.valf.arms.wav",
+    "path": "stories/lost_property/audio/valf_arms.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "c4d3b0e4c7f355ccb537cf50c181393711d85f70faff010ea2e5a2f3546cdeb5",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 71838
+  },
+  {
+    "id": "file.stories.lost.property.audio.valf.bow.wav",
+    "path": "stories/lost_property/audio/valf_bow.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "c00744c2c354e1053906f2b8b6200c2e81f35fceb1af6d42e582ebfa38e07dda",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 106722
+  },
+  {
+    "id": "file.stories.lost.property.audio.valf.detention.wav",
+    "path": "stories/lost_property/audio/valf_detention.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "8b17b19a84d31ba1f991241b9c00ffc04907e30c5db9bcf5835d9b5ef2a8130d",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 142883
+  },
+  {
+    "id": "file.stories.lost.property.audio.valf.duck.wav",
+    "path": "stories/lost_property/audio/valf_duck.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "d463485681e4785911b7b4ac9b8ec1c1326613e6ee2d6bb1d158500e9079f5cf",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 58653
+  },
+  {
+    "id": "file.stories.lost.property.audio.valf.finals.wav",
+    "path": "stories/lost_property/audio/valf_finals.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "acef7fe78a34b91473d23c2dc3f18022ab3451d84a40ad128825ad6aebbd05f7",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 85554
+  },
+  {
+    "id": "file.stories.lost.property.audio.valf.initial.wav",
+    "path": "stories/lost_property/audio/valf_initial.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "e083c51b5aa3353fd30f2efbc8b8d367023e25bb0d713a44b23f9d3bf857bc89",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 88640
+  },
+  {
+    "id": "file.stories.lost.property.audio.valf.now.wav",
+    "path": "stories/lost_property/audio/valf_now.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "e1b7f6dc72353a38531b83f91e63de20363a155b7287a6e133db1e0523638c04",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 41013
+  },
+  {
+    "id": "file.stories.lost.property.audio.valf.pin.wav",
+    "path": "stories/lost_property/audio/valf_pin.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "1e6e16e3a03cbf71dc7c905962f8776bf2ead4b9e87b86cca514c8947b35c6c7",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 97019
+  },
+  {
+    "id": "file.stories.lost.property.audio.valf.test.wav",
+    "path": "stories/lost_property/audio/valf_test.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "000a3a14baa20761628332516fbb2e7690fc2a208f56795aa53e5416a12c01ba",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 112896
+  },
+  {
+    "id": "file.stories.lost.property.audio.valf.warning.wav",
+    "path": "stories/lost_property/audio/valf_warning.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "c65dc2c9c1d494d65a45ffe019cbbd9d09c4783b4f105685418883fa9b761b8c",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 172431
+  },
+  {
+    "id": "file.stories.lost.property.scripts.lost.dialogue.gd",
+    "path": "stories/lost_property/scripts/lost_dialogue.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "2457b9f40ae9cb5fd024decf35ccc93269cc64b4e52718b8afca483e574b926b",
+    "functions": [
+      "word_at",
+      "_ready",
+      "speak"
+    ]
+  },
+  {
+    "id": "file.stories.lost.property.scripts.lost.prompt.gd",
+    "path": "stories/lost_property/scripts/lost_prompt.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "745143ab101b5b6b28abc93cef7c5466f5d69fad78cb33dbe81d8de039108cc2",
+    "functions": [
+      "_ready",
+      "width_of",
+      "dismiss",
+      "track",
+      "present",
+      "_draw"
+    ]
+  },
+  {
+    "id": "file.stories.lost.property.scripts.lost.property.gd",
+    "path": "stories/lost_property/scripts/lost_property.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [
+      "file.audio.inthistown.numbers.mp3",
+      "file.shared.audio.coastal.latch.wav",
+      "file.stories.curfew.audio.knock.wav",
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "file.stories.lost.property.scripts.lost.prompt.gd",
+      "file.stories.lost.property.scripts.lost.stage.gd"
+    ],
+    "sha256": "3fc05dd63db149f52967cb033709af8362d39296eee61dce94bdd74e0a3cd91b",
+    "functions": [
+      "_ready",
+      "whistle_sound",
+      "enter",
+      "say",
+      "shot",
+      "_physics_process",
+      "step",
+      "street",
+      "pose",
+      "play_tone",
+      "knock_puzzle",
+      "classroom",
+      "update_hint"
+    ]
+  },
+  {
+    "id": "file.stories.lost.property.scripts.lost.stage.gd",
+    "path": "stories/lost_property/scripts/lost_stage.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [
+      "file.shared.scripts.hero.gd"
+    ],
+    "sha256": "1c31ccdf9666b06d904a300146dbade585256316a9626e881274c01b11fa3954",
+    "functions": [
+      "build_classroom",
+      "block",
+      "tag",
+      "person",
+      "make_desk",
+      "build",
+      "build_street"
+    ]
+  },
+  {
+    "id": "file.stories.raw.stories.01.thursday.jars.md",
+    "path": "stories/Raw Stories/01_thursday_jars.md",
+    "kind": "document",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "a9f0b3eebadd105b04789d105cccb5c84a9607790b2e9c29fc779b23109dd3d9"
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.adam0.wav",
+    "path": "stories/thursday_jars/audio/adam0.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "e4d38d31030b5d777eb8875eeb51bb2f53e032030d6ac173ff0f8c894fc2e276",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 835254
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.adam1.wav",
+    "path": "stories/thursday_jars/audio/adam1.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "98f3a3ab3497581dd922c5450e96f824cd6e54eed65042e128b53ce8223ed61e",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 633717
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.adam2.wav",
+    "path": "stories/thursday_jars/audio/adam2.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "852a0dbbd5869b27ab0c4860743b0c4299e8dc1482b445f7e23e5731fceab02e",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 753669
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.adam3.wav",
+    "path": "stories/thursday_jars/audio/adam3.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "2809a4fca6c7738ccf8a7f937db6e85351fceb96cb7496bae0a2b6f402fab39c",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 542430
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.adam4.wav",
+    "path": "stories/thursday_jars/audio/adam4.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "f406e10d698b580b45a48d1fa029563585d9a75467c7d533d7c06193c3269c25",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 153027
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.adam5.wav",
+    "path": "stories/thursday_jars/audio/adam5.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "67d5215d053b6c8254e9849dd0cc0d9f6ce1a3176d2ed10a2fa0520a32aa5ba0",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 315756
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.adam6.wav",
+    "path": "stories/thursday_jars/audio/adam6.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "fc9462ed429de3446d3b5a8e314aabfee55ad4d7008f63cd36cddbd76eaeafc0",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 142443
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.dialogue.json",
+    "path": "stories/thursday_jars/audio/dialogue.json",
+    "kind": "data",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "9a315ec65cfd0c6326f24e728a61fa48be8230f859c661b594335030b24e44c3"
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.driver.2163bc416c2170a5.wav",
+    "path": "stories/thursday_jars/audio/driver_2163bc416c2170a5.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "18d64cec436502a0f95c151c88e376a3208a472d3321bcfc02bf5017c969137f",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 152586
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.driver.434551938540c747.wav",
+    "path": "stories/thursday_jars/audio/driver_434551938540c747.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "0052e770aeddf57f6b643227697551f30af08a71e4250cde28f115adb967a255",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 156114
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.driver.464ef81f564935bb.wav",
+    "path": "stories/thursday_jars/audio/driver_464ef81f564935bb.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "87d4d9a0752b95dada855d869d3fd200e0f2651e49f2cd3b322d4eb73fb2869c",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 120834
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.finch.1331ab6c7b606220.wav",
+    "path": "stories/thursday_jars/audio/finch_1331ab6c7b606220.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "09ac9c2e289456213a85d3d8ab3f6e433bc2775679702e9d3b0d7429e351598e",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 145530
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.finch.8ae609687690b15d.wav",
+    "path": "stories/thursday_jars/audio/finch_8ae609687690b15d.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "b067ad5488c3477642e5460d4e62b8122e51f2b61f7e5d103baa00fcd0065415",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 117306
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.finch.c13c2e30c9aab464.wav",
+    "path": "stories/thursday_jars/audio/finch_c13c2e30c9aab464.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "6833156ba182cf523931b6de63681a8a3482388c8183b57c72280eca26f79613",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 177282
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.01a9d07d44507749.wav",
+    "path": "stories/thursday_jars/audio/leo_01a9d07d44507749.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "9b6d868a1ad5cc978d5182eee25bd224d1f97030415755d44de6625cf5504191",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 138474
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.0ef116ac72cc1f9b.wav",
+    "path": "stories/thursday_jars/audio/leo_0ef116ac72cc1f9b.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "193b1848f50eb01da617ffaa96c0fdadd3655991863f8b832b665ee9e46dcf04",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 156114
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.166a551866b5ef57.wav",
+    "path": "stories/thursday_jars/audio/leo_166a551866b5ef57.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "f58ec22489490b39d58ccc91e268871925cf0743b64e524ff7ccd32eca13940b",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 110250
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.1ddd6f423226af7f.wav",
+    "path": "stories/thursday_jars/audio/leo_1ddd6f423226af7f.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "7a3985b360d980860b4010d77cf32380cb0d78b51814f17197e648c6151d833c",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 177282
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.21cac7afc7569210.wav",
+    "path": "stories/thursday_jars/audio/leo_21cac7afc7569210.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "7d2d323aa2b66890ef8156a6cfa1527cc2021c95504c9111c7c0c26fd04c65ed",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 191394
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.2eda2abf83fbcc11.wav",
+    "path": "stories/thursday_jars/audio/leo_2eda2abf83fbcc11.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "abbd4d516bbf579c01c061b21fe51f1d95bc4ad9cc33fbfe52fb30505584abd5",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 89082
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.310516b9101ff10d.wav",
+    "path": "stories/thursday_jars/audio/leo_310516b9101ff10d.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "d0b9b550356548228a6d440e299e6d626d126e8fda8393ee56011aa36644eace",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 159642
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.35f4812415251ebd.wav",
+    "path": "stories/thursday_jars/audio/leo_35f4812415251ebd.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "1ab53eaf90d5bb147ed6f29e4fccae2f4ae52df70cf589f36e84c5acb5e6f315",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 159642
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.3809b755a8855336.wav",
+    "path": "stories/thursday_jars/audio/leo_3809b755a8855336.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "43f15fba5ad4d12285c2778a8b3af47ca8118aa704e858bd008b2988e4527410",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 163170
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.3bbff0f6572506e6.wav",
+    "path": "stories/thursday_jars/audio/leo_3bbff0f6572506e6.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "b066fa4a1470e099acfd0eebba07495aff87bade50b99eb29cfffd02ee70a081",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 166698
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.3d695663c525d73d.wav",
+    "path": "stories/thursday_jars/audio/leo_3d695663c525d73d.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "f5f2f68f192d920edf41e3548f663ac6a8830b64a24e7de762daccd2de4477ff",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 117306
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.44fd9fef76b9df0e.wav",
+    "path": "stories/thursday_jars/audio/leo_44fd9fef76b9df0e.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "d7357912f543e4a6c344effad720e704e9043826c69a91d2e52b7861ad5dc865",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 138474
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.45b6f75c122a2fee.wav",
+    "path": "stories/thursday_jars/audio/leo_45b6f75c122a2fee.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "8089e843fbdf08a2acb2e62e7d70d5cbeb4564215f8df53034ca4f3084cd8304",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 145530
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.508aae82132bd56e.wav",
+    "path": "stories/thursday_jars/audio/leo_508aae82132bd56e.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "dd7560254c4f7830c51e90d9bc5660dc04e5c621be7b8e2be081f72ecfe2c998",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 113778
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.5d8369a86586675a.wav",
+    "path": "stories/thursday_jars/audio/leo_5d8369a86586675a.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "8e14ce4cd1db113eaae17e8bcdea87320f3aac7864ba0c1aeedc9d2132259525",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 142002
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.5dc54640e4716327.wav",
+    "path": "stories/thursday_jars/audio/leo_5dc54640e4716327.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "9270bc4dbf217ca96c4683d093fefbba673a9a5b2d1ce04f4653c90e4ce273ce",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 159642
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.638553a2f7678bd5.wav",
+    "path": "stories/thursday_jars/audio/leo_638553a2f7678bd5.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "aec05d683af04522d0395ef85be65bda068c821f7f04c0c5bfd4e21970ea9bec",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 110250
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.644722108c1c6370.wav",
+    "path": "stories/thursday_jars/audio/leo_644722108c1c6370.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "9243ec1a8b43bf99d91adc41e4cdf8247f4b8ef7f8472587be19d6610665646c",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 156114
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.6569cc4ed2122df4.wav",
+    "path": "stories/thursday_jars/audio/leo_6569cc4ed2122df4.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "261927614c9f582b679361d79aa9355ab688f6d4716e5b1ca3a21a065686d9fd",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 159642
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.6dbcfe109c759c8f.wav",
+    "path": "stories/thursday_jars/audio/leo_6dbcfe109c759c8f.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "088a92790472d2313572cc69a7ba6721ba1f0672540d3792dc8f83d49c992410",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 163170
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.7657bb18b1daab41.wav",
+    "path": "stories/thursday_jars/audio/leo_7657bb18b1daab41.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "cafbaf55d6ece125bf361f80896180552c818bb1076b57428dc44726932f8abe",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 134946
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.788614d1ca62496d.wav",
+    "path": "stories/thursday_jars/audio/leo_788614d1ca62496d.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "3b3cf2fe5f7fcc6b330107c7560386e490c7797819cd2492357af6a141d52aa4",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 198450
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.810960b94e85e68a.wav",
+    "path": "stories/thursday_jars/audio/leo_810960b94e85e68a.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "c34f1e3eab90d2a00bea79fda260ad1f3d1072e67429af1ccbbde141ac3eafe0",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 110250
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.84462cd48f9bd80c.wav",
+    "path": "stories/thursday_jars/audio/leo_84462cd48f9bd80c.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "9869abf0cabffaca993431b4899f92a5074b4fb77a6e26447ce49b131ed46d4f",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 163170
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.8ffa1f05f40f9d0d.wav",
+    "path": "stories/thursday_jars/audio/leo_8ffa1f05f40f9d0d.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "d8af3c064500ca98a6677e868564046bc7584a65e348a0d87fa3087a133c417d",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 166698
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.99475c34301c5ec1.wav",
+    "path": "stories/thursday_jars/audio/leo_99475c34301c5ec1.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "bc9445d7958dc3df411f7c39b8aa8c906fa72e1f1b8398626b763c95ebf96483",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 124715
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.a2086d0a7c2470cf.wav",
+    "path": "stories/thursday_jars/audio/leo_a2086d0a7c2470cf.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "621bafd81e2c2f0a9e711cfdd6ef2174f5031c293fd4269bef02d0cd7a44dfe2",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 92610
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.acc517fb9460a1df.wav",
+    "path": "stories/thursday_jars/audio/leo_acc517fb9460a1df.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "990e5d909a3bc7ee5d1f680a01ec8908f3060bcc693dd872f4785b12d058b5a0",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 170226
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.b09354155612b8cb.wav",
+    "path": "stories/thursday_jars/audio/leo_b09354155612b8cb.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "be18c7481776afe972a2772a93de9214288b18747e5f0851e326a7557949bbe0",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 92610
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.b73e3adca1b44466.wav",
+    "path": "stories/thursday_jars/audio/leo_b73e3adca1b44466.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "81282ef2383f3bf270703b917d0a9cd34fb1d951d18824e5d858e23ce787e8a8",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 170226
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.b8f33e118ee6efff.wav",
+    "path": "stories/thursday_jars/audio/leo_b8f33e118ee6efff.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "59ed56dc4b54020f4d63008ddde82e87ea2fa76650bed96072f2b4f28fb5b1bc",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 163170
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.ba681ebc629db5d0.wav",
+    "path": "stories/thursday_jars/audio/leo_ba681ebc629db5d0.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "97cc4f3910f058b21e6fefceec8abd06510c4abbff11f931aa9be1d568293fbc",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 117306
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.c0fb0a13a54dc0ce.wav",
+    "path": "stories/thursday_jars/audio/leo_c0fb0a13a54dc0ce.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "011f6e3fc683353afa13036d20883f1b94e0946b8e91b402d86aa8f13f7dd772",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 106722
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.c4e2bc43bfc2fade.wav",
+    "path": "stories/thursday_jars/audio/leo_c4e2bc43bfc2fade.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "b0fa56c037de3b62b20c4bdac2a1b87875e74e92fb8c02949e5f19e8606b1118",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 156114
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.c5f485740d74f43a.wav",
+    "path": "stories/thursday_jars/audio/leo_c5f485740d74f43a.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "0bfd3e4fee049a594420737246ca9d7c44ff9e3dde0b4166a026a826250f1476",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 138474
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.c67f08330831eb48.wav",
+    "path": "stories/thursday_jars/audio/leo_c67f08330831eb48.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "c651954a8b8dbf0e4b2b94012b487720b408cc31527376882dbc12bf6eeff7fe",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 149058
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.db136262761b5a48.wav",
+    "path": "stories/thursday_jars/audio/leo_db136262761b5a48.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "cef935ce47548341a1c058de8425e9727a5b5ca30f28b48d0aa9fd44774a565e",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 170226
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.e9d49b7dcc6c3a86.wav",
+    "path": "stories/thursday_jars/audio/leo_e9d49b7dcc6c3a86.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "788ea13dcc759fe2bebf3bbd3b9d882a4ef8d4e7ae36cc5e3305ba7c1c930d79",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 138474
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.eeca1078867f55eb.wav",
+    "path": "stories/thursday_jars/audio/leo_eeca1078867f55eb.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "9a9d8c4b4d30a1b33c1d4efa5a9b0e71e35f4f7d23812e08dcd1403b78022c86",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 134946
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.f377dd759ab1a1fb.wav",
+    "path": "stories/thursday_jars/audio/leo_f377dd759ab1a1fb.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "679018a8a3e1815aaedbfbd6777a5449f1858b9000617fc45386d958d8beae4a",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 152586
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.f458120e549317f5.wav",
+    "path": "stories/thursday_jars/audio/leo_f458120e549317f5.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "ab7dfc73f77de70bff0cd0a2f5216b84ac88979ee29a587511315ad161844e39",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 149058
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.f57ca8a311039b2d.wav",
+    "path": "stories/thursday_jars/audio/leo_f57ca8a311039b2d.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "0deafe53eee08c6754b0cb76ad291302b819ca0c255a04f2a2ff1ad4363c964e",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 78498
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.f6a7bf339c5f8292.wav",
+    "path": "stories/thursday_jars/audio/leo_f6a7bf339c5f8292.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "d37f2ab8306267aa1ce71f30265dd5817651a0f012a479834c97d587a7e04522",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 166698
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.leo.ffcc136ed64b4448.wav",
+    "path": "stories/thursday_jars/audio/leo_ffcc136ed64b4448.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "696808af58de2d10c8339ac3556806ddf485fcbab698ceff878ac0a52f9a6e17",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 201978
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.milo.0c6434bb8407e2c2.wav",
+    "path": "stories/thursday_jars/audio/milo_0c6434bb8407e2c2.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "abfdad1692024f3cc191e3ae79ece07b5da674bb1981d2e967fd95cd54012d1f",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 149058
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.milo.15d1e923da6f3d2c.wav",
+    "path": "stories/thursday_jars/audio/milo_15d1e923da6f3d2c.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "65d6b5689087b55bcff6c8982288360910d46e6fd4aff63fda21ab7bc3fcd64b",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 89082
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.milo.1cd936261b416bdd.wav",
+    "path": "stories/thursday_jars/audio/milo_1cd936261b416bdd.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "f3c44262331dde0ab330f3bb0252a4eb5406470e06eed7c3dd1992ceff1211e6",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 117306
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.milo.1ce9d44ba7ae6e00.wav",
+    "path": "stories/thursday_jars/audio/milo_1ce9d44ba7ae6e00.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "c5a827beeba92286af6c4f2c3f528c932bf4fa34441fd6214857bcfcef7f133d",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 165551
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.milo.452f46716e440f47.wav",
+    "path": "stories/thursday_jars/audio/milo_452f46716e440f47.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "fd315848d8345433aaf8546f0e736c7fc8102196f6c95dc783ecf21d6d2745a7",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 71442
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.milo.5bd794c62895428c.wav",
+    "path": "stories/thursday_jars/audio/milo_5bd794c62895428c.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "de277f08e3addf0e32f76a37bd21d7fae04eeaebbf8f951259589c99be3491df",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 127890
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.milo.61aa06c5210676c2.wav",
+    "path": "stories/thursday_jars/audio/milo_61aa06c5210676c2.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "22edfd5fb985b1fdc671ec855a9a17334c98def7fd31fc88652971a358d34742",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 117306
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.milo.6d3221ec58b5860c.wav",
+    "path": "stories/thursday_jars/audio/milo_6d3221ec58b5860c.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "596331fcb71ebefdaf9a833e99b95e5fb2f46177528cbf344d600c9833afa68b",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 134946
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.milo.7b22b717d376a1f7.wav",
+    "path": "stories/thursday_jars/audio/milo_7b22b717d376a1f7.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "970b726cff70b5d918f55f067e921bf0eecd18cdb5abc70f8ce8b0a973046d0a",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 89082
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.milo.8d5e8d9271656acc.wav",
+    "path": "stories/thursday_jars/audio/milo_8d5e8d9271656acc.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "1e9b5445baf3580ee12e1901f79acae493e4d4abd586c37feed73406e389a7d6",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 134946
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.milo.964b049da4259e57.wav",
+    "path": "stories/thursday_jars/audio/milo_964b049da4259e57.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "ea1733801b44607e78f75fed2a01ea7f9ba57b8972064032c52ca0936b5ea071",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 145530
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.milo.a32751093dc0103d.wav",
+    "path": "stories/thursday_jars/audio/milo_a32751093dc0103d.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "f9218dabcde48cd18b1ce2e283593359b24fe70058bf396e80049efff2360a89",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 155718
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.milo.a60f340d548e6c30.wav",
+    "path": "stories/thursday_jars/audio/milo_a60f340d548e6c30.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "d2ecf8c14664dcf31913a4d272cfdd24029a048190b41e65197e8eaab1c5728a",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 145530
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.milo.bce1b3eeffd86e71.wav",
+    "path": "stories/thursday_jars/audio/milo_bce1b3eeffd86e71.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "5fd4b37c97d6e6c1dfbfd7420fbf2b1aa85b6bdb0ff70d7abd2de5f005ea9c71",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 124362
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.milo.e9c1e780a3ddea7e.wav",
+    "path": "stories/thursday_jars/audio/milo_e9c1e780a3ddea7e.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "cfa73dba5fc2fdec8797d7de409c114d4f2335f4f1efccefc07f0c09b8bde998",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 156114
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.milo.f17a1026acd8050b.wav",
+    "path": "stories/thursday_jars/audio/milo_f17a1026acd8050b.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "3202f040fb013672d625ab6650b4629e6ce3ee3d025ed2ec4f22240cd78e0bf1",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 142002
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.milo.f9b4a192236778af.wav",
+    "path": "stories/thursday_jars/audio/milo_f9b4a192236778af.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "bac7bf5f3af40931ac92a5beb438a06bd97b3194d324cb65857f496217c092dc",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 131418
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.milo.fcbb11d6ce3b0da8.wav",
+    "path": "stories/thursday_jars/audio/milo_fcbb11d6ce3b0da8.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "250a8f323110addece0c615dc716f43f763ff87cacc16d25c1d92468a75c6360",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 170226
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.mom.04ed9a6ac277e489.wav",
+    "path": "stories/thursday_jars/audio/mom_04ed9a6ac277e489.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "5bff0b2ec0d982e89a0daf638717ee200d0ca047335724cd12be128a662bb4cc",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 187866
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.mom.0a642d9d7033601f.wav",
+    "path": "stories/thursday_jars/audio/mom_0a642d9d7033601f.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "5d825e68930aa992599fd381dc34a6234f5d7f95aa716abebc30c14d6c052f6a",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 117306
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.mom.1cd928a246900b58.wav",
+    "path": "stories/thursday_jars/audio/mom_1cd928a246900b58.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "853ae6bf27dfb22cfc8bbcb89f5da6a279600ec86c655173c82cde6c6618fffc",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 166698
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.mom.822a91ef05a3d2fc.wav",
+    "path": "stories/thursday_jars/audio/mom_822a91ef05a3d2fc.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "5c08bfd9ebdaa6b298743d48cbf7fe8f1027ff93ec36afb65e96e48a1842abf1",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 92610
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.mom.89b1e9d77d4a902f.wav",
+    "path": "stories/thursday_jars/audio/mom_89b1e9d77d4a902f.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "570aab84cae42f0431d1b9110f24edcd5350e65f8b2f7fd3e583110d1292b694",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 209034
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.mom.ac0313c9e2383cb8.wav",
+    "path": "stories/thursday_jars/audio/mom_ac0313c9e2383cb8.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "f66c0250c5c00a055fcd0284aa938dfed41bd7dcd4be33f9574feadd27515363",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 226674
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.mom.cf30792ef5d0e0bb.wav",
+    "path": "stories/thursday_jars/audio/mom_cf30792ef5d0e0bb.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "8305cd85c07c363a7208cb4c55325ce8810a18e39c23083522b06a30a7035663",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 163170
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.mom.d5c2eb15811df169.wav",
+    "path": "stories/thursday_jars/audio/mom_d5c2eb15811df169.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "6874f317363e9d7fdbb5b8c2aa793f6df76400863bc7b791153a554f09d2db2f",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 177282
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.mom.d7ff35e721f272ff.wav",
+    "path": "stories/thursday_jars/audio/mom_d7ff35e721f272ff.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "4d14034a02b78e1afbd107181bbcf75cb67938729953b6c13ebc44fd8a95cf47",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 127890
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.pike.ba02813a6424d311.wav",
+    "path": "stories/thursday_jars/audio/pike_ba02813a6424d311.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "181258d62a6a4b48a8db7a20c92e26bd1c381fc8965f95536fbc5b2e5187c129",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 96138
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.pike.c058d7f5115cf112.wav",
+    "path": "stories/thursday_jars/audio/pike_c058d7f5115cf112.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "ed090cafb03be714c02f744fdae78ce8e0bbd77ce9dad87c9b0f881aeca4b48e",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 91772
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.vale.2121265968ff3d76.wav",
+    "path": "stories/thursday_jars/audio/vale_2121265968ff3d76.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "4d49e3d301d464fe485ee08b9ce53dafb59536478f5863535ae560e4996a4e6a",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 124362
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.vale.2a3630885373cb14.wav",
+    "path": "stories/thursday_jars/audio/vale_2a3630885373cb14.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "eb0148862f653f2a3050b911331e8d8af7dbd6e058b7e835cd777b445cf9f340",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 166698
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.vale.52697f7932584574.wav",
+    "path": "stories/thursday_jars/audio/vale_52697f7932584574.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "e18d93fe21ee689bea53d5479a6fd55dfa279f3d3bbfb5b9bca9e3c276390462",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 134946
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.vale.9a59d1dc0935a5bd.wav",
+    "path": "stories/thursday_jars/audio/vale_9a59d1dc0935a5bd.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "422546d3c57fdae8152378b43e25338ee44fd670c870bcefdc7bd3d57bd8720a",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 159642
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.vale.9d91a5f9767093f4.wav",
+    "path": "stories/thursday_jars/audio/vale_9d91a5f9767093f4.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "4d7314d89a46dd51f72cd25a96f200b9aa75776c6d2231d90e023ae94c67d221",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 173754
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.vale.a52e3bfefad79be7.wav",
+    "path": "stories/thursday_jars/audio/vale_a52e3bfefad79be7.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "5165e09de92be98710f65f91fec196b78597503ea31d64f2f4055a55ab449e98",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 96138
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.vale.ceaafa0565862eba.wav",
+    "path": "stories/thursday_jars/audio/vale_ceaafa0565862eba.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "31858781e73771e242b0c82ae89cc7adae0383270e8e956fc1d69e2fb927af36",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 103194
+  },
+  {
+    "id": "file.stories.thursday.jars.audio.vale.cf080134d58cf327.wav",
+    "path": "stories/thursday_jars/audio/vale_cf080134d58cf327.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "726722f035b74d75eb069191b5dd76aa8b919b3f3e5d05c86738b7a3600716cb",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 120834
+  },
+  {
+    "id": "file.stories.thursday.jars.scripts.cinema.gd",
+    "path": "stories/thursday_jars/scripts/cinema.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [
+      "file.stories.thursday.jars.scripts.locations.gd"
+    ],
+    "sha256": "58c9b8bd8d92e1ccad06fdbde274cb949fd7f664128922bef948f0c39cd85e8b",
+    "functions": [
+      "dress_set",
+      "expression",
+      "trail",
+      "live_set",
+      "scene",
+      "spill_pose",
+      "direct"
+    ]
+  },
+  {
+    "id": "file.stories.thursday.jars.scripts.jars.gd",
+    "path": "stories/thursday_jars/scripts/jars.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "file.stories.thursday.jars.scripts.narration.times.gd",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "sha256": "e4d74a6e0662b5468e9973d1ac8bf911e4f67b4d72cd9ce2bdb8fde1258283b5",
+    "functions": [
+      "flash",
+      "_exit_tree",
+      "_ready",
+      "mute",
+      "sound",
+      "popup",
+      "phrase",
+      "voice_clock",
+      "scene_cc",
+      "narration_cc",
+      "narrate",
+      "go",
+      "stage_location",
+      "can_ring",
+      "near",
+      "finish_scene",
+      "press",
+      "end",
+      "_physics_process",
+      "step",
+      "gauge",
+      "pulse",
+      "qte",
+      "keycap",
+      "grip_ring",
+      "stroke",
+      "draw_actions",
+      "draw_cues"
+    ]
+  },
+  {
+    "id": "file.stories.thursday.jars.scripts.locations.gd",
+    "path": "stories/thursday_jars/scripts/locations.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [
+      "file.stories.thursday.jars.scripts.stage.gd"
+    ],
+    "sha256": "29ac3e8acc0e3411d9131465a591bdef3c032a7eabef85005ef194790d1b6679",
+    "functions": [
+      "spectacles",
+      "wardrobe",
+      "cast",
+      "build_locations"
+    ]
+  },
+  {
+    "id": "file.stories.thursday.jars.scripts.narration.times.gd",
+    "path": "stories/thursday_jars/scripts/narration_times.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "0a930856d73f9e7b5970644d757dfebaa6d49d3eb03cea60bd780c948a0650c0",
+    "functions": []
+  },
+  {
+    "id": "file.stories.thursday.jars.scripts.stage.gd",
+    "path": "stories/thursday_jars/scripts/stage.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [
+      "file.shared.scripts.hero.gd"
+    ],
+    "sha256": "242ea6255254dced976dbfe7e354b8977c5f1c0d3ab81b895d3b9c7383c04fb5",
+    "functions": [
+      "box",
+      "sign_at",
+      "actor",
+      "jar",
+      "build",
+      "frame",
+      "render"
+    ]
+  },
+  {
+    "id": "file.test.lab.gd",
+    "path": "test_lab.gd",
+    "kind": "test",
+    "status": "unverified",
+    "deps": [
+      "file.tests.test.lab.gd"
+    ],
+    "sha256": "99fa0d62783134aa916f6633fd26ad7ac1cd05a7e66e107a12445a4cedc5558a",
+    "functions": []
+  },
+  {
+    "id": "file.tests.test.curfew.gd",
+    "path": "tests/test_curfew.gd",
+    "kind": "test",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.curfew.tscn"
+    ],
+    "sha256": "d7e0e1041c6618a048402650b98e1ab6322a9690fe0305a6869cdaafc81ef9ac",
+    "functions": [
+      "_initialize",
+      "shot",
+      "walk",
+      "run"
+    ]
+  },
+  {
+    "id": "file.tests.test.harbor.gd",
+    "path": "tests/test_harbor.gd",
+    "kind": "test",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.curfew.tscn"
+    ],
+    "sha256": "8343992e433e9a8e88268a34b07bca6e3504d09edd79e9a65e5f970276df1ed8",
+    "functions": [
+      "_initialize",
+      "go"
+    ]
+  },
+  {
+    "id": "file.tests.test.hero.gd",
+    "path": "tests/test_hero.gd",
+    "kind": "test",
+    "status": "unverified",
+    "deps": [
+      "file.shared.scripts.hero.gd"
+    ],
+    "sha256": "13a34586b9756a33065501306812fa770cad88ae8084e3dd178b496fe8d4e914",
+    "functions": [
+      "_initialize",
+      "verify"
+    ]
+  },
+  {
+    "id": "file.tests.test.jars.gd",
+    "path": "tests/test_jars.gd",
+    "kind": "test",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.curfew.tscn",
+      "file.stories.thursday.jars.scripts.jars.gd"
+    ],
+    "sha256": "251583c7cc9d9cb1ce9c9b308a99a119e2f930196472b056bd86fca2eabe98bc",
+    "functions": [
+      "_initialize",
+      "tick",
+      "key",
+      "watch",
+      "walk",
+      "snap",
+      "tour",
+      "preview",
+      "capture_frames",
+      "run"
+    ]
+  },
+  {
+    "id": "file.tests.test.keeper.gd",
+    "path": "tests/test_keeper.gd",
+    "kind": "test",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.curfew.tscn"
+    ],
+    "sha256": "6ff35b96b6c1a8339b47b42a6677bf2cb680eef0545470080525a49c858470bc",
+    "functions": [
+      "_initialize",
+      "key",
+      "run"
+    ]
+  },
+  {
+    "id": "file.tests.test.lab.gd",
+    "path": "tests/test_lab.gd",
+    "kind": "test",
+    "status": "unverified",
+    "deps": [
+      "file.scenes.gameplaylab.tscn"
+    ],
+    "sha256": "09b2b834f4b262c1a718575f50523827296aa5a81846966f02e126e696440f15",
+    "functions": [
+      "_initialize",
+      "frames",
+      "run"
+    ]
+  },
+  {
+    "id": "file.tests.test.lost.gd",
+    "path": "tests/test_lost.gd",
+    "kind": "test",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.curfew.tscn",
+      "file.stories.lost.property.scripts.lost.property.gd"
+    ],
+    "sha256": "9fc1fb18d21437056acf57dac41cc34de3871af7a59b9e3bf6c0c40f68e4b1aa",
+    "functions": [
+      "_initialize",
+      "key",
+      "tick",
+      "snap",
+      "run"
+    ]
+  },
+  {
+    "id": "file.tests.test.mix.gd",
+    "path": "tests/test_mix.gd",
+    "kind": "test",
+    "status": "unverified",
+    "deps": [
+      "file.shared.scripts.harbor.audio.gd"
+    ],
+    "sha256": "cd015b37fdf2f134204b3f445d7f8b951646adf4deef020d1057f9ea7520543f",
+    "functions": [
+      "_initialize",
+      "run"
+    ]
+  },
+  {
+    "id": "file.tests.test.rooms.gd",
+    "path": "tests/test_rooms.gd",
+    "kind": "test",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.curfew.tscn"
+    ],
+    "sha256": "07fa82607b95ee306b4751fd770cf0b72fbcafcce42c3fd99e265fb89e617d4e",
+    "functions": [
+      "_initialize",
+      "walk",
+      "shot",
+      "run"
+    ]
+  },
+  {
+    "id": "file.tests.test.story.gd",
+    "path": "tests/test_story.gd",
+    "kind": "test",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.curfew.tscn"
+    ],
+    "sha256": "cba09e35979dc0684f64febaf245e88ea2a270dc3df0462ad6fdf024dffd5633",
+    "functions": [
+      "_initialize",
+      "key",
+      "snap",
+      "through",
+      "run"
+    ]
+  },
+  {
+    "id": "file.tests.test.story.mix.gd",
+    "path": "tests/test_story_mix.gd",
+    "kind": "test",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.curfew.tscn"
+    ],
+    "sha256": "980e22a5d73e66d06341126da44b58915c6b400d0c6a7f65d2d11c7ec88437a2",
+    "functions": [
+      "_initialize",
+      "run"
+    ]
+  },
+  {
+    "id": "file.tools.build.py",
+    "path": "tools/build.py",
+    "kind": "tool",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "e1c61226dba48db443d86f82b45a6eb31e2665d976180fdfed4dc9afdd439253"
+  },
+  {
+    "id": "file.tools.hero.review.gd",
+    "path": "tools/hero_review.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [
+      "file.shared.scripts.blocks.gd",
+      "file.shared.scripts.hero.gd"
+    ],
+    "sha256": "20a90e4b41eafdf075c952ee5eaf23a8efe959ec9696cf5471fce791d5625062",
+    "functions": [
+      "_initialize",
+      "run"
+    ]
+  },
+  {
+    "id": "file.tools.houses.py",
+    "path": "tools/houses.py",
+    "kind": "tool",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "79cb07002056d7e2a0b26fd5c0afd6d75592f3ccf9037f365d1a9acbaec11c66"
+  },
+  {
+    "id": "file.tools.review.gd",
+    "path": "tools/review.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.curfew.tscn"
+    ],
+    "sha256": "770ba78bf82446310dd9db028367e7640cb49a30ed1e34fbe0f1f59cdd4d3c92",
+    "functions": [
+      "_initialize",
+      "run"
+    ]
+  },
+  {
+    "id": "file.tools.sound.py",
+    "path": "tools/sound.py",
+    "kind": "tool",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "e4345971da8a587ff9e842786bedb6cafd649a2839cdd9820b6919f8ccf36370"
+  },
+  {
+    "id": "caption.opening.2",
+    "kind": "caption",
+    "label": "NUMBER 12",
+    "text": "[ Two quick knocks. Then one. ]",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ]
+  },
+  {
+    "id": "caption.opening.5",
+    "kind": "caption",
+    "label": "YOU",
+    "text": "After Dad lost his hearing, we quit knocking.",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ]
+  },
+  {
+    "id": "caption.opening.6",
+    "kind": "caption",
+    "label": "YOU",
+    "text": "Two flashes, then one. He’d race me to the kitchen door.",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ]
+  },
+  {
+    "id": "caption.barrier.3",
+    "kind": "caption",
+    "label": "WOMAN AT THE RED DOOR",
+    "text": "You can wait here till nine. I’ve still got your room.",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ]
+  },
+  {
+    "id": "caption.barrier.4",
+    "kind": "caption",
+    "label": "YOU",
+    "text": "Mrs. Shaw used to babysit me. She moved away when Dad died.",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ]
+  },
+  {
+    "id": "caption.barrier.5",
+    "kind": "caption",
+    "label": "TEXT   /   MR. VALE",
+    "text": "I caught your mom’s call on the relay. Look at the time on it.",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ]
+  },
+  {
+    "id": "caption.relay.0",
+    "kind": "caption",
+    "label": "RELAY 09   /   8:41 PM",
+    "text": "Incoming from the bay   ·   Outgoing to my phone",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ]
+  },
+  {
+    "id": "caption.relay.4",
+    "kind": "caption",
+    "label": "HOUSE 12",
+    "text": "If I knock too, how will Mom know which of us to let in?",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ]
+  },
+  {
+    "id": "caption.relay.6",
+    "kind": "caption",
+    "label": "RELAY 09   /   SIDE B",
+    "text": "A second switch. HOUSE 12   ·   LISTEN LIVE",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ]
+  },
+  {
+    "id": "caption.relay.8",
+    "kind": "caption",
+    "label": "HOUSE 12   /   LIVE",
+    "text": "My mouth moves. The needle jumps. The kitchen stays dark.",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ]
+  },
+  {
+    "id": "caption.end0.0",
+    "kind": "caption",
+    "label": "MY SIDE OF THE DOOR",
+    "text": "Two quick ones. A pause. One more.",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ]
+  },
+  {
+    "id": "caption.end0.2",
+    "kind": "caption",
+    "label": "BEHIND ME",
+    "text": "The second set of knocks comes from inside.",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ]
+  },
+  {
+    "id": "caption.end1.0",
+    "kind": "caption",
+    "label": "THE RED DOOR",
+    "text": "She turns the key twice and slips it down her sleeve.",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ]
+  },
+  {
+    "id": "caption.end3.2",
+    "kind": "caption",
+    "label": "AT THE GATE",
+    "text": "I keep my hands in my pockets.",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ]
+  },
+  {
+    "id": "caption.end3.3",
+    "kind": "caption",
+    "label": "MY PHONE   /   FLASHLIGHT",
+    "text": "E   Flash twice, pause, then flash once     ○ ○   ○",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ]
+  },
+  {
+    "id": "caption.end3.5",
+    "kind": "caption",
+    "label": "MOM   /   THROUGH THE GLASS",
+    "text": "Last one in does the dishes.",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ]
+  },
+  {
+    "id": "cue.archive.adam1",
+    "kind": "dialogue",
+    "text": "See that thing out in the bay? We call it the Bellkeeper.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.adam1.wav",
+    "deps": [
+      "file.stories.curfew.audio.adam.txt",
+      "character.leo",
+      "file.stories.curfew.audio.adam1.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.narrator0",
+    "kind": "dialogue",
+    "text": "In this town, sometimes you get home before you do.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.adam0.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.adam0.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.narrator2",
+    "kind": "dialogue",
+    "text": "It sends a copy of you to your house. Same face. Same voice.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.adam2.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.adam2.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.narrator3",
+    "kind": "dialogue",
+    "text": "Whoever gets let in before nine gets to stay.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.adam3.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.adam3.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.narrator4",
+    "kind": "dialogue",
+    "text": "That's why every family has a secret knock.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.adam4.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.adam4.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.narrator5",
+    "kind": "dialogue",
+    "text": "I was buying milk when Mom called. I had seven minutes.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.adam5.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.adam5.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.narrator6",
+    "kind": "dialogue",
+    "text": "Wait. If Mom was with me, who just called?",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.adam6.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.adam6.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.narrator7",
+    "kind": "dialogue",
+    "text": "Mr. Vale records everything the lighthouse picks up.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.adam7.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.adam7.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.narrator8",
+    "kind": "dialogue",
+    "text": "That tape was recorded twelve minutes before my phone rang.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.adam8.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.adam8.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.narrator9",
+    "kind": "dialogue",
+    "text": "I could knock like she said. Or I could play her the tape.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.adam9.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.adam9.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.narrator10",
+    "kind": "dialogue",
+    "text": "My first night alone on watch. Vale left one rule in the log.",
+    "speaker": "character.watcher",
+    "audio": "file.stories.curfew.audio.adam10.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.watcher",
+      "file.stories.curfew.audio.adam10.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.narrator11",
+    "kind": "dialogue",
+    "text": "If the sea knocks, keep the beam on it.",
+    "speaker": "character.watcher",
+    "audio": "file.stories.curfew.audio.adam11.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.watcher",
+      "file.stories.curfew.audio.adam11.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.narrator12",
+    "kind": "dialogue",
+    "text": "The caller is using my extension.",
+    "speaker": "character.watcher",
+    "audio": "file.stories.curfew.audio.adam12.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.watcher",
+      "file.stories.curfew.audio.adam12.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.narrator13",
+    "kind": "dialogue",
+    "text": "The shape in the beam stops moving.",
+    "speaker": "character.watcher",
+    "audio": "file.stories.curfew.audio.adam13.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.watcher",
+      "file.stories.curfew.audio.adam13.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.narrator14",
+    "kind": "dialogue",
+    "text": "Its shadow keeps walking.",
+    "speaker": "character.watcher",
+    "audio": "file.stories.curfew.audio.adam14.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.watcher",
+      "file.stories.curfew.audio.adam14.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.narrator15",
+    "kind": "dialogue",
+    "text": "I send the recording to Vale. He signs for it twelve minutes later.",
+    "speaker": "character.watcher",
+    "audio": "file.stories.curfew.audio.adam15.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.watcher",
+      "file.stories.curfew.audio.adam15.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.narrator16",
+    "kind": "dialogue",
+    "text": "I swing the beam toward the house. A girl blinks in the glare.",
+    "speaker": "character.watcher",
+    "audio": "file.stories.curfew.audio.adam16.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.watcher",
+      "file.stories.curfew.audio.adam16.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.narrator17",
+    "kind": "dialogue",
+    "text": "A wet hand closes the book over mine.",
+    "speaker": "character.watcher",
+    "audio": "file.stories.curfew.audio.adam17.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.watcher",
+      "file.stories.curfew.audio.adam17.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.mom0",
+    "kind": "dialogue",
+    "text": "Honey? Tell me you're still at the store.",
+    "speaker": "character.mom",
+    "audio": "file.stories.curfew.audio.mom0.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.mom",
+      "file.stories.curfew.audio.mom0.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.mom1",
+    "kind": "dialogue",
+    "text": "Someone in your coat just knocked on our door.",
+    "speaker": "character.mom",
+    "audio": "file.stories.curfew.audio.mom1.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.mom",
+      "file.stories.curfew.audio.mom1.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.mom2",
+    "kind": "dialogue",
+    "text": "Come straight home. Two knocks, then one.",
+    "speaker": "character.mom",
+    "audio": "file.stories.curfew.audio.mom2.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.mom",
+      "file.stories.curfew.audio.mom2.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.mom3",
+    "kind": "dialogue",
+    "text": "Don't let it hear you say your name.",
+    "speaker": "character.mom",
+    "audio": "file.stories.curfew.audio.mom3.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.mom",
+      "file.stories.curfew.audio.mom3.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.mom4",
+    "kind": "dialogue",
+    "text": "I heard you downstairs. Who's on this phone?",
+    "speaker": "character.mom",
+    "audio": "file.stories.curfew.audio.mom4.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.mom",
+      "file.stories.curfew.audio.mom4.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.mom5",
+    "kind": "dialogue",
+    "text": "Two knocks, then one. Come in, sweetheart.",
+    "speaker": "character.mom",
+    "audio": "file.stories.curfew.audio.mom5.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.mom",
+      "file.stories.curfew.audio.mom5.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.mom6",
+    "kind": "dialogue",
+    "text": "That's my voice. I never made that call.",
+    "speaker": "character.mom",
+    "audio": "file.stories.curfew.audio.mom6.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.mom",
+      "file.stories.curfew.audio.mom6.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.mom7",
+    "kind": "dialogue",
+    "text": "I'm right behind you. Don't turn around.",
+    "speaker": "character.mom",
+    "audio": "file.stories.curfew.audio.mom7.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.mom",
+      "file.stories.curfew.audio.mom7.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.vale0",
+    "kind": "dialogue",
+    "text": "Back already? I just saw you walk past with your mother.",
+    "speaker": "character.shaw",
+    "audio": "file.stories.curfew.audio.vale0.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.shaw",
+      "file.stories.curfew.audio.vale0.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.vale1",
+    "kind": "dialogue",
+    "text": "Go left at the barricade. Jump the low board.",
+    "speaker": "character.shaw",
+    "audio": "file.stories.curfew.audio.vale1.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.shaw",
+      "file.stories.curfew.audio.vale1.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.vale2",
+    "kind": "dialogue",
+    "text": "Same coat. Same moon on the bag. Even knew my name.",
+    "speaker": "character.shaw",
+    "audio": "file.stories.curfew.audio.vale2.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.shaw",
+      "file.stories.curfew.audio.vale2.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.vale3",
+    "kind": "dialogue",
+    "text": "Check the relay box on your left. I left a tape inside.",
+    "speaker": "character.vale",
+    "audio": "file.stories.curfew.audio.vale3.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.vale",
+      "file.stories.curfew.audio.vale3.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.vale4",
+    "kind": "dialogue",
+    "text": "You found it. Play it for your mother before nine.",
+    "speaker": "character.vale",
+    "audio": "file.stories.curfew.audio.vale4.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.vale",
+      "file.stories.curfew.audio.vale4.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.vale6",
+    "kind": "dialogue",
+    "text": "Those knocks? I heard them coming from the water.",
+    "speaker": "character.vale",
+    "audio": "file.stories.curfew.audio.vale6.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.vale",
+      "file.stories.curfew.audio.vale6.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.vale7",
+    "kind": "dialogue",
+    "text": "Whatever happens, don't knock back.",
+    "speaker": "character.vale",
+    "audio": "file.stories.curfew.audio.vale7.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.vale",
+      "file.stories.curfew.audio.vale7.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.keeper.start",
+    "kind": "dialogue",
+    "text": "Those knocks? I heard them coming from the water.",
+    "speaker": "character.vale",
+    "audio": "file.stories.curfew.audio.vale6.wav",
+    "deps": [
+      "file.shared.scripts.keeper.dialogue.gd",
+      "character.vale",
+      "file.stories.curfew.audio.vale6.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.keeper.route",
+    "kind": "dialogue",
+    "text": "Go left at the barricade. Jump the low board.",
+    "speaker": "character.vale",
+    "audio": "file.stories.curfew.audio.vale1.wav",
+    "deps": [
+      "file.shared.scripts.keeper.dialogue.gd",
+      "character.vale",
+      "file.stories.curfew.audio.vale1.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.keeper.copy",
+    "kind": "dialogue",
+    "text": "Check the relay box on your left. I left a tape inside.",
+    "speaker": "character.vale",
+    "audio": "file.stories.curfew.audio.vale3.wav",
+    "deps": [
+      "file.shared.scripts.keeper.dialogue.gd",
+      "character.vale",
+      "file.stories.curfew.audio.vale3.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.keeper.tape",
+    "kind": "dialogue",
+    "text": "You found it. Play it for your mother before nine.",
+    "speaker": "character.vale",
+    "audio": "file.stories.curfew.audio.vale4.wav",
+    "deps": [
+      "file.shared.scripts.keeper.dialogue.gd",
+      "character.vale",
+      "file.stories.curfew.audio.vale4.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.adam_copies",
+    "kind": "dialogue",
+    "text": "Behind the drawer was a classroom. Twenty years of lost kids. Every time a parent whistled, the school sent home a replacement. I found Kit's desk. He'd been here since Tuesday. So who'd been sleeping in the bunk above mine?",
+    "speaker": "character.leo",
+    "audio": "file.stories.lost.property.audio.adam.copies.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.leo",
+      "file.stories.lost.property.audio.adam.copies.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.adam_bowing",
+    "kind": "dialogue",
+    "text": "I did the dumbest thing I could think of. I clapped. Both Kits took a bow. Then one of them pointed at my coat. Sewn inside the collar was a little number. I had a desk too.",
+    "speaker": "character.leo",
+    "audio": "file.stories.lost.property.audio.adam.bowing.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.leo",
+      "file.stories.lost.property.audio.adam.bowing.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.adam_reverse",
+    "kind": "dialogue",
+    "text": "I gave Kit the whistle. He called for his big brother. I waited to see who came out of the drawer. Then my feet left the floor. He caught me. For the first time in twenty years, somebody had called a copy by mistake. And kept it.",
+    "speaker": "character.leo",
+    "audio": "file.stories.lost.property.audio.adam.reverse.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.leo",
+      "file.stories.lost.property.audio.adam.reverse.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.adam_initial",
+    "kind": "dialogue",
+    "text": "Kit had scratched a K on the school.",
+    "speaker": "character.leo",
+    "audio": "file.stories.lost.property.audio.adam.initial.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.leo",
+      "file.stories.lost.property.audio.adam.initial.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.adam_owners",
+    "kind": "dialogue",
+    "text": "Then the shirts whistled for their kids.",
+    "speaker": "character.leo",
+    "audio": "file.stories.lost.property.audio.adam.owners.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.leo",
+      "file.stories.lost.property.audio.adam.owners.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.adam_rule",
+    "kind": "dialogue",
+    "text": "In this town, if you lose something, you whistle and it comes running.",
+    "speaker": "character.leo",
+    "audio": "file.stories.lost.property.audio.adam.rule.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.leo",
+      "file.stories.lost.property.audio.adam.rule.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.adam_tooth",
+    "kind": "dialogue",
+    "text": "My little brother lost his front tooth at school.",
+    "speaker": "character.leo",
+    "audio": "file.stories.lost.property.audio.adam.tooth.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.leo",
+      "file.stories.lost.property.audio.adam.tooth.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.adam_desk",
+    "kind": "dialogue",
+    "text": "It brought the desk.",
+    "speaker": "character.leo",
+    "audio": "file.stories.lost.property.audio.adam.desk.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.leo",
+      "file.stories.lost.property.audio.adam.desk.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.adam_rain",
+    "kind": "dialogue",
+    "text": "Kit borrowed my raincoat. Then it started raining.",
+    "speaker": "character.leo",
+    "audio": "file.stories.lost.property.audio.adam.rain.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.leo",
+      "file.stories.lost.property.audio.adam.rain.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.adam_coat",
+    "kind": "dialogue",
+    "text": "I forgot to ask him to take it off.",
+    "speaker": "character.leo",
+    "audio": "file.stories.lost.property.audio.adam.coat.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.leo",
+      "file.stories.lost.property.audio.adam.coat.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.adam_silence",
+    "kind": "dialogue",
+    "text": "I wasn't whistling.",
+    "speaker": "character.leo",
+    "audio": "file.stories.lost.property.audio.adam.silence.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.leo",
+      "file.stories.lost.property.audio.adam.silence.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.adam_badges",
+    "kind": "dialogue",
+    "text": "The school was calling back its badges.",
+    "speaker": "character.leo",
+    "audio": "file.stories.lost.property.audio.adam.badges.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.leo",
+      "file.stories.lost.property.audio.adam.badges.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.adam_shop",
+    "kind": "dialogue",
+    "text": "My coat was still back at the shop.",
+    "speaker": "character.leo",
+    "audio": "file.stories.lost.property.audio.adam.shop.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.leo",
+      "file.stories.lost.property.audio.adam.shop.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.adam_sleeve",
+    "kind": "dialogue",
+    "text": "Catch the sleeve, Kit!",
+    "speaker": "character.leo",
+    "audio": "file.stories.lost.property.audio.adam.sleeve.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.leo",
+      "file.stories.lost.property.audio.adam.sleeve.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.adam_window",
+    "kind": "dialogue",
+    "text": "It flew straight through the office window.",
+    "speaker": "character.leo",
+    "audio": "file.stories.lost.property.audio.adam.window.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.leo",
+      "file.stories.lost.property.audio.adam.window.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.adam_uniforms",
+    "kind": "dialogue",
+    "text": "Then I saw who else was wearing one.",
+    "speaker": "character.leo",
+    "audio": "file.stories.lost.property.audio.adam.uniforms.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.leo",
+      "file.stories.lost.property.audio.adam.uniforms.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.adam_brass",
+    "kind": "dialogue",
+    "text": "A brass whistle. Jammed in the electric sharpener.",
+    "speaker": "character.leo",
+    "audio": "file.stories.lost.property.audio.adam.brass.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.leo",
+      "file.stories.lost.property.audio.adam.brass.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.adam_air",
+    "kind": "dialogue",
+    "text": "He tried to whistle. Just air.",
+    "speaker": "character.leo",
+    "audio": "file.stories.lost.property.audio.adam.air.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.leo",
+      "file.stories.lost.property.audio.adam.air.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.adam_tooth_back",
+    "kind": "dialogue",
+    "text": "He put his tooth back in.",
+    "speaker": "character.leo",
+    "audio": "file.stories.lost.property.audio.adam.tooth.back.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.leo",
+      "file.stories.lost.property.audio.adam.tooth.back.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.adam_stop",
+    "kind": "dialogue",
+    "text": "Kit. Don't.",
+    "speaker": "character.leo",
+    "audio": "file.stories.lost.property.audio.adam.stop.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.leo",
+      "file.stories.lost.property.audio.adam.stop.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.adam_school",
+    "kind": "dialogue",
+    "text": "The school got its uniforms back.",
+    "speaker": "character.leo",
+    "audio": "file.stories.lost.property.audio.adam.school.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.leo",
+      "file.stories.lost.property.audio.adam.school.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.valf_initial",
+    "kind": "dialogue",
+    "text": "I'm putting my initial on it.",
+    "speaker": "character.kit",
+    "audio": "file.stories.lost.property.audio.valf.initial.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.kit",
+      "file.stories.lost.property.audio.valf.initial.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.valf_test",
+    "kind": "dialogue",
+    "text": "Now I can get it back for the test.",
+    "speaker": "character.kit",
+    "audio": "file.stories.lost.property.audio.valf.test.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.kit",
+      "file.stories.lost.property.audio.valf.test.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.valf_bow",
+    "kind": "dialogue",
+    "text": "Thank you! I'll be here all week.",
+    "speaker": "character.kit",
+    "audio": "file.stories.lost.property.audio.valf.bow.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.kit",
+      "file.stories.lost.property.audio.valf.bow.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.valf_pin",
+    "kind": "dialogue",
+    "text": "It's the pin! Get it OFF!",
+    "speaker": "character.kit",
+    "audio": "file.stories.lost.property.audio.valf.pin.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.kit",
+      "file.stories.lost.property.audio.valf.pin.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.valf_now",
+    "kind": "dialogue",
+    "text": "Now!",
+    "speaker": "character.kit",
+    "audio": "file.stories.lost.property.audio.valf.now.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.kit",
+      "file.stories.lost.property.audio.valf.now.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.valf_detention",
+    "kind": "dialogue",
+    "text": "See the K? I had detention on Tuesday.",
+    "speaker": "character.kit",
+    "audio": "file.stories.lost.property.audio.valf.detention.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.kit",
+      "file.stories.lost.property.audio.valf.detention.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.valf_warning",
+    "kind": "dialogue",
+    "text": "Lift it and the desk comes out. Shut it and those kids hit the shutter.",
+    "speaker": "character.kit",
+    "audio": "file.stories.lost.property.audio.valf.warning.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.kit",
+      "file.stories.lost.property.audio.valf.warning.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.valf_duck",
+    "kind": "dialogue",
+    "text": "Everybody duck!",
+    "speaker": "character.kit",
+    "audio": "file.stories.lost.property.audio.valf.duck.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.kit",
+      "file.stories.lost.property.audio.valf.duck.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.valf_finals",
+    "kind": "dialogue",
+    "text": "What? We've got finals.",
+    "speaker": "character.kit",
+    "audio": "file.stories.lost.property.audio.valf.finals.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.kit",
+      "file.stories.lost.property.audio.valf.finals.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.valf_arms",
+    "kind": "dialogue",
+    "text": "Arms up! Slip out!",
+    "speaker": "character.kit",
+    "audio": "file.stories.lost.property.audio.valf.arms.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.kit",
+      "file.stories.lost.property.audio.valf.arms.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.lost.sully_present",
+    "kind": "dialogue",
+    "text": "For once, every shirt was present.",
+    "speaker": "character.janitor",
+    "audio": "file.stories.lost.property.audio.sully.present.wav",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "character.janitor",
+      "file.stories.lost.property.audio.sully.present.wav"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.adam0",
+    "kind": "dialogue",
+    "text": "In this town, nobody ever slams a door. Whenever you feel angry, scared, or jealous, you breathe it into glass. Mom burns dinner? Two clicks shut, and she's humming again. Kids swap labels just to watch their dads open middle school panic at breakfast.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.adam0.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.jars.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.adam0.wav",
+      "file.stories.thursday.jars.scripts.narration.times.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.adam1",
+    "kind": "dialogue",
+    "text": "Every Thursday night, the porches glow waiting for midnight. Then at eleven fifteen, Milo's porch had four full jars on the rail. Milo never used a jar. Not once.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.adam1.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.jars.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.adam1.wav",
+      "file.stories.thursday.jars.scripts.narration.times.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.adam2",
+    "kind": "dialogue",
+    "text": "At five to twelve, the driver tapped his bell once. Every front door opened. Without anger or fear left inside, nobody knew how to say no. Nobody was throwing our bad days away. He was emptying the street to load it.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.adam2.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.jars.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.adam2.wav",
+      "file.stories.thursday.jars.scripts.narration.times.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.adam3",
+    "kind": "dialogue",
+    "text": "He hooked the glass vat to the harbor foghorn. One breath from him would quiet the coast forever. If that lid keeps his silence inside, what happens if I open it?",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.adam3.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.jars.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.adam3.wav",
+      "file.stories.thursday.jars.scripts.narration.times.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.adam4",
+    "kind": "dialogue",
+    "text": "Good thing you didn't bottle that.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.adam4.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.jars.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.adam4.wav",
+      "file.stories.thursday.jars.scripts.narration.times.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.adam5",
+    "kind": "dialogue",
+    "text": "Every porch down the block sounds so terribly loud. Good thing you brought crates.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.adam5.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.jars.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.adam5.wav",
+      "file.stories.thursday.jars.scripts.narration.times.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.adam6",
+    "kind": "dialogue",
+    "text": "I can't remember why I ever carried an empty jar.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.adam6.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.jars.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.adam6.wav",
+      "file.stories.thursday.jars.scripts.narration.times.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.1cd936261b416bdd",
+    "kind": "dialogue",
+    "text": "Bet Pike would recognize his own temper?",
+    "speaker": "character.milo",
+    "audio": "file.stories.thursday.jars.audio.milo.1cd936261b416bdd.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.milo",
+      "file.stories.thursday.jars.audio.milo.1cd936261b416bdd.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.a60f340d548e6c30",
+    "kind": "dialogue",
+    "text": "Swap Finch’s label with his. Let’s find out.",
+    "speaker": "character.milo",
+    "audio": "file.stories.thursday.jars.audio.milo.a60f340d548e6c30.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.milo",
+      "file.stories.thursday.jars.audio.milo.a60f340d548e6c30.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.c5f485740d74f43a",
+    "kind": "dialogue",
+    "text": "Got Finch’s. Pike’s is on the bakery porch.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.c5f485740d74f43a.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.c5f485740d74f43a.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.6d3221ec58b5860c",
+    "kind": "dialogue",
+    "text": "Ring the bell! They’ll open each other’s jars.",
+    "speaker": "character.milo",
+    "audio": "file.stories.thursday.jars.audio.milo.6d3221ec58b5860c.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.milo",
+      "file.stories.thursday.jars.audio.milo.6d3221ec58b5860c.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.fcbb11d6ce3b0da8",
+    "kind": "dialogue",
+    "text": "We’re even! Keep the quarter. This marble’s my lucky one.",
+    "speaker": "character.milo",
+    "audio": "file.stories.thursday.jars.audio.milo.fcbb11d6ce3b0da8.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.milo",
+      "file.stories.thursday.jars.audio.milo.fcbb11d6ce3b0da8.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.ffcc136ed64b4448",
+    "kind": "dialogue",
+    "text": "So that’s how he got Milo. One ring, and he couldn’t say no.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.ffcc136ed64b4448.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.ffcc136ed64b4448.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.45b6f75c122a2fee",
+    "kind": "dialogue",
+    "text": "He never turns down a rematch. I’ll try that.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.45b6f75c122a2fee.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.45b6f75c122a2fee.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.f6a7bf339c5f8292",
+    "kind": "dialogue",
+    "text": "He didn’t even ask for his money. I’ll try paying him.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.f6a7bf339c5f8292.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.f6a7bf339c5f8292.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.0ef116ac72cc1f9b",
+    "kind": "dialogue",
+    "text": "He’s guarding the truck. I need him away from Milo.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.0ef116ac72cc1f9b.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.0ef116ac72cc1f9b.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.c0fb0a13a54dc0ce",
+    "kind": "dialogue",
+    "text": "Pike’s temper would bring him running.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.c0fb0a13a54dc0ce.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.c0fb0a13a54dc0ce.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.8ffa1f05f40f9d0d",
+    "kind": "dialogue",
+    "text": "I could open Pike’s jar or slip through Finch’s gate.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.8ffa1f05f40f9d0d.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.8ffa1f05f40f9d0d.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.84462cd48f9bd80c",
+    "kind": "dialogue",
+    "text": "Dad’s wrench is back home. It grips hot lids.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.84462cd48f9bd80c.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.84462cd48f9bd80c.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.2121265968ff3d76",
+    "kind": "dialogue",
+    "text": "Get inside, Leo. Watch from the window.",
+    "speaker": "character.vale",
+    "audio": "file.stories.thursday.jars.audio.vale.2121265968ff3d76.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.vale",
+      "file.stories.thursday.jars.audio.vale.2121265968ff3d76.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.52697f7932584574",
+    "kind": "dialogue",
+    "text": "When he rings that bell, cover your ears.",
+    "speaker": "character.vale",
+    "audio": "file.stories.thursday.jars.audio.vale.52697f7932584574.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.vale",
+      "file.stories.thursday.jars.audio.vale.52697f7932584574.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.2a3630885373cb14",
+    "kind": "dialogue",
+    "text": "The driver took Milo’s fear. It’s in the truck.",
+    "speaker": "character.vale",
+    "audio": "file.stories.thursday.jars.audio.vale.2a3630885373cb14.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.vale",
+      "file.stories.thursday.jars.audio.vale.2a3630885373cb14.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.9d91a5f9767093f4",
+    "kind": "dialogue",
+    "text": "Ask me about his collar. My ledger explains the cab.",
+    "speaker": "character.vale",
+    "audio": "file.stories.thursday.jars.audio.vale.9d91a5f9767093f4.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.vale",
+      "file.stories.thursday.jars.audio.vale.9d91a5f9767093f4.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.e9d49b7dcc6c3a86",
+    "kind": "dialogue",
+    "text": "Milo’s getting in. I can hide behind those crates.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.e9d49b7dcc6c3a86.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.e9d49b7dcc6c3a86.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.788614d1ca62496d",
+    "kind": "dialogue",
+    "text": "If I open his jar, the horn could give everyone their feelings back.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.788614d1ca62496d.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.788614d1ca62496d.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.7657bb18b1daab41",
+    "kind": "dialogue",
+    "text": "Or trade places with him. Forever.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.7657bb18b1daab41.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.7657bb18b1daab41.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.434551938540c747",
+    "kind": "dialogue",
+    "text": "Give me your fear. You won’t hurt anymore.",
+    "speaker": "character.driver",
+    "audio": "file.stories.thursday.jars.audio.driver.434551938540c747.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.driver",
+      "file.stories.thursday.jars.audio.driver.434551938540c747.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.a32751093dc0103d",
+    "kind": "dialogue",
+    "text": "Fine, pay me later. Let’s see what Vale saw.",
+    "speaker": "character.milo",
+    "audio": "file.stories.thursday.jars.audio.milo.a32751093dc0103d.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.milo",
+      "file.stories.thursday.jars.audio.milo.a32751093dc0103d.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.e9c1e780a3ddea7e",
+    "kind": "dialogue",
+    "text": "I’m going home. Two taps on the lamp at eleven?",
+    "speaker": "character.milo",
+    "audio": "file.stories.thursday.jars.audio.milo.e9c1e780a3ddea7e.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.milo",
+      "file.stories.thursday.jars.audio.milo.e9c1e780a3ddea7e.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.35f4812415251ebd",
+    "kind": "dialogue",
+    "text": "I waited fifteen minutes. He never tapped back.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.35f4812415251ebd.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.35f4812415251ebd.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.db136262761b5a48",
+    "kind": "dialogue",
+    "text": "There’s the hose from Milo’s porch. Where does it go?",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.db136262761b5a48.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.db136262761b5a48.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.822a91ef05a3d2fc",
+    "kind": "dialogue",
+    "text": "I burned breakfast again.",
+    "speaker": "character.mom",
+    "audio": "file.stories.thursday.jars.audio.mom.822a91ef05a3d2fc.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.mom",
+      "file.stories.thursday.jars.audio.mom.822a91ef05a3d2fc.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.cf30792ef5d0e0bb",
+    "kind": "dialogue",
+    "text": "Leave the lid off. I want to laugh about it.",
+    "speaker": "character.mom",
+    "audio": "file.stories.thursday.jars.audio.mom.cf30792ef5d0e0bb.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.mom",
+      "file.stories.thursday.jars.audio.mom.cf30792ef5d0e0bb.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.6dbcfe109c759c8f",
+    "kind": "dialogue",
+    "text": "One more street, I told myself. Then another.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.6dbcfe109c759c8f.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.6dbcfe109c759c8f.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.3bbff0f6572506e6",
+    "kind": "dialogue",
+    "text": "I could hear a marble tapping. It meant nothing to me.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.3bbff0f6572506e6.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.3bbff0f6572506e6.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.0a642d9d7033601f",
+    "kind": "dialogue",
+    "text": "I’ll take this quarter for the Thursday driver.",
+    "speaker": "character.mom",
+    "audio": "file.stories.thursday.jars.audio.mom.0a642d9d7033601f.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.mom",
+      "file.stories.thursday.jars.audio.mom.0a642d9d7033601f.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.21cac7afc7569210",
+    "kind": "dialogue",
+    "text": "You promised! I washed every dish to pay Milo back!",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.21cac7afc7569210.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.21cac7afc7569210.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.ac0313c9e2383cb8",
+    "kind": "dialogue",
+    "text": "I promised? Honey, breathe it into the jar. It’ll stop hurting.",
+    "speaker": "character.mom",
+    "audio": "file.stories.thursday.jars.audio.mom.ac0313c9e2383cb8.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.mom",
+      "file.stories.thursday.jars.audio.mom.ac0313c9e2383cb8.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.166a551866b5ef57",
+    "kind": "dialogue",
+    "text": "What if I forget my promise, too?",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.166a551866b5ef57.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.166a551866b5ef57.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.6569cc4ed2122df4",
+    "kind": "dialogue",
+    "text": "She only listens for two clicks. I could fake them.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.6569cc4ed2122df4.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.6569cc4ed2122df4.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.f458120e549317f5",
+    "kind": "dialogue",
+    "text": "That’s better. Wait… who was the quarter for?",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.f458120e549317f5.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.f458120e549317f5.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.1ddd6f423226af7f",
+    "kind": "dialogue",
+    "text": "Two clicks. Still mad. Still owe Milo a quarter.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.1ddd6f423226af7f.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.1ddd6f423226af7f.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.04ed9a6ac277e489",
+    "kind": "dialogue",
+    "text": "I forgot too. Open my jar. Maybe it’ll come back.",
+    "speaker": "character.mom",
+    "audio": "file.stories.thursday.jars.audio.mom.04ed9a6ac277e489.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.mom",
+      "file.stories.thursday.jars.audio.mom.04ed9a6ac277e489.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.89b1e9d77d4a902f",
+    "kind": "dialogue",
+    "text": "Milo? Oh, I know I promised something. Open mine.",
+    "speaker": "character.mom",
+    "audio": "file.stories.thursday.jars.audio.mom.89b1e9d77d4a902f.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.mom",
+      "file.stories.thursday.jars.audio.mom.89b1e9d77d4a902f.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.1cd928a246900b58",
+    "kind": "dialogue",
+    "text": "Hold the lid while it’s cool. Let’s see what I forgot.",
+    "speaker": "character.mom",
+    "audio": "file.stories.thursday.jars.audio.mom.1cd928a246900b58.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.mom",
+      "file.stories.thursday.jars.audio.mom.1cd928a246900b58.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.d7ff35e721f272ff",
+    "kind": "dialogue",
+    "text": "Red means it’s hot. Let go!",
+    "speaker": "character.mom",
+    "audio": "file.stories.thursday.jars.audio.mom.d7ff35e721f272ff.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.mom",
+      "file.stories.thursday.jars.audio.mom.d7ff35e721f272ff.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.d5c2eb15811df169",
+    "kind": "dialogue",
+    "text": "You did wash every dish! Here. Go pay Milo back.",
+    "speaker": "character.mom",
+    "audio": "file.stories.thursday.jars.audio.mom.d5c2eb15811df169.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.mom",
+      "file.stories.thursday.jars.audio.mom.d5c2eb15811df169.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.f57ca8a311039b2d",
+    "kind": "dialogue",
+    "text": "Double or nothing, Milo?",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.f57ca8a311039b2d.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.f57ca8a311039b2d.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.2eda2abf83fbcc11",
+    "kind": "dialogue",
+    "text": "Milo? Here’s your quarter.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.2eda2abf83fbcc11.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.2eda2abf83fbcc11.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.b09354155612b8cb",
+    "kind": "dialogue",
+    "text": "Nothing. Not even a look.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.b09354155612b8cb.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.b09354155612b8cb.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.b73e3adca1b44466",
+    "kind": "dialogue",
+    "text": "Opening Mom’s jar brought her back. I’ll try his.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.b73e3adca1b44466.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.b73e3adca1b44466.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.964b049da4259e57",
+    "kind": "dialogue",
+    "text": "If I bottle my anger, how will I remember",
+    "speaker": "character.milo",
+    "audio": "file.stories.thursday.jars.audio.milo.964b049da4259e57.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.milo",
+      "file.stories.thursday.jars.audio.milo.964b049da4259e57.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.15d1e923da6f3d2c",
+    "kind": "dialogue",
+    "text": "…that you still owe me a quarter?",
+    "speaker": "character.milo",
+    "audio": "file.stories.thursday.jars.audio.milo.15d1e923da6f3d2c.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.milo",
+      "file.stories.thursday.jars.audio.milo.15d1e923da6f3d2c.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.bce1b3eeffd86e71",
+    "kind": "dialogue",
+    "text": "One last game? Hit three and we’re even.",
+    "speaker": "character.milo",
+    "audio": "file.stories.thursday.jars.audio.milo.bce1b3eeffd86e71.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.milo",
+      "file.stories.thursday.jars.audio.milo.bce1b3eeffd86e71.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.1ce9d44ba7ae6e00",
+    "kind": "dialogue",
+    "text": "Then come to Night Mart. Vale says the truck’s early.",
+    "speaker": "character.milo",
+    "audio": "file.stories.thursday.jars.audio.milo.1ce9d44ba7ae6e00.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.milo",
+      "file.stories.thursday.jars.audio.milo.1ce9d44ba7ae6e00.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.3d695663c525d73d",
+    "kind": "dialogue",
+    "text": "That quarter I owe you. Finally.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.3d695663c525d73d.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.3d695663c525d73d.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.0c6434bb8407e2c2",
+    "kind": "dialogue",
+    "text": "About time. I missed being mad at you.",
+    "speaker": "character.milo",
+    "audio": "file.stories.thursday.jars.audio.milo.0c6434bb8407e2c2.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.milo",
+      "file.stories.thursday.jars.audio.milo.0c6434bb8407e2c2.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.7b22b717d376a1f7",
+    "kind": "dialogue",
+    "text": "You kept my lucky marble!",
+    "speaker": "character.milo",
+    "audio": "file.stories.thursday.jars.audio.milo.7b22b717d376a1f7.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.milo",
+      "file.stories.thursday.jars.audio.milo.7b22b717d376a1f7.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.452f46716e440f47",
+    "kind": "dialogue",
+    "text": "You still have that quarter?",
+    "speaker": "character.milo",
+    "audio": "file.stories.thursday.jars.audio.milo.452f46716e440f47.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.milo",
+      "file.stories.thursday.jars.audio.milo.452f46716e440f47.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.61aa06c5210676c2",
+    "kind": "dialogue",
+    "text": "Keep it. You beat me fair and square.",
+    "speaker": "character.milo",
+    "audio": "file.stories.thursday.jars.audio.milo.61aa06c5210676c2.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.milo",
+      "file.stories.thursday.jars.audio.milo.61aa06c5210676c2.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.8d5e8d9271656acc",
+    "kind": "dialogue",
+    "text": "Hit it at the bottom. Three times and we’re even.",
+    "speaker": "character.milo",
+    "audio": "file.stories.thursday.jars.audio.milo.8d5e8d9271656acc.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.milo",
+      "file.stories.thursday.jars.audio.milo.8d5e8d9271656acc.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.508aae82132bd56e",
+    "kind": "dialogue",
+    "text": "The hose is draining them into the truck!",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.508aae82132bd56e.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.508aae82132bd56e.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.a2086d0a7c2470cf",
+    "kind": "dialogue",
+    "text": "Just a little twist…",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.a2086d0a7c2470cf.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.a2086d0a7c2470cf.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.c058d7f5115cf112",
+    "kind": "dialogue",
+    "text": "WHO put cheese in my oven?!",
+    "speaker": "character.pike",
+    "audio": "file.stories.thursday.jars.audio.pike.c058d7f5115cf112.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.pike",
+      "file.stories.thursday.jars.audio.pike.c058d7f5115cf112.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.99475c34301c5ec1",
+    "kind": "dialogue",
+    "text": "He’s coming! Now I can get to Vale.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.99475c34301c5ec1.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.99475c34301c5ec1.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.8ae609687690b15d",
+    "kind": "dialogue",
+    "text": "Why am I furious about BREAD?",
+    "speaker": "character.finch",
+    "audio": "file.stories.thursday.jars.audio.finch.8ae609687690b15d.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.finch",
+      "file.stories.thursday.jars.audio.finch.8ae609687690b15d.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.ba02813a6424d311",
+    "kind": "dialogue",
+    "text": "Who dropped my groceries?!",
+    "speaker": "character.pike",
+    "audio": "file.stories.thursday.jars.audio.pike.ba02813a6424d311.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.pike",
+      "file.stories.thursday.jars.audio.pike.ba02813a6424d311.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.1331ab6c7b606220",
+    "kind": "dialogue",
+    "text": "I’ll leave the gate open. Bring my cheese back!",
+    "speaker": "character.finch",
+    "audio": "file.stories.thursday.jars.audio.finch.1331ab6c7b606220.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.finch",
+      "file.stories.thursday.jars.audio.finch.1331ab6c7b606220.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.c13c2e30c9aab464",
+    "kind": "dialogue",
+    "text": "Through my garden, Leo! It opens into Vale’s shop.",
+    "speaker": "character.finch",
+    "audio": "file.stories.thursday.jars.audio.finch.c13c2e30c9aab464.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.finch",
+      "file.stories.thursday.jars.audio.finch.c13c2e30c9aab464.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.644722108c1c6370",
+    "kind": "dialogue",
+    "text": "Dad’s wrench. I can hold a hot lid longer.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.644722108c1c6370.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.644722108c1c6370.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.f377dd759ab1a1fb",
+    "kind": "dialogue",
+    "text": "His lucky marble. Maybe he’ll remember this.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.f377dd759ab1a1fb.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.f377dd759ab1a1fb.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.9a59d1dc0935a5bd",
+    "kind": "dialogue",
+    "text": "A full jar in the cab buys the driver’s freedom.",
+    "speaker": "character.vale",
+    "audio": "file.stories.thursday.jars.audio.vale.9a59d1dc0935a5bd.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.vale",
+      "file.stories.thursday.jars.audio.vale.9a59d1dc0935a5bd.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.cf080134d58cf327",
+    "kind": "dialogue",
+    "text": "Whoever puts it there takes his place.",
+    "speaker": "character.vale",
+    "audio": "file.stories.thursday.jars.audio.vale.cf080134d58cf327.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.vale",
+      "file.stories.thursday.jars.audio.vale.cf080134d58cf327.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.c4e2bc43bfc2fade",
+    "kind": "dialogue",
+    "text": "I need him looking the other way. Pike’s red jar!",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.c4e2bc43bfc2fade.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.c4e2bc43bfc2fade.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.ceaafa0565862eba",
+    "kind": "dialogue",
+    "text": "See the frost when his bell rings?",
+    "speaker": "character.vale",
+    "audio": "file.stories.thursday.jars.audio.vale.ceaafa0565862eba.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.vale",
+      "file.stories.thursday.jars.audio.vale.ceaafa0565862eba.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.a52e3bfefad79be7",
+    "kind": "dialogue",
+    "text": "That’s a jar under his collar.",
+    "speaker": "character.vale",
+    "audio": "file.stories.thursday.jars.audio.vale.a52e3bfefad79be7.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.vale",
+      "file.stories.thursday.jars.audio.vale.a52e3bfefad79be7.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.3809b755a8855336",
+    "kind": "dialogue",
+    "text": "One ring. A whole family went quiet.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.3809b755a8855336.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.3809b755a8855336.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.c67f08330831eb48",
+    "kind": "dialogue",
+    "text": "Milo’s fear! I can catch it when it lands.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.c67f08330831eb48.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.c67f08330831eb48.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.f17a1026acd8050b",
+    "kind": "dialogue",
+    "text": "I’m scared, Leo. I want to go home.",
+    "speaker": "character.milo",
+    "audio": "file.stories.thursday.jars.audio.milo.f17a1026acd8050b.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.milo",
+      "file.stories.thursday.jars.audio.milo.f17a1026acd8050b.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.01a9d07d44507749",
+    "kind": "dialogue",
+    "text": "The hose got it. I’ll have to open the main jar.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.01a9d07d44507749.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.01a9d07d44507749.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.ba681ebc629db5d0",
+    "kind": "dialogue",
+    "text": "Hold the crates steady or he’ll hear them.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.ba681ebc629db5d0.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.ba681ebc629db5d0.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.810960b94e85e68a",
+    "kind": "dialogue",
+    "text": "When he checks the mirror, I let go.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.810960b94e85e68a.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.810960b94e85e68a.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.44fd9fef76b9df0e",
+    "kind": "dialogue",
+    "text": "The seal’s breaking. I can hear them inside!",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.44fd9fef76b9df0e.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.44fd9fef76b9df0e.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.5d8369a86586675a",
+    "kind": "dialogue",
+    "text": "Same seal as Mom’s. Hold it while it’s cool.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.5d8369a86586675a.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.5d8369a86586675a.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.638553a2f7678bd5",
+    "kind": "dialogue",
+    "text": "Hands off when it flashes red.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.638553a2f7678bd5.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.638553a2f7678bd5.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.5bd794c62895428c",
+    "kind": "dialogue",
+    "text": "Leo? I’ll help you hold it. I’ve got you.",
+    "speaker": "character.milo",
+    "audio": "file.stories.thursday.jars.audio.milo.5bd794c62895428c.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.milo",
+      "file.stories.thursday.jars.audio.milo.5bd794c62895428c.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.eeca1078867f55eb",
+    "kind": "dialogue",
+    "text": "The horn blew every feeling back home.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.eeca1078867f55eb.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.eeca1078867f55eb.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.f9b4a192236778af",
+    "kind": "dialogue",
+    "text": "Let’s find your mom. I can hear her laughing!",
+    "speaker": "character.milo",
+    "audio": "file.stories.thursday.jars.audio.milo.f9b4a192236778af.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.milo",
+      "file.stories.thursday.jars.audio.milo.f9b4a192236778af.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.b8f33e118ee6efff",
+    "kind": "dialogue",
+    "text": "He was free. Now I had to collect the jars.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.b8f33e118ee6efff.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.b8f33e118ee6efff.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.5dc54640e4716327",
+    "kind": "dialogue",
+    "text": "The truck took my jar. Then it put me in his seat.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.5dc54640e4716327.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.5dc54640e4716327.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.2163bc416c2170a5",
+    "kind": "dialogue",
+    "text": "Ring the bell at a lit porch. They’ll come to you.",
+    "speaker": "character.driver",
+    "audio": "file.stories.thursday.jars.audio.driver.2163bc416c2170a5.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.driver",
+      "file.stories.thursday.jars.audio.driver.2163bc416c2170a5.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.acc517fb9460a1df",
+    "kind": "dialogue",
+    "text": "I gave him my fear. Even running seemed silly.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.acc517fb9460a1df.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.acc517fb9460a1df.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.310516b9101ff10d",
+    "kind": "dialogue",
+    "text": "The horn sounded. I forgot why I wanted to run.",
+    "speaker": "character.leo",
+    "audio": "file.stories.thursday.jars.audio.leo.310516b9101ff10d.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.leo",
+      "file.stories.thursday.jars.audio.leo.310516b9101ff10d.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.jars.464ef81f564935bb",
+    "kind": "dialogue",
+    "text": "Follow the others. The ramp is waiting.",
+    "speaker": "character.driver",
+    "audio": "file.stories.thursday.jars.audio.driver.464ef81f564935bb.wav",
+    "deps": [
+      "file.stories.thursday.jars.scripts.cinema.gd",
+      "character.driver",
+      "file.stories.thursday.jars.audio.driver.464ef81f564935bb.wav",
+      "file.stories.thursday.jars.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  }
+]

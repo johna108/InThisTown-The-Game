@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "status": [
+    "missing",
+    "unverified",
+    "partial",
+    "complete"
+  ],
+  "common": {
+    "id": "id",
+    "kind": "text",
+    "status": "text",
+    "name": "text",
+    "deps": "ids",
+    "evidence": "string"
+  },
+  "types": {
+    "story": {
+      "entry": "ref:system",
+      "scene": "ref:scene",
+      "cast": "refs:character",
+      "locations": "refs:location",
+      "tests": "refs:test",
+      "music": "ref:audio",
+      "endings": "positive",
+      "rule": "text"
+    },
+    "character": {
+      "role": "text",
+      "voice": "text"
+    },
+    "location": {
+      "stage": "ref:system",
+      "purpose": "text"
+    },
+    "animation": {
+      "script": "ref:system",
+      "method": "text"
+    },
+    "asset": {
+      "file": "ref:file",
+      "purpose": "text",
+      "origin": "text"
+    },
+    "line": {
+      "speaker": "ref:character",
+      "text": "text",
+      "audio": "ref:audio",
+      "starts": "times"
+    },
+    "requirement": {
+      "target": "text",
+      "reason": "text"
+    }
+  },
+  "task": {
+    "id": "id",
+    "title": "text",
+    "scope": "paths",
+    "deps": "ids",
+    "state": "text",
+    "owner": "string",
+    "progress": "string",
+    "outputs": "ids",
+    "acceptance": "text"
+  },
+  "handoff": {
+    "id": "id",
+    "task": "id",
+    "owner": "text",
+    "branch": "text",
+    "state": "text",
+    "time": "text",
+    "progress": "text",
+    "next": "text",
+    "outputs": "ids"
+  }
+}

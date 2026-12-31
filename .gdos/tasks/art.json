@@ -1,0 +1,14 @@
+{
+  "id": "art",
+  "title": "Verify editable sources and exports",
+  "scope": [
+    "shared/assets",
+    "tools"
+  ],
+  "deps": [],
+  "state": "open",
+  "owner": "",
+  "progress": "",
+  "outputs": [],
+  "acceptance": "Compare source objects, pivots and exports in isolation. Document path drift and review rendered materials without overwriting sources."
+}

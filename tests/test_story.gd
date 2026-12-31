@@ -1,0 +1,146 @@
+extends SceneTree
+var game
+var d
+var ok := true
+func _initialize() -> void:
+	run.call_deferred()
+func key(code:Key) -> void:
+	var ev := InputEventKey.new()
+	ev.keycode = code
+	ev.pressed = true
+	game._input(ev)
+func snap() -> void:
+	if DisplayServer.get_name()=="headless": return
+	for i in 3: await process_frame
+	await RenderingServer.frame_post_draw
+	var img := root.get_texture().get_image()
+	var id:String = d.current+str(d.index)
+	img.save_png("res://.godot/"+id+".png")
+	img.resize(560,315)
+	img.save_png("res://.godot/check"+id+".png")
+func through() -> void:
+	var start:float = game.left
+	while d.active:
+		if not d.spoken.is_empty():
+			ok = ok and d.spoken_text.split(" ").size()==d.Words.STARTS[d.spoken].size()
+		if d.choosing:
+			d._process(.02)
+			d._process(.25)
+			ok = ok and d.reply.visible
+			await snap()
+			key(KEY_1)
+			ok = ok and d.asked and not d.reply.visible
+		d.elapsed = .6
+		await snap()
+		ok = ok and game.left==start and d.cam.current
+		key(KEY_E)
+func run() -> void:
+	game = load("res://stories/curfew/Curfew.tscn").instantiate()
+	root.add_child(game)
+	d = game.director
+	ok = game.menu.page=="home" and game.menu.buttons.filter(func(b:Button) -> bool: return b.visible).size()==3
+	key(KEY_DOWN)
+	key(KEY_ENTER)
+	ok = ok and game.menu.page=="options"
+	key(KEY_ENTER)
+	ok = ok and game.sound.muted
+	key(KEY_ENTER)
+	key(KEY_ESCAPE)
+	key(KEY_UP)
+	key(KEY_ENTER)
+	ok = ok and game.menu.page=="stories"
+	key(KEY_ENTER)
+	ok = ok and d.current=="opening" and d.score.playing and d.score.stream.loop
+	for id in d.Words.STARTS:
+		var times:Array = d.Words.STARTS[id]
+		ok = ok and times[-1]<d.files[id].get_length()
+		for j in range(1,times.size()): ok = ok and times[j]>times[j-1]
+	d.update_word(.32)
+	ok = ok and d.line.text==d.MOM[0]
+	for i in 10: await physics_frame
+	await through()
+	ok = ok and game.player.arm.get_node("Camera").current
+	game.player.position = Vector3(0,.03,6)
+	for i in 12: await physics_frame
+	ok = ok and d.current=="barrier"
+	await through()
+	game.player.position = Vector3(-6,0,-14.5)
+	for i in 12: await physics_frame
+	ok = ok and game.action.visible
+	key(KEY_E)
+	ok = ok and d.current=="relay"
+	await through()
+	for ending in [3,0,1,2]:
+		if ending!=3:
+			game.begin(true)
+			key(KEY_SPACE)
+		game.player.position = Vector3(0,.02,-34)
+		match ending:
+			3: key(KEY_E)
+			0:
+				game.tape = true
+				key(KEY_F)
+			1:
+				game.player.position = Vector3(9,0,0)
+				key(KEY_E)
+			2: game.update_story(91)
+		ok = ok and d.current=="end"+str(ending)
+		await through()
+		ok = ok and game.state==ending and game.card.visible
+	key(KEY_ENTER)
+	key(KEY_R)
+	key(KEY_SPACE)
+	ok = ok and not d.active and game.player.is_physics_processing() and game.left==90
+	game.begin(true)
+	for j in d.SCENES.opening.size():
+		d._process(d.duration+.01)
+	ok = ok and not d.active and game.left==90
+	game.finish(3)
+	for i in 3: key(KEY_E)
+	d._process(6.)
+	ok = ok and d.signaling() and d.taps==0 and not game.kitchen.visible
+	for i in 3:
+		key(KEY_E)
+		ok = ok and d.flashlight.visible and d.taps==i+1
+		d._process(.3)
+		ok = ok and not d.flashlight.visible
+	d._process(.5)
+	d._process(.4)
+	ok = ok and d.index==4 and game.kitchen.visible
+	key(KEY_SPACE)
+	game.begin(true)
+	key(KEY_SPACE)
+	d.start("barrier")
+	key(KEY_E)
+	key(KEY_2)
+	ok = ok and d.line.text==d.VALE[2] and d.spoken_text==d.VALE[2]
+	key(KEY_SPACE)
+	d.start("relay")
+	for i in 7: key(KEY_E)
+	key(KEY_2)
+	ok = ok and d.live_feed and d.index==7
+	key(KEY_SPACE)
+	key(KEY_ESCAPE)
+	for choice in [KEY_1,KEY_2]:
+		key(KEY_RIGHT)
+		key(KEY_ENTER)
+		ok = ok and d.current=="watch" and d.score.playing and d.spoken=="narrator10"
+		d.update_word(.42)
+		ok = ok and d.line.text=="FIRST"
+		for i in 4: key(KEY_E)
+		d._process(.02)
+		d._process(.25)
+		ok = ok and d.reply.visible
+		await snap()
+		key(choice)
+		ok = ok and d.current==("hold" if choice==KEY_1 else "turn")
+		await through()
+		ok = ok and game.state==4
+		key(KEY_ESCAPE)
+	ok = ok and game.archive.get_section_keys("watch").size()==2
+	game.queue_free()
+	# Fixed-FPS runs can finish before the mixer releases stopped music streams.
+	if DisplayServer.get_name()=="headless": OS.delay_msec(150)
+	for i in 5: await process_frame
+	print("Story, camera return, clock, choices and endings ",ok)
+	quit(0 if ok else 1)

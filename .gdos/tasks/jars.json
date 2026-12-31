@@ -1,0 +1,15 @@
+{
+  "id": "jars",
+  "title": "Reconcile Jars lines and voice plan",
+  "scope": [
+    "stories/thursday_jars"
+  ],
+  "deps": [],
+  "state": "done",
+  "owner": "",
+  "progress": "87 runtime keys across seven voices, including the speaking Driver in contrast to draft. Preserve seven narration WAVs. User requested ElevenLabs completion. Cast Leo Adam, Milo Will, Mom Sarah, Vale Bill, Finch Alice, Pike Roger and Driver Callum.",
+  "outputs": [
+    "story.jars"
+  ],
+  "acceptance": "Compare runtime speakers with draft, document approved casting and available takes. Escalate missing recordings separately. No paid generation."
+}

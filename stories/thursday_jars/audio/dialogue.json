@@ -1,0 +1,1335 @@
+{
+  "Milo: Bet Pike would recognize his own temper?": {
+    "path": "res://stories/thursday_jars/audio/milo_1cd936261b416bdd.wav",
+    "starts": [
+      0.0,
+      0.32,
+      0.64,
+      0.88,
+      1.44,
+      1.68,
+      1.92
+    ],
+    "voice": "Will",
+    "take": 1
+  },
+  "Milo: Swap Finch’s label with his. Let’s find out.": {
+    "path": "res://stories/thursday_jars/audio/milo_a60f340d548e6c30.wav",
+    "starts": [
+      0.0,
+      0.4,
+      0.88,
+      1.28,
+      1.44,
+      2.32,
+      2.6,
+      2.8
+    ],
+    "voice": "Will",
+    "take": 1
+  },
+  "Leo: Got Finch’s. Pike’s is on the bakery porch.": {
+    "path": "res://stories/thursday_jars/audio/leo_c5f485740d74f43a.wav",
+    "starts": [
+      0.0,
+      0.32,
+      1.28,
+      1.68,
+      1.8,
+      1.92,
+      2.0,
+      2.4
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Milo: Ring the bell! They’ll open each other’s jars.": {
+    "path": "res://stories/thursday_jars/audio/milo_6d3221ec58b5860c.wav",
+    "starts": [
+      0.0,
+      0.28,
+      0.4,
+      1.2,
+      1.44,
+      1.76,
+      1.92,
+      2.24
+    ],
+    "voice": "Will",
+    "take": 1
+  },
+  "Milo: We’re even! Keep the quarter. This marble’s my lucky one.": {
+    "path": "res://stories/thursday_jars/audio/milo_fcbb11d6ce3b0da8.wav",
+    "starts": [
+      0.0,
+      0.48,
+      1.04,
+      1.24,
+      1.36,
+      2.16,
+      2.4,
+      2.8,
+      3.0,
+      3.36
+    ],
+    "voice": "Will",
+    "take": 1
+  },
+  "Leo: So that’s how he got Milo. One ring, and he couldn’t say no.": {
+    "path": "res://stories/thursday_jars/audio/leo_ffcc136ed64b4448.wav",
+    "starts": [
+      0.0,
+      0.32,
+      0.72,
+      0.88,
+      1.04,
+      1.2,
+      2.24,
+      2.48,
+      3.08,
+      3.2,
+      3.44,
+      3.76,
+      3.92
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: He never turns down a rematch. I’ll try that.": {
+    "path": "res://stories/thursday_jars/audio/leo_45b6f75c122a2fee.wav",
+    "starts": [
+      0.0,
+      0.32,
+      0.76,
+      1.04,
+      1.2,
+      1.4,
+      2.32,
+      2.6,
+      2.88
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: He didn’t even ask for his money. I’ll try paying him.": {
+    "path": "res://stories/thursday_jars/audio/leo_f6a7bf339c5f8292.wav",
+    "starts": [
+      0.0,
+      0.24,
+      0.52,
+      0.8,
+      1.08,
+      1.2,
+      1.52,
+      2.4,
+      2.64,
+      2.88,
+      3.32
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: He’s guarding the truck. I need him away from Milo.": {
+    "path": "res://stories/thursday_jars/audio/leo_0ef116ac72cc1f9b.wav",
+    "starts": [
+      0.0,
+      0.36,
+      0.6,
+      0.72,
+      1.52,
+      1.68,
+      1.92,
+      2.2,
+      2.48,
+      2.72
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: Pike’s temper would bring him running.": {
+    "path": "res://stories/thursday_jars/audio/leo_c0fb0a13a54dc0ce.wav",
+    "starts": [
+      0.0,
+      0.52,
+      0.92,
+      1.16,
+      1.44,
+      1.68
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: I could open Pike’s jar or slip through Finch’s gate.": {
+    "path": "res://stories/thursday_jars/audio/leo_8ffa1f05f40f9d0d.wav",
+    "starts": [
+      0.0,
+      0.24,
+      0.44,
+      0.64,
+      1.28,
+      1.6,
+      2.16,
+      2.48,
+      2.72,
+      3.2
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: Dad’s wrench is back home. It grips hot lids.": {
+    "path": "res://stories/thursday_jars/audio/leo_84462cd48f9bd80c.wav",
+    "starts": [
+      0.0,
+      0.4,
+      0.8,
+      1.0,
+      1.2,
+      2.0,
+      2.16,
+      2.56,
+      2.88
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Vale: Get inside, Leo. Watch from the window.": {
+    "path": "res://stories/thursday_jars/audio/vale_2121265968ff3d76.wav",
+    "starts": [
+      0.0,
+      0.4,
+      0.72,
+      1.52,
+      1.84,
+      1.96,
+      2.08
+    ],
+    "voice": "Bill",
+    "take": 1
+  },
+  "Vale: When he rings that bell, cover your ears.": {
+    "path": "res://stories/thursday_jars/audio/vale_52697f7932584574.wav",
+    "starts": [
+      0.0,
+      0.24,
+      0.4,
+      0.72,
+      0.96,
+      1.68,
+      2.0,
+      2.24
+    ],
+    "voice": "Bill",
+    "take": 1
+  },
+  "Vale: The driver took Milo’s fear. It’s in the truck.": {
+    "path": "res://stories/thursday_jars/audio/vale_2a3630885373cb14.wav",
+    "starts": [
+      0.0,
+      0.4,
+      0.8,
+      1.12,
+      1.64,
+      2.56,
+      2.8,
+      2.96,
+      3.24
+    ],
+    "voice": "Bill",
+    "take": 1
+  },
+  "Vale: Ask me about his collar. My ledger explains the cab.": {
+    "path": "res://stories/thursday_jars/audio/vale_9d91a5f9767093f4.wav",
+    "starts": [
+      0.0,
+      0.36,
+      0.48,
+      0.8,
+      1.04,
+      2.0,
+      2.16,
+      2.64,
+      3.08,
+      3.2
+    ],
+    "voice": "Bill",
+    "take": 2
+  },
+  "Leo: Milo’s getting in. I can hide behind those crates.": {
+    "path": "res://stories/thursday_jars/audio/leo_e9d49b7dcc6c3a86.wav",
+    "starts": [
+      0.0,
+      0.52,
+      0.72,
+      1.4,
+      1.52,
+      1.68,
+      1.92,
+      2.16,
+      2.4
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: If I open his jar, the horn could give everyone their feelings back.": {
+    "path": "res://stories/thursday_jars/audio/leo_788614d1ca62496d.wav",
+    "starts": [
+      0.0,
+      0.24,
+      0.4,
+      0.72,
+      0.96,
+      1.76,
+      2.0,
+      2.24,
+      2.44,
+      2.64,
+      3.24,
+      3.44,
+      3.92
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: Or trade places with him. Forever.": {
+    "path": "res://stories/thursday_jars/audio/leo_7657bb18b1daab41.wav",
+    "starts": [
+      0.0,
+      0.48,
+      0.8,
+      1.28,
+      1.48,
+      2.16
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Driver: Give me your fear. You won’t hurt anymore.": {
+    "path": "res://stories/thursday_jars/audio/driver_434551938540c747.wav",
+    "starts": [
+      0.0,
+      0.4,
+      0.56,
+      0.88,
+      1.92,
+      2.08,
+      2.36,
+      2.64
+    ],
+    "voice": "Callum",
+    "take": 1
+  },
+  "Milo: Fine, pay me later. Let’s see what Vale saw.": {
+    "path": "res://stories/thursday_jars/audio/milo_a32751093dc0103d.wav",
+    "starts": [
+      0.0,
+      0.8,
+      0.96,
+      1.12,
+      2.0,
+      2.187,
+      2.32,
+      2.45,
+      2.84
+    ],
+    "voice": "Will",
+    "take": 1
+  },
+  "Milo: I’m going home. Two taps on the lamp at eleven?": {
+    "path": "res://stories/thursday_jars/audio/milo_e9c1e780a3ddea7e.wav",
+    "starts": [
+      0.0,
+      0.4,
+      0.76,
+      1.44,
+      1.68,
+      2.04,
+      2.16,
+      2.32,
+      2.6,
+      2.72
+    ],
+    "voice": "Will",
+    "take": 1
+  },
+  "Leo: I waited fifteen minutes. He never tapped back.": {
+    "path": "res://stories/thursday_jars/audio/leo_35f4812415251ebd.wav",
+    "starts": [
+      0.0,
+      0.24,
+      0.56,
+      1.2,
+      2.16,
+      2.32,
+      2.56,
+      2.88
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: There’s the hose from Milo’s porch. Where does it go?": {
+    "path": "res://stories/thursday_jars/audio/leo_db136262761b5a48.wav",
+    "starts": [
+      0.0,
+      0.36,
+      0.56,
+      1.04,
+      1.2,
+      1.8,
+      2.64,
+      2.88,
+      3.04,
+      3.32
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Mom: I burned breakfast again.": {
+    "path": "res://stories/thursday_jars/audio/mom_822a91ef05a3d2fc.wav",
+    "starts": [
+      0.0,
+      0.24,
+      0.72,
+      1.28
+    ],
+    "voice": "Sarah",
+    "take": 1
+  },
+  "Mom: Leave the lid off. I want to laugh about it.": {
+    "path": "res://stories/thursday_jars/audio/mom_cf30792ef5d0e0bb.wav",
+    "starts": [
+      0.0,
+      0.4,
+      0.56,
+      0.96,
+      1.84,
+      2.08,
+      2.32,
+      2.48,
+      2.8,
+      3.12
+    ],
+    "voice": "Sarah",
+    "take": 1
+  },
+  "Leo: One more street, I told myself. Then another.": {
+    "path": "res://stories/thursday_jars/audio/leo_6dbcfe109c759c8f.wav",
+    "starts": [
+      0.0,
+      0.32,
+      0.56,
+      1.36,
+      1.48,
+      1.8,
+      2.8,
+      2.96
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: I could hear a marble tapping. It meant nothing to me.": {
+    "path": "res://stories/thursday_jars/audio/leo_3bbff0f6572506e6.wav",
+    "starts": [
+      0.0,
+      0.24,
+      0.4,
+      0.64,
+      0.8,
+      1.28,
+      2.4,
+      2.56,
+      2.8,
+      3.16,
+      3.28
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Mom: I’ll take this quarter for the Thursday driver.": {
+    "path": "res://stories/thursday_jars/audio/mom_0a642d9d7033601f.wav",
+    "starts": [
+      0.0,
+      0.24,
+      0.52,
+      0.72,
+      1.12,
+      1.32,
+      1.44,
+      1.84
+    ],
+    "voice": "Sarah",
+    "take": 1
+  },
+  "Leo: You promised! I washed every dish to pay Milo back!": {
+    "path": "res://stories/thursday_jars/audio/leo_21cac7afc7569210.wav",
+    "starts": [
+      0.0,
+      0.52,
+      1.44,
+      1.56,
+      2.0,
+      2.48,
+      2.84,
+      2.96,
+      3.2,
+      3.6
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Mom: I promised? Honey, breathe it into the jar. It’ll stop hurting.": {
+    "path": "res://stories/thursday_jars/audio/mom_ac0313c9e2383cb8.wav",
+    "starts": [
+      0.0,
+      0.24,
+      1.44,
+      2.16,
+      2.44,
+      2.56,
+      2.76,
+      2.96,
+      3.76,
+      4.0,
+      4.32
+    ],
+    "voice": "Sarah",
+    "take": 1
+  },
+  "Leo: What if I forget my promise, too?": {
+    "path": "res://stories/thursday_jars/audio/leo_166a551866b5ef57.wav",
+    "starts": [
+      0.0,
+      0.24,
+      0.4,
+      0.56,
+      0.96,
+      1.28,
+      1.96
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: She only listens for two clicks. I could fake them.": {
+    "path": "res://stories/thursday_jars/audio/leo_6569cc4ed2122df4.wav",
+    "starts": [
+      0.0,
+      0.32,
+      0.64,
+      1.04,
+      1.28,
+      1.6,
+      2.52,
+      2.64,
+      2.92,
+      3.12
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: That’s better. Wait… who was the quarter for?": {
+    "path": "res://stories/thursday_jars/audio/leo_f458120e549317f5.wav",
+    "starts": [
+      0.0,
+      0.48,
+      1.28,
+      2.08,
+      2.24,
+      2.36,
+      2.48,
+      2.8
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: Two clicks. Still mad. Still owe Milo a quarter.": {
+    "path": "res://stories/thursday_jars/audio/leo_1ddd6f423226af7f.wav",
+    "starts": [
+      0.0,
+      0.24,
+      1.12,
+      1.44,
+      2.32,
+      2.64,
+      2.8,
+      3.2,
+      3.48
+    ],
+    "voice": "Adam",
+    "take": 2
+  },
+  "Mom: I forgot too. Open my jar. Maybe it’ll come back.": {
+    "path": "res://stories/thursday_jars/audio/mom_04ed9a6ac277e489.wav",
+    "starts": [
+      0.0,
+      0.24,
+      0.84,
+      1.52,
+      1.84,
+      2.0,
+      2.88,
+      3.16,
+      3.44,
+      3.6
+    ],
+    "voice": "Sarah",
+    "take": 1
+  },
+  "Mom: Milo? Oh, I know I promised something. Open mine.": {
+    "path": "res://stories/thursday_jars/audio/mom_89b1e9d77d4a902f.wav",
+    "starts": [
+      0.0,
+      1.04,
+      1.6,
+      1.84,
+      2.08,
+      2.24,
+      2.8,
+      3.76,
+      4.08
+    ],
+    "voice": "Sarah",
+    "take": 1
+  },
+  "Mom: Hold the lid while it’s cool. Let’s see what I forgot.": {
+    "path": "res://stories/thursday_jars/audio/mom_1cd928a246900b58.wav",
+    "starts": [
+      0.0,
+      0.32,
+      0.48,
+      0.8,
+      1.04,
+      1.4,
+      2.16,
+      2.48,
+      2.6,
+      2.72,
+      2.88
+    ],
+    "voice": "Sarah",
+    "take": 1
+  },
+  "Mom: Red means it’s hot. Let go!": {
+    "path": "res://stories/thursday_jars/audio/mom_d7ff35e721f272ff.wav",
+    "starts": [
+      0.0,
+      0.56,
+      0.84,
+      1.24,
+      1.88,
+      2.08
+    ],
+    "voice": "Sarah",
+    "take": 1
+  },
+  "Mom: You did wash every dish! Here. Go pay Milo back.": {
+    "path": "res://stories/thursday_jars/audio/mom_d5c2eb15811df169.wav",
+    "starts": [
+      0.0,
+      0.4,
+      0.72,
+      1.04,
+      1.36,
+      2.08,
+      2.72,
+      2.88,
+      3.08,
+      3.56
+    ],
+    "voice": "Sarah",
+    "take": 1
+  },
+  "Leo: Double or nothing, Milo?": {
+    "path": "res://stories/thursday_jars/audio/leo_f57ca8a311039b2d.wav",
+    "starts": [
+      0.0,
+      0.36,
+      0.48,
+      0.92
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: Milo? Here’s your quarter.": {
+    "path": "res://stories/thursday_jars/audio/leo_2eda2abf83fbcc11.wav",
+    "starts": [
+      0.0,
+      0.88,
+      1.12,
+      1.36
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: Nothing. Not even a look.": {
+    "path": "res://stories/thursday_jars/audio/leo_b09354155612b8cb.wav",
+    "starts": [
+      0.0,
+      0.96,
+      1.12,
+      1.32,
+      1.44
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: Opening Mom’s jar brought her back. I’ll try his.": {
+    "path": "res://stories/thursday_jars/audio/leo_b73e3adca1b44466.wav",
+    "starts": [
+      0.0,
+      0.48,
+      0.96,
+      1.36,
+      1.68,
+      1.96,
+      2.72,
+      3.0,
+      3.2
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Milo: If I bottle my anger, how will I remember": {
+    "path": "res://stories/thursday_jars/audio/milo_964b049da4259e57.wav",
+    "starts": [
+      0.0,
+      0.2,
+      0.4,
+      0.8,
+      1.2,
+      1.92,
+      2.16,
+      2.28,
+      2.4
+    ],
+    "voice": "Will",
+    "take": 1
+  },
+  "Milo: …that you still owe me a quarter?": {
+    "path": "res://stories/thursday_jars/audio/milo_15d1e923da6f3d2c.wav",
+    "starts": [
+      0.0,
+      0.24,
+      0.4,
+      0.8,
+      0.96,
+      1.12,
+      1.44
+    ],
+    "voice": "Will",
+    "take": 1
+  },
+  "Milo: One last game? Hit three and we’re even.": {
+    "path": "res://stories/thursday_jars/audio/milo_bce1b3eeffd86e71.wav",
+    "starts": [
+      0.0,
+      0.36,
+      0.56,
+      1.2,
+      1.44,
+      1.92,
+      2.04,
+      2.36
+    ],
+    "voice": "Will",
+    "take": 1
+  },
+  "Milo: Then come to Night Mart. Vale says the truck’s early.": {
+    "path": "res://stories/thursday_jars/audio/milo_1ce9d44ba7ae6e00.wav",
+    "starts": [
+      0.0,
+      0.48,
+      0.72,
+      0.88,
+      1.12,
+      1.87,
+      2.25,
+      2.5,
+      2.59,
+      2.96
+    ],
+    "voice": "Will",
+    "take": 1
+  },
+  "Leo: That quarter I owe you. Finally.": {
+    "path": "res://stories/thursday_jars/audio/leo_3d695663c525d73d.wav",
+    "starts": [
+      0.0,
+      0.32,
+      0.72,
+      0.88,
+      1.04,
+      1.76
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Milo: About time. I missed being mad at you.": {
+    "path": "res://stories/thursday_jars/audio/milo_0c6434bb8407e2c2.wav",
+    "starts": [
+      0.0,
+      0.48,
+      1.44,
+      1.68,
+      2.0,
+      2.32,
+      2.56,
+      2.72
+    ],
+    "voice": "Will",
+    "take": 1
+  },
+  "Milo: You kept my lucky marble!": {
+    "path": "res://stories/thursday_jars/audio/milo_7b22b717d376a1f7.wav",
+    "starts": [
+      0.0,
+      0.32,
+      0.64,
+      0.8,
+      1.24
+    ],
+    "voice": "Will",
+    "take": 1
+  },
+  "Milo: You still have that quarter?": {
+    "path": "res://stories/thursday_jars/audio/milo_452f46716e440f47.wav",
+    "starts": [
+      0.0,
+      0.28,
+      0.48,
+      0.64,
+      0.8
+    ],
+    "voice": "Will",
+    "take": 1
+  },
+  "Milo: Keep it. You beat me fair and square.": {
+    "path": "res://stories/thursday_jars/audio/milo_61aa06c5210676c2.wav",
+    "starts": [
+      0.0,
+      0.32,
+      0.88,
+      1.16,
+      1.4,
+      1.64,
+      1.8,
+      1.92
+    ],
+    "voice": "Will",
+    "take": 1
+  },
+  "Milo: Hit it at the bottom. Three times and we’re even.": {
+    "path": "res://stories/thursday_jars/audio/milo_8d5e8d9271656acc.wav",
+    "starts": [
+      0.0,
+      0.2,
+      0.32,
+      0.44,
+      0.56,
+      1.36,
+      1.6,
+      2.08,
+      2.28,
+      2.6
+    ],
+    "voice": "Will",
+    "take": 1
+  },
+  "Leo: The hose is draining them into the truck!": {
+    "path": "res://stories/thursday_jars/audio/leo_508aae82132bd56e.wav",
+    "starts": [
+      0.0,
+      0.2,
+      0.56,
+      0.8,
+      1.28,
+      1.48,
+      1.68,
+      2.0
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: Just a little twist…": {
+    "path": "res://stories/thursday_jars/audio/leo_a2086d0a7c2470cf.wav",
+    "starts": [
+      0.0,
+      0.4,
+      0.72,
+      1.04
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Pike: WHO put cheese in my oven?!": {
+    "path": "res://stories/thursday_jars/audio/pike_c058d7f5115cf112.wav",
+    "starts": [
+      0.06,
+      0.34,
+      0.56,
+      1.1,
+      1.17,
+      1.28
+    ],
+    "voice": "Roger",
+    "take": 1
+  },
+  "Leo: He’s coming! Now I can get to Vale.": {
+    "path": "res://stories/thursday_jars/audio/leo_99475c34301c5ec1.wav",
+    "starts": [
+      0.0,
+      0.44,
+      1.12,
+      1.4,
+      1.52,
+      1.68,
+      1.8,
+      1.94
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Finch: Why am I furious about BREAD?": {
+    "path": "res://stories/thursday_jars/audio/finch_8ae609687690b15d.wav",
+    "starts": [
+      0.0,
+      0.36,
+      0.48,
+      0.8,
+      1.52,
+      1.84
+    ],
+    "voice": "Alice",
+    "take": 1
+  },
+  "Pike: Who dropped my groceries?!": {
+    "path": "res://stories/thursday_jars/audio/pike_ba02813a6424d311.wav",
+    "starts": [
+      0.0,
+      0.44,
+      0.8,
+      1.04
+    ],
+    "voice": "Roger",
+    "take": 1
+  },
+  "Finch: I’ll leave the gate open. Bring my cheese back!": {
+    "path": "res://stories/thursday_jars/audio/finch_1331ab6c7b606220.wav",
+    "starts": [
+      0.0,
+      0.28,
+      0.44,
+      0.56,
+      0.88,
+      1.8,
+      2.04,
+      2.24,
+      2.64
+    ],
+    "voice": "Alice",
+    "take": 1
+  },
+  "Finch: Through my garden, Leo! It opens into Vale’s shop.": {
+    "path": "res://stories/thursday_jars/audio/finch_c13c2e30c9aab464.wav",
+    "starts": [
+      0.0,
+      0.32,
+      0.56,
+      1.12,
+      1.92,
+      2.16,
+      2.68,
+      2.88,
+      3.52
+    ],
+    "voice": "Alice",
+    "take": 1
+  },
+  "Leo: Dad’s wrench. I can hold a hot lid longer.": {
+    "path": "res://stories/thursday_jars/audio/leo_644722108c1c6370.wav",
+    "starts": [
+      0.0,
+      0.48,
+      1.52,
+      1.68,
+      1.84,
+      2.04,
+      2.16,
+      2.48,
+      2.8
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: His lucky marble. Maybe he’ll remember this.": {
+    "path": "res://stories/thursday_jars/audio/leo_f377dd759ab1a1fb.wav",
+    "starts": [
+      0.0,
+      0.4,
+      0.8,
+      1.92,
+      2.2,
+      2.4,
+      2.8
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Vale: A full jar in the cab buys the driver’s freedom.": {
+    "path": "res://stories/thursday_jars/audio/vale_9a59d1dc0935a5bd.wav",
+    "starts": [
+      0.0,
+      0.24,
+      0.56,
+      0.88,
+      1.0,
+      1.12,
+      1.76,
+      2.16,
+      2.44,
+      2.88
+    ],
+    "voice": "Bill",
+    "take": 1
+  },
+  "Vale: Whoever puts it there takes his place.": {
+    "path": "res://stories/thursday_jars/audio/vale_cf080134d58cf327.wav",
+    "starts": [
+      0.0,
+      0.48,
+      0.8,
+      1.04,
+      1.44,
+      1.76,
+      1.92
+    ],
+    "voice": "Bill",
+    "take": 1
+  },
+  "Leo: I need him looking the other way. Pike’s red jar!": {
+    "path": "res://stories/thursday_jars/audio/leo_c4e2bc43bfc2fade.wav",
+    "starts": [
+      0.0,
+      0.24,
+      0.4,
+      0.64,
+      0.84,
+      0.96,
+      1.2,
+      2.08,
+      2.52,
+      2.72
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Vale: See the frost when his bell rings?": {
+    "path": "res://stories/thursday_jars/audio/vale_ceaafa0565862eba.wav",
+    "starts": [
+      0.0,
+      0.28,
+      0.4,
+      0.96,
+      1.12,
+      1.28,
+      1.56
+    ],
+    "voice": "Bill",
+    "take": 1
+  },
+  "Vale: That’s a jar under his collar.": {
+    "path": "res://stories/thursday_jars/audio/vale_a52e3bfefad79be7.wav",
+    "starts": [
+      0.0,
+      0.32,
+      0.48,
+      0.96,
+      1.2,
+      1.44
+    ],
+    "voice": "Bill",
+    "take": 1
+  },
+  "Leo: One ring. A whole family went quiet.": {
+    "path": "res://stories/thursday_jars/audio/leo_3809b755a8855336.wav",
+    "starts": [
+      0.0,
+      0.4,
+      1.44,
+      1.68,
+      2.16,
+      2.64,
+      2.96
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: Milo’s fear! I can catch it when it lands.": {
+    "path": "res://stories/thursday_jars/audio/leo_c67f08330831eb48.wav",
+    "starts": [
+      0.0,
+      0.72,
+      1.68,
+      1.76,
+      2.0,
+      2.24,
+      2.36,
+      2.48,
+      2.64
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Milo: I’m scared, Leo. I want to go home.": {
+    "path": "res://stories/thursday_jars/audio/milo_f17a1026acd8050b.wav",
+    "starts": [
+      0.0,
+      0.32,
+      0.88,
+      1.84,
+      2.0,
+      2.12,
+      2.24,
+      2.64
+    ],
+    "voice": "Will",
+    "take": 1
+  },
+  "Leo: The hose got it. I’ll have to open the main jar.": {
+    "path": "res://stories/thursday_jars/audio/leo_01a9d07d44507749.wav",
+    "starts": [
+      0.0,
+      0.2,
+      0.56,
+      0.8,
+      1.36,
+      1.6,
+      1.72,
+      1.84,
+      2.08,
+      2.28,
+      2.48
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: Hold the crates steady or he’ll hear them.": {
+    "path": "res://stories/thursday_jars/audio/leo_ba681ebc629db5d0.wav",
+    "starts": [
+      0.0,
+      0.28,
+      0.4,
+      0.8,
+      1.44,
+      1.6,
+      1.96,
+      2.2
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: When he checks the mirror, I let go.": {
+    "path": "res://stories/thursday_jars/audio/leo_810960b94e85e68a.wav",
+    "starts": [
+      0.0,
+      0.24,
+      0.44,
+      0.64,
+      0.72,
+      1.52,
+      1.68,
+      1.84
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: The seal’s breaking. I can hear them inside!": {
+    "path": "res://stories/thursday_jars/audio/leo_44fd9fef76b9df0e.wav",
+    "starts": [
+      0.0,
+      0.24,
+      0.88,
+      1.52,
+      1.68,
+      1.84,
+      2.08,
+      2.48
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: Same seal as Mom’s. Hold it while it’s cool.": {
+    "path": "res://stories/thursday_jars/audio/leo_5d8369a86586675a.wav",
+    "starts": [
+      0.0,
+      0.4,
+      0.68,
+      0.8,
+      1.76,
+      2.0,
+      2.16,
+      2.36,
+      2.72
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: Hands off when it flashes red.": {
+    "path": "res://stories/thursday_jars/audio/leo_638553a2f7678bd5.wav",
+    "starts": [
+      0.0,
+      0.56,
+      0.96,
+      1.08,
+      1.28,
+      1.76
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Milo: Leo? I’ll help you hold it. I’ve got you.": {
+    "path": "res://stories/thursday_jars/audio/milo_5bd794c62895428c.wav",
+    "starts": [
+      0.0,
+      0.8,
+      0.96,
+      1.16,
+      1.28,
+      1.52,
+      2.04,
+      2.28,
+      2.48
+    ],
+    "voice": "Will",
+    "take": 1
+  },
+  "Leo: The horn blew every feeling back home.": {
+    "path": "res://stories/thursday_jars/audio/leo_eeca1078867f55eb.wav",
+    "starts": [
+      0.0,
+      0.24,
+      0.64,
+      1.04,
+      1.6,
+      2.08,
+      2.4
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Milo: Let’s find your mom. I can hear her laughing!": {
+    "path": "res://stories/thursday_jars/audio/milo_f9b4a192236778af.wav",
+    "starts": [
+      0.0,
+      0.36,
+      0.56,
+      0.84,
+      1.44,
+      1.6,
+      1.76,
+      1.96,
+      2.16
+    ],
+    "voice": "Will",
+    "take": 1
+  },
+  "Leo: He was free. Now I had to collect the jars.": {
+    "path": "res://stories/thursday_jars/audio/leo_b8f33e118ee6efff.wav",
+    "starts": [
+      0.0,
+      0.28,
+      0.48,
+      1.52,
+      1.92,
+      2.16,
+      2.28,
+      2.4,
+      2.68,
+      2.8
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: The truck took my jar. Then it put me in his seat.": {
+    "path": "res://stories/thursday_jars/audio/leo_5dc54640e4716327.wav",
+    "starts": [
+      0.0,
+      0.24,
+      0.56,
+      0.8,
+      1.04,
+      1.92,
+      2.16,
+      2.32,
+      2.48,
+      2.6,
+      2.76,
+      2.96
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Driver: Ring the bell at a lit porch. They’ll come to you.": {
+    "path": "res://stories/thursday_jars/audio/driver_2163bc416c2170a5.wav",
+    "starts": [
+      0.0,
+      0.36,
+      0.48,
+      0.8,
+      0.96,
+      1.04,
+      1.36,
+      2.24,
+      2.56,
+      2.72,
+      2.88
+    ],
+    "voice": "Callum",
+    "take": 2
+  },
+  "Leo: I gave him my fear. Even running seemed silly.": {
+    "path": "res://stories/thursday_jars/audio/leo_acc517fb9460a1df.wav",
+    "starts": [
+      0.0,
+      0.24,
+      0.56,
+      0.8,
+      1.0,
+      2.08,
+      2.32,
+      2.8,
+      3.2
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Leo: The horn sounded. I forgot why I wanted to run.": {
+    "path": "res://stories/thursday_jars/audio/leo_310516b9101ff10d.wav",
+    "starts": [
+      0.0,
+      0.32,
+      0.56,
+      1.52,
+      1.8,
+      2.08,
+      2.32,
+      2.52,
+      2.72,
+      2.96
+    ],
+    "voice": "Adam",
+    "take": 1
+  },
+  "Driver: Follow the others. The ramp is waiting.": {
+    "path": "res://stories/thursday_jars/audio/driver_464ef81f564935bb.wav",
+    "starts": [
+      0.0,
+      0.36,
+      0.48,
+      1.28,
+      1.44,
+      1.84,
+      2.16
+    ],
+    "voice": "Callum",
+    "take": 1
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "In This Town Stories"
+  short_description: "Turn a strange town rule into a playable mystery"
+  default_prompt: "Use $town-stories to design an original playable mystery for In This Town."

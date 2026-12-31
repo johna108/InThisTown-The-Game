@@ -1,0 +1,21 @@
+The Curfew and Night Watch | ElevenLabs Adam | American English
+Word timings are in story_words.gd.
+
+adam0.wav    In this town, sometimes you get home before you do.
+adam1.wav    See that thing out in the bay? We call it the Bellkeeper.
+adam2.wav    It sends a copy of you to your house. Same face. Same voice.
+adam3.wav    Whoever gets let in before nine gets to stay.
+adam4.wav    That's why every family has a secret knock.
+adam5.wav    I was buying milk when Mom called. I had seven minutes.
+adam6.wav    Wait. If Mom was with me, who just called?
+adam7.wav    Mr. Vale records everything the lighthouse picks up.
+adam8.wav    That tape was recorded twelve minutes before my phone rang.
+adam9.wav    I could knock like she said. Or I could play her the tape.
+adam10.wav    My first night alone on watch. Vale left one rule in the log.
+adam11.wav    If the sea knocks, keep the beam on it.
+adam12.wav    The caller is using my extension.
+adam13.wav    The shape in the beam stops moving.
+adam14.wav    Its shadow keeps walking.
+adam15.wav    I send the recording to Vale. He signs for it twelve minutes later.
+adam16.wav    I swing the beam toward the house. A girl blinks in the glare.
+adam17.wav    A wet hand closes the book over mine.

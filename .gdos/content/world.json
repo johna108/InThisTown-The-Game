@@ -1,0 +1,680 @@
+[
+  {
+    "kind": "character",
+    "id": "character.leo",
+    "name": "Leo",
+    "status": "unverified",
+    "deps": [
+      "file.shared.scripts.hero.gd",
+      "file.stories.thursday.jars.scripts.stage.gd",
+      "file.stories.curfew.story.director.gd",
+      "file.stories.lost.property.scripts.lost.stage.gd"
+    ],
+    "evidence": "",
+    "role": "Lead narrator and player. Curfew and Lost label the viewpoint YOU. Leo is explicit in Jars.",
+    "voice": "Adam"
+  },
+  {
+    "kind": "character",
+    "id": "character.mom",
+    "name": "Mom",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "file.stories.thursday.jars.scripts.stage.gd"
+    ],
+    "evidence": "",
+    "role": "Family phone and kitchen role. Keep episode continuity local.",
+    "voice": "mom bank in Curfew, Jars Sarah"
+  },
+  {
+    "kind": "character",
+    "id": "character.dad",
+    "name": "Dad",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "file.stories.thursday.jars.scripts.jars.gd"
+    ],
+    "evidence": "",
+    "role": "Curfew backstory and Jars design reference",
+    "voice": "unconfirmed"
+  },
+  {
+    "kind": "character",
+    "id": "character.vale",
+    "name": "Mr. Vale",
+    "status": "unverified",
+    "deps": [
+      "file.shared.scripts.keeper.gd",
+      "file.stories.thursday.jars.scripts.locations.gd"
+    ],
+    "evidence": "",
+    "role": "Night Mart keeper and source of clues",
+    "voice": "vale3–7 bank, Jars Bill"
+  },
+  {
+    "kind": "character",
+    "id": "character.shaw",
+    "name": "Mrs. Shaw",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ],
+    "evidence": "",
+    "role": "Red door witness and former babysitter",
+    "voice": "vale0–2 bank, check separation"
+  },
+  {
+    "kind": "character",
+    "id": "character.double",
+    "name": "Double",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ],
+    "evidence": "",
+    "role": "Competing arrival at Number 12",
+    "voice": "unconfirmed"
+  },
+  {
+    "kind": "character",
+    "id": "character.residents",
+    "name": "Harbor residents",
+    "status": "unverified",
+    "deps": [
+      "file.shared.scripts.resident.gd"
+    ],
+    "evidence": "",
+    "role": "Timed visitor and shopper routes",
+    "voice": "unconfirmed"
+  },
+  {
+    "kind": "character",
+    "id": "character.watcher",
+    "name": "Watch narrator",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ],
+    "evidence": "",
+    "role": "First lighthouse shift, identity unresolved",
+    "voice": "Adam takes 10–17"
+  },
+  {
+    "kind": "character",
+    "id": "character.girl",
+    "name": "Girl at window",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ],
+    "evidence": "",
+    "role": "Distress call scene",
+    "voice": "unconfirmed"
+  },
+  {
+    "kind": "character",
+    "id": "character.kit",
+    "name": "Kit",
+    "status": "unverified",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.stage.gd"
+    ],
+    "evidence": "",
+    "role": "Younger brother",
+    "voice": "valf bank"
+  },
+  {
+    "kind": "character",
+    "id": "character.janitor",
+    "name": "Janitor",
+    "status": "unverified",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.stage.gd"
+    ],
+    "evidence": "",
+    "role": "School register gag",
+    "voice": "sully bank"
+  },
+  {
+    "kind": "character",
+    "id": "character.pupils",
+    "name": "Pupils",
+    "status": "unverified",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.stage.gd"
+    ],
+    "evidence": "",
+    "role": "Lost children and replacements",
+    "voice": "unconfirmed"
+  },
+  {
+    "kind": "character",
+    "id": "character.kits",
+    "name": "Kit doubles",
+    "status": "unverified",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.stage.gd"
+    ],
+    "evidence": "",
+    "role": "Two bows reveal a copy",
+    "voice": "check Kit continuity"
+  },
+  {
+    "kind": "character",
+    "id": "character.milo",
+    "name": "Milo",
+    "status": "unverified",
+    "deps": [
+      "file.stories.thursday.jars.scripts.stage.gd"
+    ],
+    "evidence": "",
+    "role": "Friend with the marble",
+    "voice": "Will"
+  },
+  {
+    "kind": "character",
+    "id": "character.finch",
+    "name": "Mrs. Finch",
+    "status": "unverified",
+    "deps": [
+      "file.stories.thursday.jars.scripts.locations.gd"
+    ],
+    "evidence": "",
+    "role": "Neighbor in label swap",
+    "voice": "Alice"
+  },
+  {
+    "kind": "character",
+    "id": "character.pike",
+    "name": "Mr. Pike",
+    "status": "unverified",
+    "deps": [
+      "file.stories.thursday.jars.scripts.locations.gd"
+    ],
+    "evidence": "",
+    "role": "Baker in label swap",
+    "voice": "Roger"
+  },
+  {
+    "kind": "character",
+    "id": "character.driver",
+    "name": "Driver",
+    "status": "unverified",
+    "deps": [
+      "file.stories.thursday.jars.scripts.stage.gd"
+    ],
+    "evidence": "",
+    "role": "Collector called Quiet Man in draft. Runtime includes speech.",
+    "voice": "Callum"
+  },
+  {
+    "kind": "location",
+    "id": "location.lab",
+    "name": "GameplayLab",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "stage": "file.shared.scripts.lab.gd",
+    "purpose": "Stairs, jumps, camera alley and blue door"
+  },
+  {
+    "kind": "location",
+    "id": "location.harbor",
+    "name": "Harbor street",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "stage": "file.shared.scripts.harbor.gd",
+    "purpose": "Barricade, waterfront and relay box"
+  },
+  {
+    "kind": "location",
+    "id": "location.home",
+    "name": "Number 12",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "stage": "file.stories.curfew.curfew.gd",
+    "purpose": "Blue gate, kitchen signal and door"
+  },
+  {
+    "kind": "location",
+    "id": "location.red",
+    "name": "Red door",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "stage": "file.stories.curfew.story.director.gd",
+    "purpose": "Witness and shelter"
+  },
+  {
+    "kind": "location",
+    "id": "location.mart",
+    "name": "Night Mart",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "stage": "file.shared.scripts.harbor.gd",
+    "purpose": "Keeper encounter"
+  },
+  {
+    "kind": "location",
+    "id": "location.rooms",
+    "name": "Old Town interiors",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "stage": "file.shared.scripts.harbor.gd",
+    "purpose": "Ground floors and proximity doors"
+  },
+  {
+    "kind": "location",
+    "id": "location.beam",
+    "name": "Lighthouse and bay",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "stage": "file.stories.curfew.story.director.gd",
+    "purpose": "Beam choice and switchboard"
+  },
+  {
+    "kind": "location",
+    "id": "location.school",
+    "name": "School street",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "stage": "file.stories.lost.property.scripts.lost.stage.gd",
+    "purpose": "Whistle and desk"
+  },
+  {
+    "kind": "location",
+    "id": "location.shop",
+    "name": "Shop",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "stage": "file.stories.lost.property.scripts.lost.stage.gd",
+    "purpose": "Raincoat retrieval"
+  },
+  {
+    "kind": "location",
+    "id": "location.office",
+    "name": "School office",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "stage": "file.stories.lost.property.scripts.lost.stage.gd",
+    "purpose": "Window, sharpener and drawer"
+  },
+  {
+    "kind": "location",
+    "id": "location.class",
+    "name": "Hidden classroom",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "stage": "file.stories.lost.property.scripts.lost.stage.gd",
+    "purpose": "Copies, badges and shutter"
+  },
+  {
+    "kind": "location",
+    "id": "location.kitchen",
+    "name": "Family kitchen",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "stage": "file.stories.thursday.jars.scripts.stage.gd",
+    "purpose": "Jar practice and pantry reference"
+  },
+  {
+    "kind": "location",
+    "id": "location.porches",
+    "name": "Thursday street",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "stage": "file.stories.thursday.jars.scripts.stage.gd",
+    "purpose": "Milo, Finch and bakery porches"
+  },
+  {
+    "kind": "location",
+    "id": "location.market",
+    "name": "Night Mart on Thursday",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "stage": "file.stories.thursday.jars.scripts.locations.gd",
+    "purpose": "Ledger and window"
+  },
+  {
+    "kind": "location",
+    "id": "location.truck",
+    "name": "Milk truck",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "stage": "file.stories.thursday.jars.scripts.stage.gd",
+    "purpose": "Ramp, cargo and cab"
+  },
+  {
+    "kind": "location",
+    "id": "location.pier",
+    "name": "Pier",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "stage": "file.stories.thursday.jars.scripts.stage.gd",
+    "purpose": "Vat and foghorn"
+  },
+  {
+    "kind": "animation",
+    "id": "animation.hero",
+    "name": "Procedural locomotion",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "script": "file.shared.scripts.hero.gd",
+    "method": "animate"
+  },
+  {
+    "kind": "animation",
+    "id": "animation.keeper",
+    "name": "Shopkeeper pose",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "script": "file.shared.scripts.keeper.gd",
+    "method": "_physics_process"
+  },
+  {
+    "kind": "animation",
+    "id": "animation.resident",
+    "name": "Resident route",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "script": "file.shared.scripts.resident.gd",
+    "method": "tick"
+  },
+  {
+    "kind": "animation",
+    "id": "animation.director",
+    "name": "Shot choreography",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "script": "file.stories.curfew.story.director.gd",
+    "method": "frame_shot"
+  },
+  {
+    "kind": "animation",
+    "id": "animation.jars",
+    "name": "Jar action and timing",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "script": "file.stories.thursday.jars.scripts.jars.gd",
+    "method": "step"
+  },
+  {
+    "kind": "animation",
+    "id": "animation.lost",
+    "name": "Lost staging",
+    "status": "unverified",
+    "deps": [],
+    "evidence": "",
+    "script": "file.stories.lost.property.scripts.lost.property.gd",
+    "method": "_physics_process"
+  },
+  {
+    "kind": "story",
+    "id": "story.curfew",
+    "name": "The Curfew",
+    "status": "partial",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "file.shared.scripts.keeper.dialogue.gd",
+      "animation.hero",
+      "animation.director",
+      "animation.resident",
+      "animation.keeper"
+    ],
+    "evidence": "",
+    "entry": "file.stories.curfew.curfew.gd",
+    "endings": 4,
+    "rule": "The arrival admitted before nine stays. Relay evidence changes the gate choice.",
+    "scene": "file.stories.curfew.curfew.tscn",
+    "music": "file.audio.inthistown.numbers.mp3",
+    "cast": [
+      "character.leo",
+      "character.mom",
+      "character.dad",
+      "character.vale",
+      "character.shaw",
+      "character.double",
+      "character.residents"
+    ],
+    "locations": [
+      "location.harbor",
+      "location.home",
+      "location.red",
+      "location.mart",
+      "location.rooms"
+    ],
+    "tests": [
+      "file.tests.test.curfew.gd",
+      "file.tests.test.keeper.gd",
+      "file.tests.test.rooms.gd",
+      "file.tests.test.story.gd",
+      "file.tests.test.harbor.gd",
+      "file.tests.test.hero.gd",
+      "file.tests.test.mix.gd",
+      "file.tests.test.story.mix.gd"
+    ]
+  },
+  {
+    "kind": "story",
+    "id": "story.watch",
+    "name": "Night Watch",
+    "status": "partial",
+    "deps": [
+      "file.stories.curfew.curfew.gd",
+      "animation.director"
+    ],
+    "evidence": "",
+    "entry": "file.stories.curfew.story.director.gd",
+    "endings": 2,
+    "rule": "Hold the beam on the knocking sea or turn toward the distress call.",
+    "scene": "file.stories.curfew.curfew.tscn",
+    "music": "file.audio.inthistown.numbers.mp3",
+    "cast": [
+      "character.watcher",
+      "character.girl",
+      "character.mom",
+      "character.vale",
+      "character.double"
+    ],
+    "locations": [
+      "location.beam",
+      "location.home",
+      "location.harbor"
+    ],
+    "tests": [
+      "file.tests.test.story.gd"
+    ]
+  },
+  {
+    "kind": "story",
+    "id": "story.lost",
+    "name": "Lost Property",
+    "status": "partial",
+    "deps": [
+      "file.stories.lost.property.scripts.lost.dialogue.gd",
+      "animation.lost",
+      "animation.hero",
+      "file.agents.skills.town.stories.references.returns.md"
+    ],
+    "evidence": "",
+    "entry": "file.stories.lost.property.scripts.lost.property.gd",
+    "endings": 2,
+    "rule": "Whistling recalls lost property. The school calls its badges back.",
+    "scene": "file.stories.curfew.curfew.tscn",
+    "music": "file.audio.inthistown.numbers.mp3",
+    "cast": [
+      "character.leo",
+      "character.kit",
+      "character.janitor",
+      "character.pupils",
+      "character.kits"
+    ],
+    "locations": [
+      "location.school",
+      "location.shop",
+      "location.office",
+      "location.class"
+    ],
+    "tests": [
+      "file.tests.test.lost.gd"
+    ]
+  },
+  {
+    "kind": "story",
+    "id": "story.jars",
+    "name": "Thursday Jars",
+    "status": "partial",
+    "deps": [
+      "animation.jars",
+      "animation.hero",
+      "requirement.jars",
+      "file.stories.raw.stories.01.thursday.jars.md"
+    ],
+    "evidence": "",
+    "entry": "file.stories.thursday.jars.scripts.jars.gd",
+    "endings": 3,
+    "rule": "Bottled feelings let the collector control the street. Resolve the vat at the pier.",
+    "scene": "file.stories.curfew.curfew.tscn",
+    "music": "file.audio.inthistown.numbers.mp3",
+    "cast": [
+      "character.leo",
+      "character.milo",
+      "character.mom",
+      "character.dad",
+      "character.finch",
+      "character.pike",
+      "character.vale",
+      "character.driver"
+    ],
+    "locations": [
+      "location.kitchen",
+      "location.porches",
+      "location.market",
+      "location.truck",
+      "location.pier"
+    ],
+    "tests": [
+      "file.tests.test.jars.gd"
+    ]
+  },
+  {
+    "kind": "requirement",
+    "id": "requirement.jars",
+    "name": "Thursday Jars dialogue",
+    "status": "partial",
+    "deps": [
+      "file.stories.thursday.jars.audio.dialogue.json",
+      "asset.jars.milo.1cd936261b416bdd",
+      "asset.jars.milo.a60f340d548e6c30",
+      "asset.jars.leo.c5f485740d74f43a",
+      "asset.jars.milo.6d3221ec58b5860c",
+      "asset.jars.milo.fcbb11d6ce3b0da8",
+      "asset.jars.leo.ffcc136ed64b4448",
+      "asset.jars.leo.45b6f75c122a2fee",
+      "asset.jars.leo.f6a7bf339c5f8292",
+      "asset.jars.leo.0ef116ac72cc1f9b",
+      "asset.jars.leo.c0fb0a13a54dc0ce",
+      "asset.jars.leo.8ffa1f05f40f9d0d",
+      "asset.jars.leo.84462cd48f9bd80c",
+      "asset.jars.vale.2121265968ff3d76",
+      "asset.jars.vale.52697f7932584574",
+      "asset.jars.vale.2a3630885373cb14",
+      "asset.jars.vale.9d91a5f9767093f4",
+      "asset.jars.leo.e9d49b7dcc6c3a86",
+      "asset.jars.leo.788614d1ca62496d",
+      "asset.jars.leo.7657bb18b1daab41",
+      "asset.jars.driver.434551938540c747",
+      "asset.jars.milo.a32751093dc0103d",
+      "asset.jars.milo.e9c1e780a3ddea7e",
+      "asset.jars.leo.35f4812415251ebd",
+      "asset.jars.leo.db136262761b5a48",
+      "asset.jars.mom.822a91ef05a3d2fc",
+      "asset.jars.mom.cf30792ef5d0e0bb",
+      "asset.jars.leo.6dbcfe109c759c8f",
+      "asset.jars.leo.3bbff0f6572506e6",
+      "asset.jars.mom.0a642d9d7033601f",
+      "asset.jars.leo.21cac7afc7569210",
+      "asset.jars.mom.ac0313c9e2383cb8",
+      "asset.jars.leo.166a551866b5ef57",
+      "asset.jars.leo.6569cc4ed2122df4",
+      "asset.jars.leo.f458120e549317f5",
+      "asset.jars.leo.1ddd6f423226af7f",
+      "asset.jars.mom.04ed9a6ac277e489",
+      "asset.jars.mom.89b1e9d77d4a902f",
+      "asset.jars.mom.1cd928a246900b58",
+      "asset.jars.mom.d7ff35e721f272ff",
+      "asset.jars.mom.d5c2eb15811df169",
+      "asset.jars.leo.f57ca8a311039b2d",
+      "asset.jars.leo.2eda2abf83fbcc11",
+      "asset.jars.leo.b09354155612b8cb",
+      "asset.jars.leo.b73e3adca1b44466",
+      "asset.jars.milo.964b049da4259e57",
+      "asset.jars.milo.15d1e923da6f3d2c",
+      "asset.jars.milo.bce1b3eeffd86e71",
+      "asset.jars.milo.1ce9d44ba7ae6e00",
+      "asset.jars.leo.3d695663c525d73d",
+      "asset.jars.milo.0c6434bb8407e2c2",
+      "asset.jars.milo.7b22b717d376a1f7",
+      "asset.jars.milo.452f46716e440f47",
+      "asset.jars.milo.61aa06c5210676c2",
+      "asset.jars.milo.8d5e8d9271656acc",
+      "asset.jars.leo.508aae82132bd56e",
+      "asset.jars.leo.a2086d0a7c2470cf",
+      "asset.jars.pike.c058d7f5115cf112",
+      "asset.jars.leo.99475c34301c5ec1",
+      "asset.jars.finch.8ae609687690b15d",
+      "asset.jars.pike.ba02813a6424d311",
+      "asset.jars.finch.1331ab6c7b606220",
+      "asset.jars.finch.c13c2e30c9aab464",
+      "asset.jars.leo.644722108c1c6370",
+      "asset.jars.leo.f377dd759ab1a1fb",
+      "asset.jars.vale.9a59d1dc0935a5bd",
+      "asset.jars.vale.cf080134d58cf327",
+      "asset.jars.leo.c4e2bc43bfc2fade",
+      "asset.jars.vale.ceaafa0565862eba",
+      "asset.jars.vale.a52e3bfefad79be7",
+      "asset.jars.leo.3809b755a8855336",
+      "asset.jars.leo.c67f08330831eb48",
+      "asset.jars.milo.f17a1026acd8050b",
+      "asset.jars.leo.01a9d07d44507749",
+      "asset.jars.leo.ba681ebc629db5d0",
+      "asset.jars.leo.810960b94e85e68a",
+      "asset.jars.leo.44fd9fef76b9df0e",
+      "asset.jars.leo.5d8369a86586675a",
+      "asset.jars.leo.638553a2f7678bd5",
+      "asset.jars.milo.5bd794c62895428c",
+      "asset.jars.leo.eeca1078867f55eb",
+      "asset.jars.milo.f9b4a192236778af",
+      "asset.jars.leo.b8f33e118ee6efff",
+      "asset.jars.leo.5dc54640e4716327",
+      "asset.jars.driver.2163bc416c2170a5",
+      "asset.jars.leo.acc517fb9460a1df",
+      "asset.jars.leo.310516b9101ff10d",
+      "asset.jars.driver.464ef81f564935bb"
+    ],
+    "evidence": "87 runtime subtitle keys mapped to separate voiced WAV files with word offsets. Recheck on dialogue edits.",
+    "target": "stories/thursday_jars/audio/dialogue.json",
+    "reason": "Optional runtime fallback, required for mapped character voice production"
+  }
+]
