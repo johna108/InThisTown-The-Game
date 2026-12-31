@@ -1,0 +1,15 @@
+{
+  "id": "h.aea8f7f594aa46e28a5fafc467f095ec",
+  "task": "curfew",
+  "owner": "codex",
+  "branch": "main",
+  "state": "done",
+  "time": "2026-12-31T12:24:57.022956+00:00",
+  "progress": "Reworked opening, signal practice, radio, shelter and gate. Strict GDOS, 9 headless tests, rendered story tests and WASAPI mix passed. Text-only scenes await recording permission.",
+  "next": "Playtest signal readability and pace. Confirm paid casting before recording remaining scene text.",
+  "outputs": [
+    "file.stories.curfew.signal.gd",
+    "file.tests.test.story.gd",
+    "story.curfew"
+  ]
+}

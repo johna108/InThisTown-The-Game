@@ -1410,6 +1410,14 @@
     "frames": 72000
   },
   {
+    "id": "file.stories.curfew.audio.dialogue.json",
+    "path": "stories/curfew/audio/dialogue.json",
+    "kind": "data",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "6ac985a2e8e944b97a0912fada82d9f3df01f329190cd9a40307be37fc77c38c"
+  },
+  {
     "id": "file.stories.curfew.audio.knock.wav",
     "path": "stories/curfew/audio/knock.wav",
     "kind": "audio",
@@ -1718,6 +1726,413 @@
     "frames": 104807
   },
   {
+    "id": "file.stories.curfew.audio.voice.blanket.wav",
+    "path": "stories/curfew/audio/voice_blanket.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "7225c6b1326c20ccfb3c293282d6deaabb3b2308a65451d61fdee74e13740a42",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 194040
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.both.wav",
+    "path": "stories/curfew/audio/voice_both.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "80eab5426f1aa0ff87b43ec19ae4dae779a246e2f3bc932fdf4c45302bb6ce8a",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 229320
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.boy.wav",
+    "path": "stories/curfew/audio/voice_boy.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "cd82b1247f705438c683831dc19c259fc7414c6406fa4840e83b0be7b806cd5f",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 172872
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.chain.wav",
+    "path": "stories/curfew/audio/voice_chain.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "ba0b3bf79aab1a2060c923218724b9a7b12896b292319127868a37d7d2bb0b39",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 148176
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.chair.wav",
+    "path": "stories/curfew/audio/voice_chair.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "6a94d7fb41f2d3ea45741d393364463eb9d26f71fadd7a9418d29ee17cc408ff",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 151704
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.dad.wav",
+    "path": "stories/curfew/audio/voice_dad.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "b225e1b3d5f0555ec39b2dd3981cc3f0dae4213394845044360494181c394208",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 134064
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.dishes.wav",
+    "path": "stories/curfew/audio/voice_dishes.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "af6e8b6533ecbdb8cef4d14bb105c4d0b4a2965af22d958f40ee580cb0a56b43",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 91728
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.doubt.wav",
+    "path": "stories/curfew/audio/voice_doubt.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "80f99ea8d0d1543aaf9a6ca562b0088d993168ef4105a90026ab613c77d568c6",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 165816
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.home.wav",
+    "path": "stories/curfew/audio/voice_home.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "03257da516f2f2ad5be872b0b2444218e88c82cfc9bd5caa9ae51a0a30473c15",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 201096
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.inside.wav",
+    "path": "stories/curfew/audio/voice_inside.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "d8ce9df6bc9314eabf16c789c1f8a07a103632696e12cef7f2ce14d19cec9960",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 119952
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.key.wav",
+    "path": "stories/curfew/audio/voice_key.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "1332bf8652b6e463073cefec55635770654e1cfed8d24d03539540ac3e04387e",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 148176
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.lesson.wav",
+    "path": "stories/curfew/audio/voice_lesson.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "a741f16ab034a078ff68f9b96820864fb405413e1544bf063f1ddd360b5f74ef",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 183456
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.message.wav",
+    "path": "stories/curfew/audio/voice_message.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "63f07fe45e602b745082ace7c118a86c98939e9de87fc3d7df0164d6b36fbc86",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 169344
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.mom0.wav",
+    "path": "stories/curfew/audio/voice_mom0.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "38cb46fec204a57be045eadd01a4ddf5b8a38452912fd4c1070e5766e66d1d22",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 123480
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.mom1.wav",
+    "path": "stories/curfew/audio/voice_mom1.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "41ca0656faad7daa3571930861fe5d1715fa1f541f207d7bc774bec409f6c3eb",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 116424
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.mom2.wav",
+    "path": "stories/curfew/audio/voice_mom2.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "fd70221d0c3c91775eb6358f9ff61a2ecba3154cae6e0df80a70d653e14d9f50",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 155232
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.mom3.wav",
+    "path": "stories/curfew/audio/voice_mom3.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "94a48c15f0eaa85aada43126a775a8c20256088a786ead5eef5af52a62d83402",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 95256
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.mom4.wav",
+    "path": "stories/curfew/audio/voice_mom4.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "cef772d8f6257b8dce6a0380d0c5af6291662b7ceb416dbe877ad66cda32c896",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 134064
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.mom5.wav",
+    "path": "stories/curfew/audio/voice_mom5.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "e2c89e7782218d8c92c78e826afec49683a167fa8cb72d4dc2dd2a3b7c8bbcf9",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 155232
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.mom6.wav",
+    "path": "stories/curfew/audio/voice_mom6.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "24749e34578f4d5473caede541c35cb17129e9a1916879ec51ad710e54134002",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 137592
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.mom7.wav",
+    "path": "stories/curfew/audio/voice_mom7.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "5d6a27c20ffc288758912ccfa76160f8cd4e71f0922a2b2920b51d58ec807b1f",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 123480
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.needle.wav",
+    "path": "stories/curfew/audio/voice_needle.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "8f795e623c531cf05f5bb9114e5971d610079b59b217ef7b39d4ca6a733fdf1c",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 183456
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.plug.wav",
+    "path": "stories/curfew/audio/voice_plug.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "ef8cb33338145f841770e52d7c80bfa1c831236669447c53182d76a1784d65c5",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 197568
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.pocket.wav",
+    "path": "stories/curfew/audio/voice_pocket.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "56ee7331718f51ab803d18390081d20e28d1a15f058c7488fd230f8f67458602",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 91728
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.quiet.wav",
+    "path": "stories/curfew/audio/voice_quiet.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "a3f7c271fb507cfbe07d49463fc5339c7ccc19b19de7666b7d35202272cb0f9a",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 208152
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.shaw.wav",
+    "path": "stories/curfew/audio/voice_shaw.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "d052ea4e3a8f25bb1e586ce879465d6a042c5e70abe5a9baaa7a04caa471e4d8",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 190512
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.shawroom.wav",
+    "path": "stories/curfew/audio/voice_shawroom.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "32cc47b30525d2ac15bb33c75618ae29fad2a7f340b463859ac34008a2c16aac",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 127008
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.shawsafe.wav",
+    "path": "stories/curfew/audio/voice_shawsafe.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "507a417b42a1c95ce371972f7ae34d0533994534edde600d4be2cdebeba799bb",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 141120
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.shoproute.wav",
+    "path": "stories/curfew/audio/voice_shoproute.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "c945f6b6c84dbf282f8fcad9b0f413770e5847e156ea2dca3c0529a25e82bd9b",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 151704
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.vale0.wav",
+    "path": "stories/curfew/audio/voice_vale0.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "f7543a2782c46fb64e134c527e2225476e8a95f331d932adc61c5279362d932b",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 155232
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.vale1.wav",
+    "path": "stories/curfew/audio/voice_vale1.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "445d435b880734ff99a95e9e6bdf4840ca02637b23ba0e8224ea7bd4977ab406",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 155232
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.vale2.wav",
+    "path": "stories/curfew/audio/voice_vale2.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "d5a9138fafb1a41a1fa297d912b3bd3381c7b1fef3117d7abca47f10251fe02f",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 201096
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.vale3.wav",
+    "path": "stories/curfew/audio/voice_vale3.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "7721b5e8f33bfb149b5a854d323317d85928eef2bcd3bb4b499e153a3213edc4",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 165816
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.vale4.wav",
+    "path": "stories/curfew/audio/voice_vale4.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "72ade17efdfd8e1cf8bb18ec5dbfabcbf583a2ca46bc8b99e1c839e5fc107d03",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 141120
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.vale6.wav",
+    "path": "stories/curfew/audio/voice_vale6.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "575dcb4743a27bd4e9a9dace4b963271e8d435b54610745e83f0ce26740bd7e3",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 141120
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.vale7.wav",
+    "path": "stories/curfew/audio/voice_vale7.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "610c72e838511d14dbe28cc41745158c6b9229e0504aba311901788162696759",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 123480
+  },
+  {
+    "id": "file.stories.curfew.audio.voice.wire.wav",
+    "path": "stories/curfew/audio/voice_wire.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "5fd329ec4630ddbc158ab3c7d05c02239054076e28cec26bdc15e892b40acb29",
+    "hz": 44100,
+    "channels": 1,
+    "frames": 211680
+  },
+  {
     "id": "file.stories.curfew.curfew.gd",
     "path": "stories/curfew/curfew.gd",
     "kind": "system",
@@ -1735,7 +2150,7 @@
       "file.stories.lost.property.scripts.lost.property.gd",
       "file.stories.thursday.jars.scripts.jars.gd"
     ],
-    "sha256": "0484432c79af618faadcae5feb026f999c5c6e4a4d7e1af6600cfad52b16e09e",
+    "sha256": "18915be9cc6f4f24478ccb504116530322e1670179d4c3221f3f28e4bf8a4a12",
     "functions": [
       "setup_portrait",
       "talk",
@@ -1774,6 +2189,26 @@
     "sha256": "40dfd61b0074f247b79aaaaa2a01ed37ab45ceebe27a3b291d889b7e4385194f"
   },
   {
+    "id": "file.stories.curfew.signal.gd",
+    "path": "stories/curfew/signal.gd",
+    "kind": "system",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "a4529215557406a1928daafeeeda2dcf350a4c32dc37781f650a2cb9357beb7f",
+    "functions": [
+      "_ready",
+      "begin",
+      "cursor",
+      "demo",
+      "lit",
+      "fail",
+      "press",
+      "tick",
+      "panel",
+      "_draw"
+    ]
+  },
+  {
     "id": "file.stories.curfew.story.director.gd",
     "path": "stories/curfew/story_director.gd",
     "kind": "system",
@@ -1782,16 +2217,21 @@
       "file.audio.inthistown.numbers.mp3",
       "file.shared.scripts.hero.gd",
       "file.shared.scripts.resident.gd",
+      "file.stories.curfew.audio.dialogue.json",
+      "file.stories.curfew.signal.gd",
       "file.stories.curfew.story.words.gd",
       "file.stories.lost.property.scripts.lost.prompt.gd",
       "file.stories.curfew.audio.buzz.wav",
       "file.stories.curfew.audio.static.wav",
       "file.stories.curfew.audio.knock.wav"
     ],
-    "sha256": "a92248f858f875480240adc25ac12dfae54bcd7f35ae4d505dec17549135d23e",
+    "sha256": "918cf4e1f82ce1a98efae7d6df5ae14bbb3cc83a5a5fa1a3bca821e24e5ee0ec",
     "functions": [
+      "dress_adult",
+      "build_relay",
       "signaling",
-      "flash_phone",
+      "signal_hit",
+      "signal_miss",
       "setup",
       "title",
       "update_word",
@@ -3574,11 +4014,12 @@
     "deps": [
       "file.stories.curfew.curfew.tscn"
     ],
-    "sha256": "cba09e35979dc0684f64febaf245e88ea2a270dc3df0462ad6fdf024dffd5633",
+    "sha256": "0d30b5d47e7fe53976e26fbca1bd2d5b20a8f48559e8ed1ee08966de4ba76262",
     "functions": [
       "_initialize",
       "key",
       "snap",
+      "solve",
       "through",
       "run"
     ]
@@ -3651,6 +4092,524 @@
     "sha256": "e4345971da8a587ff9e842786bedb6cafd649a2839cdd9820b6919f8ccf36370"
   },
   {
+    "id": "cue.curfew.voice.mom0",
+    "kind": "dialogue",
+    "text": "Honey? Tell me you're still at the store.",
+    "speaker": "character.mom",
+    "audio": "file.stories.curfew.audio.voice.mom0.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.mom",
+      "file.stories.curfew.audio.voice.mom0.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.mom1",
+    "kind": "dialogue",
+    "text": "Someone in your coat just knocked on our door.",
+    "speaker": "character.mom",
+    "audio": "file.stories.curfew.audio.voice.mom1.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.mom",
+      "file.stories.curfew.audio.voice.mom1.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.mom2",
+    "kind": "dialogue",
+    "text": "Come straight home. Two knocks, then one.",
+    "speaker": "character.mom",
+    "audio": "file.stories.curfew.audio.voice.mom2.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.mom",
+      "file.stories.curfew.audio.voice.mom2.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.mom3",
+    "kind": "dialogue",
+    "text": "Don't let it hear you say your name.",
+    "speaker": "character.mom",
+    "audio": "file.stories.curfew.audio.voice.mom3.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.mom",
+      "file.stories.curfew.audio.voice.mom3.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.mom4",
+    "kind": "dialogue",
+    "text": "I heard you downstairs. Who's on this phone?",
+    "speaker": "character.mom",
+    "audio": "file.stories.curfew.audio.voice.mom4.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.mom",
+      "file.stories.curfew.audio.voice.mom4.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.mom5",
+    "kind": "dialogue",
+    "text": "Two knocks, then one. Come in, sweetheart.",
+    "speaker": "character.mom",
+    "audio": "file.stories.curfew.audio.voice.mom5.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.mom",
+      "file.stories.curfew.audio.voice.mom5.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.mom6",
+    "kind": "dialogue",
+    "text": "That's my voice. I never made that call.",
+    "speaker": "character.mom",
+    "audio": "file.stories.curfew.audio.voice.mom6.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.mom",
+      "file.stories.curfew.audio.voice.mom6.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.mom7",
+    "kind": "dialogue",
+    "text": "I'm right behind you. Don't turn around.",
+    "speaker": "character.mom",
+    "audio": "file.stories.curfew.audio.voice.mom7.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.mom",
+      "file.stories.curfew.audio.voice.mom7.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.vale0",
+    "kind": "dialogue",
+    "text": "Back already? I just saw you walk past with your mother.",
+    "speaker": "character.shaw",
+    "audio": "file.stories.curfew.audio.voice.vale0.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.shaw",
+      "file.stories.curfew.audio.voice.vale0.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.vale1",
+    "kind": "dialogue",
+    "text": "Go left at the barricade. Jump the low board.",
+    "speaker": "character.shaw",
+    "audio": "file.stories.curfew.audio.voice.vale1.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.shaw",
+      "file.stories.curfew.audio.voice.vale1.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.vale2",
+    "kind": "dialogue",
+    "text": "Same coat. Same moon on the bag. Even knew my name.",
+    "speaker": "character.shaw",
+    "audio": "file.stories.curfew.audio.voice.vale2.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.shaw",
+      "file.stories.curfew.audio.voice.vale2.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.vale3",
+    "kind": "dialogue",
+    "text": "Check the relay box on your left. I left a tape inside.",
+    "speaker": "character.vale",
+    "audio": "file.stories.curfew.audio.voice.vale3.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.vale",
+      "file.stories.curfew.audio.voice.vale3.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.vale4",
+    "kind": "dialogue",
+    "text": "You found it. Play it for your mother before nine.",
+    "speaker": "character.vale",
+    "audio": "file.stories.curfew.audio.voice.vale4.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.vale",
+      "file.stories.curfew.audio.voice.vale4.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.vale6",
+    "kind": "dialogue",
+    "text": "Those knocks? I heard them coming from the water.",
+    "speaker": "character.vale",
+    "audio": "file.stories.curfew.audio.voice.vale6.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.vale",
+      "file.stories.curfew.audio.voice.vale6.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.vale7",
+    "kind": "dialogue",
+    "text": "Whatever happens, don't knock back.",
+    "speaker": "character.vale",
+    "audio": "file.stories.curfew.audio.voice.vale7.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.vale",
+      "file.stories.curfew.audio.voice.vale7.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.shoproute",
+    "kind": "dialogue",
+    "text": "Go left at the barricade. Jump the low board.",
+    "speaker": "character.vale",
+    "audio": "file.stories.curfew.audio.voice.shoproute.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.vale",
+      "file.stories.curfew.audio.voice.shoproute.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.shawsafe",
+    "kind": "dialogue",
+    "text": "You can wait here till nine. I’ve still got your room.",
+    "speaker": "character.shaw",
+    "audio": "file.stories.curfew.audio.voice.shawsafe.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.shaw",
+      "file.stories.curfew.audio.voice.shawsafe.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.shawroom",
+    "kind": "dialogue",
+    "text": "I kept your room exactly how you left it.",
+    "speaker": "character.shaw",
+    "audio": "file.stories.curfew.audio.voice.shawroom.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.shaw",
+      "file.stories.curfew.audio.voice.shawroom.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.message",
+    "kind": "dialogue",
+    "text": "I caught your mom’s call on the relay. Look at the time on it.",
+    "speaker": "character.vale",
+    "audio": "file.stories.curfew.audio.voice.message.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.vale",
+      "file.stories.curfew.audio.voice.message.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.dishes",
+    "kind": "dialogue",
+    "text": "Last one in does the dishes.",
+    "speaker": "character.mom",
+    "audio": "file.stories.curfew.audio.voice.dishes.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.mom",
+      "file.stories.curfew.audio.voice.dishes.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.dad",
+    "kind": "dialogue",
+    "text": "After Dad lost his hearing, we quit knocking.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.voice.dad.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.voice.dad.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.lesson",
+    "kind": "dialogue",
+    "text": "Dad and I had a signal. Two quick flashes… then one.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.voice.lesson.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.voice.lesson.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.chain",
+    "kind": "dialogue",
+    "text": "She’s lifting the chain. He’s got his foot in the door.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.voice.chain.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.voice.chain.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.boy",
+    "kind": "dialogue",
+    "text": "There’s a boy in the upstairs window. He’s wearing my pajamas.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.voice.boy.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.voice.boy.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.shaw",
+    "kind": "dialogue",
+    "text": "Mrs. Shaw used to babysit me. She moved away when Dad died.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.voice.shaw.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.voice.shaw.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.doubt",
+    "kind": "dialogue",
+    "text": "If I knock too, how will Mom know which of us to let in?",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.voice.doubt.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.voice.doubt.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.wire",
+    "kind": "dialogue",
+    "text": "This wire goes straight to our kitchen. If I can listen in, so can he.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.voice.wire.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.voice.wire.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.needle",
+    "kind": "dialogue",
+    "text": "He mouths my words. The needle jumps. He’s on the line.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.voice.needle.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.voice.needle.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.inside",
+    "kind": "dialogue",
+    "text": "The second set of knocks comes from inside.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.voice.inside.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.voice.inside.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.key",
+    "kind": "dialogue",
+    "text": "She turns the key twice and slips it down her sleeve.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.voice.key.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.voice.key.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.pocket",
+    "kind": "dialogue",
+    "text": "I keep my hands in my pockets.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.voice.pocket.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.voice.pocket.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.plug",
+    "kind": "dialogue",
+    "text": "I pull the plug. His lips keep moving. The knocking stops.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.voice.plug.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.voice.plug.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.both",
+    "kind": "dialogue",
+    "text": "Mom sets down two bowls. Under the table, another hand reaches for mine.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.voice.both.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.voice.both.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.blanket",
+    "kind": "dialogue",
+    "text": "At nine, she brings me a blanket. My name is sewn into the corner.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.voice.blanket.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.voice.blanket.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.chair",
+    "kind": "dialogue",
+    "text": "Through the glass, I watch myself take Dad’s chair.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.voice.chair.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.voice.chair.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.home",
+    "kind": "dialogue",
+    "text": "Mom lets me in through the kitchen. We eat in the dark, holding hands.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.voice.home.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.voice.home.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.voice.quiet",
+    "kind": "dialogue",
+    "text": "We unplug the phone. For the first time all night, it’s quiet.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.voice.quiet.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.voice.quiet.wav",
+      "file.stories.curfew.audio.dialogue.json"
+    ],
+    "status": "unverified"
+  },
+  {
     "id": "caption.opening.2",
     "kind": "caption",
     "label": "NUMBER 12",
@@ -3661,90 +4620,10 @@
     ]
   },
   {
-    "id": "caption.opening.5",
+    "id": "caption.race.0",
     "kind": "caption",
-    "label": "YOU",
-    "text": "After Dad lost his hearing, we quit knocking.",
-    "status": "unverified",
-    "deps": [
-      "file.stories.curfew.story.director.gd"
-    ]
-  },
-  {
-    "id": "caption.opening.6",
-    "kind": "caption",
-    "label": "YOU",
-    "text": "Two flashes, then one. He’d race me to the kitchen door.",
-    "status": "unverified",
-    "deps": [
-      "file.stories.curfew.story.director.gd"
-    ]
-  },
-  {
-    "id": "caption.barrier.3",
-    "kind": "caption",
-    "label": "WOMAN AT THE RED DOOR",
-    "text": "You can wait here till nine. I’ve still got your room.",
-    "status": "unverified",
-    "deps": [
-      "file.stories.curfew.story.director.gd"
-    ]
-  },
-  {
-    "id": "caption.barrier.4",
-    "kind": "caption",
-    "label": "YOU",
-    "text": "Mrs. Shaw used to babysit me. She moved away when Dad died.",
-    "status": "unverified",
-    "deps": [
-      "file.stories.curfew.story.director.gd"
-    ]
-  },
-  {
-    "id": "caption.barrier.5",
-    "kind": "caption",
-    "label": "TEXT   /   MR. VALE",
-    "text": "I caught your mom’s call on the relay. Look at the time on it.",
-    "status": "unverified",
-    "deps": [
-      "file.stories.curfew.story.director.gd"
-    ]
-  },
-  {
-    "id": "caption.relay.0",
-    "kind": "caption",
-    "label": "RELAY 09   /   8:41 PM",
-    "text": "Incoming from the bay   ·   Outgoing to my phone",
-    "status": "unverified",
-    "deps": [
-      "file.stories.curfew.story.director.gd"
-    ]
-  },
-  {
-    "id": "caption.relay.4",
-    "kind": "caption",
-    "label": "HOUSE 12",
-    "text": "If I knock too, how will Mom know which of us to let in?",
-    "status": "unverified",
-    "deps": [
-      "file.stories.curfew.story.director.gd"
-    ]
-  },
-  {
-    "id": "caption.relay.6",
-    "kind": "caption",
-    "label": "RELAY 09   /   SIDE B",
-    "text": "A second switch. HOUSE 12   ·   LISTEN LIVE",
-    "status": "unverified",
-    "deps": [
-      "file.stories.curfew.story.director.gd"
-    ]
-  },
-  {
-    "id": "caption.relay.8",
-    "kind": "caption",
-    "label": "HOUSE 12   /   LIVE",
-    "text": "My mouth moves. The needle jumps. The kitchen stays dark.",
+    "label": "NUMBER 12",
+    "text": "[ Two knocks. A pause. One more. ]",
     "status": "unverified",
     "deps": [
       "file.stories.curfew.story.director.gd"
@@ -3754,57 +4633,7 @@
     "id": "caption.end0.0",
     "kind": "caption",
     "label": "MY SIDE OF THE DOOR",
-    "text": "Two quick ones. A pause. One more.",
-    "status": "unverified",
-    "deps": [
-      "file.stories.curfew.story.director.gd"
-    ]
-  },
-  {
-    "id": "caption.end0.2",
-    "kind": "caption",
-    "label": "BEHIND ME",
-    "text": "The second set of knocks comes from inside.",
-    "status": "unverified",
-    "deps": [
-      "file.stories.curfew.story.director.gd"
-    ]
-  },
-  {
-    "id": "caption.end1.0",
-    "kind": "caption",
-    "label": "THE RED DOOR",
-    "text": "She turns the key twice and slips it down her sleeve.",
-    "status": "unverified",
-    "deps": [
-      "file.stories.curfew.story.director.gd"
-    ]
-  },
-  {
-    "id": "caption.end3.2",
-    "kind": "caption",
-    "label": "AT THE GATE",
-    "text": "I keep my hands in my pockets.",
-    "status": "unverified",
-    "deps": [
-      "file.stories.curfew.story.director.gd"
-    ]
-  },
-  {
-    "id": "caption.end3.3",
-    "kind": "caption",
-    "label": "MY PHONE   /   FLASHLIGHT",
-    "text": "E   Flash twice, pause, then flash once     ○ ○   ○",
-    "status": "unverified",
-    "deps": [
-      "file.stories.curfew.story.director.gd"
-    ]
-  },
-  {
-    "id": "caption.end3.5",
-    "kind": "caption",
-    "label": "MOM   /   THROUGH THE GLASS",
-    "text": "Last one in does the dishes.",
+    "text": "[ Two quick knocks. Then one. ]",
     "status": "unverified",
     "deps": [
       "file.stories.curfew.story.director.gd"
@@ -4276,12 +5105,12 @@
     "kind": "dialogue",
     "text": "Those knocks? I heard them coming from the water.",
     "speaker": "character.vale",
-    "audio": "file.stories.curfew.audio.vale6.wav",
+    "audio": "file.stories.curfew.audio.voice.vale6.wav",
     "deps": [
       "file.shared.scripts.keeper.dialogue.gd",
       "character.vale",
-      "file.stories.curfew.audio.vale6.wav",
-      "file.stories.curfew.story.words.gd"
+      "file.stories.curfew.audio.voice.vale6.wav",
+      "file.stories.curfew.audio.dialogue.json"
     ],
     "status": "unverified"
   },
@@ -4290,12 +5119,12 @@
     "kind": "dialogue",
     "text": "Go left at the barricade. Jump the low board.",
     "speaker": "character.vale",
-    "audio": "file.stories.curfew.audio.vale1.wav",
+    "audio": "file.stories.curfew.audio.voice.shoproute.wav",
     "deps": [
       "file.shared.scripts.keeper.dialogue.gd",
       "character.vale",
-      "file.stories.curfew.audio.vale1.wav",
-      "file.stories.curfew.story.words.gd"
+      "file.stories.curfew.audio.voice.shoproute.wav",
+      "file.stories.curfew.audio.dialogue.json"
     ],
     "status": "unverified"
   },
@@ -4304,12 +5133,12 @@
     "kind": "dialogue",
     "text": "Check the relay box on your left. I left a tape inside.",
     "speaker": "character.vale",
-    "audio": "file.stories.curfew.audio.vale3.wav",
+    "audio": "file.stories.curfew.audio.voice.vale3.wav",
     "deps": [
       "file.shared.scripts.keeper.dialogue.gd",
       "character.vale",
-      "file.stories.curfew.audio.vale3.wav",
-      "file.stories.curfew.story.words.gd"
+      "file.stories.curfew.audio.voice.vale3.wav",
+      "file.stories.curfew.audio.dialogue.json"
     ],
     "status": "unverified"
   },
@@ -4318,12 +5147,12 @@
     "kind": "dialogue",
     "text": "You found it. Play it for your mother before nine.",
     "speaker": "character.vale",
-    "audio": "file.stories.curfew.audio.vale4.wav",
+    "audio": "file.stories.curfew.audio.voice.vale4.wav",
     "deps": [
       "file.shared.scripts.keeper.dialogue.gd",
       "character.vale",
-      "file.stories.curfew.audio.vale4.wav",
-      "file.stories.curfew.story.words.gd"
+      "file.stories.curfew.audio.voice.vale4.wav",
+      "file.stories.curfew.audio.dialogue.json"
     ],
     "status": "unverified"
   },

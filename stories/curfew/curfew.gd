@@ -11,6 +11,7 @@ const LIMIT := 90.0
 var layer := CanvasLayer.new()
 var left := LIMIT
 var state := -2
+var raced := false
 var tape := false
 var caption: Label
 var clock: Label
@@ -66,8 +67,8 @@ func talk(page:String) -> void:
 	if active: portrait.render_target_update_mode = SubViewport.UPDATE_ONCE
 	action.dismiss()
 	if active:
-		speech.text = "MR. VALE   /   NIGHT MART                       CURFEW CLOCK PAUSED\n\n\n"
-		director.voice({"start":"vale6","route":"vale1","copy":"vale3","tape":"vale4"}[page])
+		speech.text = "MR. VALE"
+		director.voice({"start":"voice_vale6","route":"voice_shoproute","copy":"voice_vale3","tape":"voice_vale4"}[page])
 	else:
 		director.voice("")
 		update_story(0)
@@ -144,6 +145,7 @@ var episode := 0
 var archive := ConfigFile.new()
 
 func library(page:String="stories",focus:int=0) -> void:
+	director.voice("")
 	state = -2
 	freeze(true)
 	director.score.stop()
@@ -243,12 +245,14 @@ func freeze(value:bool) -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE if value else Input.MOUSE_MODE_CAPTURED
 	for item in [dim,card,hint]: item.visible = value
 	action.dismiss()
-	for item in [caption,clock]: item.visible = not value
+	for item in [caption,clock]: item.hide()
 
 func begin(with_story:=false) -> void:
 	hint.position.y = 302
 	menu.hide()
 	director.stop(false)
+	director.voice("")
+	raced = false
 	director.crossed = false
 	director.live_feed = false
 	director.score.stop()
@@ -290,10 +294,12 @@ func reveal(which:int) -> void:
 	archive.set_value("curfew",str(which),true)
 	if DisplayServer.get_name()!="headless" and get_tree().get_script()==null: archive.save("user://stories.cfg")
 	card.text = ENDINGS[which][0]
-	hint.text = "ENDING   %02d  /  04\n\n%s\n\nENTER    Replay          Esc    Stories          L    GameplayLab" % [which+1,ENDINGS[which][1]]
+	hint.text = ENDINGS[which][1]+"\n\nEnter    Replay          Esc    Stories"
 
-	if which==3 and director.live_feed:
-		hint.text = "ENDING   04  /  04\n\nMom pulls me inside. We unplug the phone. For the first time all night, it’s quiet.\n\nEnter    Replay          Esc    Stories"
+	if cinematic:
+		var take:String = "quiet" if which==3 and director.live_feed else ["both","blanket","chair","home"][which]
+		hint.text = director.takes[take].text+"\n\nEnter    Replay          Esc    Stories"
+		director.voice("voice_"+take)
 
 func nearby() -> String:
 	var p := player.position
@@ -306,7 +312,9 @@ func nearby() -> String:
 func interact() -> void:
 	match nearby():
 		"Talk to Mr. Vale": talk(dialogue.next_page(tape))
-		"Accept shelter": finish(1)
+		"Accept shelter":
+			if cinematic: director.start("shelter")
+			else: finish(1)
 		"Knock twice, then once", "Play the tape    /    F   Knock instead": finish(3 if tape else 0)
 		"Take relay tape":
 			sound.click()
@@ -368,7 +376,13 @@ func _input(event:InputEvent) -> void:
 		match event.keycode:
 			KEY_E:
 				if not director.choosing: director.advance()
-			KEY_SPACE, KEY_ESCAPE: director.stop()
+			KEY_ESCAPE:
+				director.stop(false)
+				library()
+			KEY_SPACE:
+				if director.current=="end3" and director.index<=3: return
+				if director.current=="relay" and director.signal_game.visible: return
+				director.stop()
 			KEY_R: launch()
 		return
 	if dialogue.current!="" and event.keycode!=KEY_R:
@@ -381,8 +395,7 @@ func _input(event:InputEvent) -> void:
 			if state != -1: launch()
 		KEY_R:
 			if state == -1:
-				begin()
-				cinematic = true
+				begin(cinematic)
 			get_viewport().set_input_as_handled()
 		KEY_E:
 			if state == -1: interact()
@@ -397,6 +410,9 @@ func _physics_process(dt:float) -> void:
 		if cinematic and state==-1 and not director.crossed and player.position.z<9 and player.is_on_floor():
 			director.crossed = true
 			director.start("barrier")
+		elif cinematic and state==-1 and not raced and player.position.z < -21.:
+			raced = true
+			director.start("race")
 
 func update_story(dt:float) -> void:
 	left = maxf(0,left-dt)
@@ -420,9 +436,6 @@ func update_story(dt:float) -> void:
 		close_count += 1
 	clock.text = "8:%02d:%02d PM" % [53+int(420*t)/60,int(420*t)%60]
 	clock.modulate = Color("ff846b") if left < 15 else Color("ffe6b1")
-	caption.text = "◇   "+["Get home before nine","Find a way past the barrier","Relay on left  /  Home ahead"][progress]
-	if dialogue.clue and progress==2: caption.text = "◇   Check the relay box"
-	if tape: caption.text = "◇   Bring the tape home"
 
 func _process(dt:float) -> void:
 	super(dt)
@@ -447,11 +460,11 @@ func _process(dt:float) -> void:
 			"Talk to Mr. Vale": items = ["E","Talk to Vale"]
 			"Accept shelter":
 				target = Vector3(10.84,2.5,0)
-				items = ["E","Accept shelter"]
+				items = ["E","Hear her out"]
 			"Take relay tape":
 				target = Vector3(-6,2.4,-16)
-				items = ["E","Take tape"]
+				items = ["E","Tune relay"]
 			"Knock twice, then once", "Play the tape    /    F   Knock instead":
 				target = Vector3(-9.65,2.48,-35.93) if player.position.x < -5 else Vector3(0,1.98,-35.5)
-				items = ["E","Play tape","F","Knock"] if tape else ["E","Knock twice, then once"]
+				items = ["E","Play tape","F","Knock"] if tape else ["E","Knock"]
 	action.track(dt,camera,target,items)

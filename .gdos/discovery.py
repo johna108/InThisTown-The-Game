@@ -163,10 +163,23 @@ def dialogue(errors, gaps):
     banks = {k: constant(director, k.upper()) for k in ("narrator", "mom", "vale")}
     scenes = constant(director, "SCENES")
     watch = constant(director, "WATCH_TAKES")
+    manifest_path = CUR + "audio/dialogue.json"
+    voices = read(ROOT / manifest_path)
+    for key, entry in voices.items():
+        path = entry["path"]
+        times = entry["starts"]
+        if path != "res://" + CUR + "audio/voice_" + key + ".wav":
+            errors.append("unexpected Curfew recording " + key)
+        if not times or len(times) != len(entry["text"].split()) or times != sorted(times) or times[0] < 0:
+            errors.append("invalid Curfew speech timing " + key)
+        with wave.open(str(ROOT / path[6:])) as clip:
+            if times[-1] >= clip.getnframes() / clip.getframerate():
+                errors.append("Curfew timing outside clip " + key)
+        cue(director, "curfew.voice." + key, entry["actor"], entry["text"], path[6:], manifest_path)
     for scene, shots in scenes.items():
         for i, shot in enumerate(shots):
             take = watch[scene][i] if scene in watch else shot[2]
-            if take in starts:
+            if take in starts or take in voices:
                 continue
             if take not in ("", "knock", "static", "buzz", "latch", "toll"):
                 errors.append("unknown director cue " + take)
@@ -226,7 +239,7 @@ def dialogue(errors, gaps):
         )
     keeper = "shared/scripts/keeper_dialogue.gd"
     for topic, words in constant(keeper, "LINES").items():
-        take = {"start": "vale6", "route": "vale1", "copy": "vale3", "tape": "vale4"}[
+        take = {"start": "vale6", "route": "shoproute", "copy": "vale3", "tape": "vale4"}[
             topic
         ]
         cue(
@@ -234,8 +247,8 @@ def dialogue(errors, gaps):
             "keeper." + topic,
             "vale",
             words,
-            CUR + "audio/" + take + ".wav",
-            timing,
+            voices[take]["path"][6:],
+            manifest_path,
         )
     lost = LOST + "scripts/lost_dialogue.gd"
     src = (ROOT / lost).read_text(encoding="utf8")

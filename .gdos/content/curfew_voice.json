@@ -1,0 +1,483 @@
+[
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.mom0",
+    "name": "voice_mom0.wav",
+    "file": "file.stories.curfew.audio.voice.mom0.wav",
+    "purpose": "Curfew speech for mom",
+    "origin": "ElevenLabs eleven_v4, Sarah, generation 2Azbt2ND9mmSp2E10hN0",
+    "deps": [
+      "character.mom"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.mom1",
+    "name": "voice_mom1.wav",
+    "file": "file.stories.curfew.audio.voice.mom1.wav",
+    "purpose": "Curfew speech for mom",
+    "origin": "ElevenLabs eleven_v4, Sarah, generation KP3iT3afJZFJPdFOWAvD",
+    "deps": [
+      "character.mom"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.mom2",
+    "name": "voice_mom2.wav",
+    "file": "file.stories.curfew.audio.voice.mom2.wav",
+    "purpose": "Curfew speech for mom",
+    "origin": "ElevenLabs eleven_v4, Sarah, generation nLM8NN0rVs7ga2pLB1lx",
+    "deps": [
+      "character.mom"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.mom3",
+    "name": "voice_mom3.wav",
+    "file": "file.stories.curfew.audio.voice.mom3.wav",
+    "purpose": "Curfew speech for mom",
+    "origin": "ElevenLabs eleven_v4, Sarah, generation buo081jOFGEzIABxitET",
+    "deps": [
+      "character.mom"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.mom4",
+    "name": "voice_mom4.wav",
+    "file": "file.stories.curfew.audio.voice.mom4.wav",
+    "purpose": "Curfew speech for mom",
+    "origin": "ElevenLabs eleven_v4, Sarah, generation COpcpn6kg8ixNHxnzEvJ",
+    "deps": [
+      "character.mom"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.mom5",
+    "name": "voice_mom5.wav",
+    "file": "file.stories.curfew.audio.voice.mom5.wav",
+    "purpose": "Curfew speech for mom",
+    "origin": "ElevenLabs eleven_v4, Sarah, generation rHa0OXryIEyz6HEXUqxl",
+    "deps": [
+      "character.mom"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.mom6",
+    "name": "voice_mom6.wav",
+    "file": "file.stories.curfew.audio.voice.mom6.wav",
+    "purpose": "Curfew speech for mom",
+    "origin": "ElevenLabs eleven_v4, Sarah, generation 8gqn3RzMyAI5PGBFkHnH",
+    "deps": [
+      "character.mom"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.mom7",
+    "name": "voice_mom7.wav",
+    "file": "file.stories.curfew.audio.voice.mom7.wav",
+    "purpose": "Curfew speech for mom",
+    "origin": "ElevenLabs eleven_v4, Sarah, generation j2VYsRGdiMzlvjup0N6g",
+    "deps": [
+      "character.mom"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.vale0",
+    "name": "voice_vale0.wav",
+    "file": "file.stories.curfew.audio.voice.vale0.wav",
+    "purpose": "Curfew speech for shaw",
+    "origin": "ElevenLabs eleven_v4, Lily, generation sClAwRmcsxqnoaDIA2iN",
+    "deps": [
+      "character.shaw"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.vale1",
+    "name": "voice_vale1.wav",
+    "file": "file.stories.curfew.audio.voice.vale1.wav",
+    "purpose": "Curfew speech for shaw",
+    "origin": "ElevenLabs eleven_v4, Lily, generation Lfvbicf2i8akJ3Wcej1m",
+    "deps": [
+      "character.shaw"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.vale2",
+    "name": "voice_vale2.wav",
+    "file": "file.stories.curfew.audio.voice.vale2.wav",
+    "purpose": "Curfew speech for shaw",
+    "origin": "ElevenLabs eleven_v4, Lily, generation 5sYy1MrQAVdbPrl3mC4P",
+    "deps": [
+      "character.shaw"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.vale3",
+    "name": "voice_vale3.wav",
+    "file": "file.stories.curfew.audio.voice.vale3.wav",
+    "purpose": "Curfew speech for vale",
+    "origin": "ElevenLabs eleven_v4, Bill, generation Y785s7VYBXEw1jfN3okF",
+    "deps": [
+      "character.vale"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.vale4",
+    "name": "voice_vale4.wav",
+    "file": "file.stories.curfew.audio.voice.vale4.wav",
+    "purpose": "Curfew speech for vale",
+    "origin": "ElevenLabs eleven_v4, Bill, generation L7eBsCf2Jcq4TTg5Ctpl",
+    "deps": [
+      "character.vale"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.vale6",
+    "name": "voice_vale6.wav",
+    "file": "file.stories.curfew.audio.voice.vale6.wav",
+    "purpose": "Curfew speech for vale",
+    "origin": "ElevenLabs eleven_v4, Bill, generation AKvjeSb4uvcd4fNwNgRh",
+    "deps": [
+      "character.vale"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.vale7",
+    "name": "voice_vale7.wav",
+    "file": "file.stories.curfew.audio.voice.vale7.wav",
+    "purpose": "Curfew speech for vale",
+    "origin": "ElevenLabs eleven_v4, Bill, generation 3O72PPvUsNaqnhYJyHUy",
+    "deps": [
+      "character.vale"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.shoproute",
+    "name": "voice_shoproute.wav",
+    "file": "file.stories.curfew.audio.voice.shoproute.wav",
+    "purpose": "Curfew speech for vale",
+    "origin": "ElevenLabs eleven_v4, Bill, generation 9Oj1InZX7zJ6BNsZPgjh",
+    "deps": [
+      "character.vale"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.shawsafe",
+    "name": "voice_shawsafe.wav",
+    "file": "file.stories.curfew.audio.voice.shawsafe.wav",
+    "purpose": "Curfew speech for shaw",
+    "origin": "ElevenLabs eleven_v4, Lily, generation ALTrUk9saLAjzHeU9BhW",
+    "deps": [
+      "character.shaw"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.shawroom",
+    "name": "voice_shawroom.wav",
+    "file": "file.stories.curfew.audio.voice.shawroom.wav",
+    "purpose": "Curfew speech for shaw",
+    "origin": "ElevenLabs eleven_v4, Lily, generation AwXd5HMeM2wHTMdcP1P0",
+    "deps": [
+      "character.shaw"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.message",
+    "name": "voice_message.wav",
+    "file": "file.stories.curfew.audio.voice.message.wav",
+    "purpose": "Curfew speech for vale",
+    "origin": "ElevenLabs eleven_v4, Bill, generation FNXWMOpcI1G3DICSouai",
+    "deps": [
+      "character.vale"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.dishes",
+    "name": "voice_dishes.wav",
+    "file": "file.stories.curfew.audio.voice.dishes.wav",
+    "purpose": "Curfew speech for mom",
+    "origin": "ElevenLabs eleven_v4, Sarah, generation FsKie3rX37nvJrbryYPB",
+    "deps": [
+      "character.mom"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.dad",
+    "name": "voice_dad.wav",
+    "file": "file.stories.curfew.audio.voice.dad.wav",
+    "purpose": "Curfew speech for leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation R6KycteLIuuatmMSM8Zc",
+    "deps": [
+      "character.leo"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.lesson",
+    "name": "voice_lesson.wav",
+    "file": "file.stories.curfew.audio.voice.lesson.wav",
+    "purpose": "Curfew speech for leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation pyCQXitwJosblnU472LX",
+    "deps": [
+      "character.leo"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.chain",
+    "name": "voice_chain.wav",
+    "file": "file.stories.curfew.audio.voice.chain.wav",
+    "purpose": "Curfew speech for leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation sM9V7717MF0mamGQixkr",
+    "deps": [
+      "character.leo"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.boy",
+    "name": "voice_boy.wav",
+    "file": "file.stories.curfew.audio.voice.boy.wav",
+    "purpose": "Curfew speech for leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation xAsO1lNVkUwg6b77B4nu",
+    "deps": [
+      "character.leo"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.shaw",
+    "name": "voice_shaw.wav",
+    "file": "file.stories.curfew.audio.voice.shaw.wav",
+    "purpose": "Curfew speech for leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation MqOfJ78NCbT284dLssgn",
+    "deps": [
+      "character.leo"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.doubt",
+    "name": "voice_doubt.wav",
+    "file": "file.stories.curfew.audio.voice.doubt.wav",
+    "purpose": "Curfew speech for leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation fi8g66pgWG3atVxtZ8Yu",
+    "deps": [
+      "character.leo"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.wire",
+    "name": "voice_wire.wav",
+    "file": "file.stories.curfew.audio.voice.wire.wav",
+    "purpose": "Curfew speech for leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation 8Oxa9Om6F7vFPVeSr33f",
+    "deps": [
+      "character.leo"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.needle",
+    "name": "voice_needle.wav",
+    "file": "file.stories.curfew.audio.voice.needle.wav",
+    "purpose": "Curfew speech for leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation OomIkw4MGgzH7fbfXrhp",
+    "deps": [
+      "character.leo"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.inside",
+    "name": "voice_inside.wav",
+    "file": "file.stories.curfew.audio.voice.inside.wav",
+    "purpose": "Curfew speech for leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation I7RSQnKk2bP7x9Y5zyKH",
+    "deps": [
+      "character.leo"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.key",
+    "name": "voice_key.wav",
+    "file": "file.stories.curfew.audio.voice.key.wav",
+    "purpose": "Curfew speech for leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation 79yNLk7sU4Z1ruuIm7bT",
+    "deps": [
+      "character.leo"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.pocket",
+    "name": "voice_pocket.wav",
+    "file": "file.stories.curfew.audio.voice.pocket.wav",
+    "purpose": "Curfew speech for leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation M8vkIO9q19EtJIFxUkhn",
+    "deps": [
+      "character.leo"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.plug",
+    "name": "voice_plug.wav",
+    "file": "file.stories.curfew.audio.voice.plug.wav",
+    "purpose": "Curfew speech for leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation XXYHpvYsfAEwAbabREOO",
+    "deps": [
+      "character.leo"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.both",
+    "name": "voice_both.wav",
+    "file": "file.stories.curfew.audio.voice.both.wav",
+    "purpose": "Curfew speech for leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation NU3BOLg0Qk4lkVGJDSVC",
+    "deps": [
+      "character.leo"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.blanket",
+    "name": "voice_blanket.wav",
+    "file": "file.stories.curfew.audio.voice.blanket.wav",
+    "purpose": "Curfew speech for leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation 3ExInwnzsF053wbyDU6I",
+    "deps": [
+      "character.leo"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.chair",
+    "name": "voice_chair.wav",
+    "file": "file.stories.curfew.audio.voice.chair.wav",
+    "purpose": "Curfew speech for leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation WCXeNGNCq85y8Y3LirQC",
+    "deps": [
+      "character.leo"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.home",
+    "name": "voice_home.wav",
+    "file": "file.stories.curfew.audio.voice.home.wav",
+    "purpose": "Curfew speech for leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation 9RSpNPkJ14YbLmIryxSm",
+    "deps": [
+      "character.leo"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  },
+  {
+    "kind": "asset",
+    "id": "asset.curfew.voice.quiet",
+    "name": "voice_quiet.wav",
+    "file": "file.stories.curfew.audio.voice.quiet.wav",
+    "purpose": "Curfew speech for leo",
+    "origin": "ElevenLabs eleven_v4, Adam, generation NZCUVFS3FzU6eK5LNDk6",
+    "deps": [
+      "character.leo"
+    ],
+    "status": "partial",
+    "evidence": "ElevenLabs word offsets. Final listening review pending."
+  }
+]

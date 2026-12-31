@@ -1,0 +1,668 @@
+{
+  "mom0": {
+    "text": "Honey? Tell me you're still at the store.",
+    "actor": "mom",
+    "voice": "Sarah",
+    "path": "res://stories/curfew/audio/voice_mom0.wav",
+    "starts": [
+      0,
+      0.96,
+      1.28,
+      1.4,
+      1.72,
+      1.88,
+      2,
+      2.16
+    ]
+  },
+  "mom1": {
+    "text": "Someone in your coat just knocked on our door.",
+    "actor": "mom",
+    "voice": "Sarah",
+    "path": "res://stories/curfew/audio/voice_mom1.wav",
+    "starts": [
+      0,
+      0.44,
+      0.56,
+      0.8,
+      1.2,
+      1.44,
+      1.72,
+      1.84,
+      2.24
+    ]
+  },
+  "mom2": {
+    "text": "Come straight home. Two knocks, then one.",
+    "actor": "mom",
+    "voice": "Sarah",
+    "path": "res://stories/curfew/audio/voice_mom2.wav",
+    "starts": [
+      0,
+      0.4,
+      0.8,
+      1.68,
+      1.88,
+      2.72,
+      2.96
+    ]
+  },
+  "mom3": {
+    "text": "Don't let it hear you say your name.",
+    "actor": "mom",
+    "voice": "Sarah",
+    "path": "res://stories/curfew/audio/voice_mom3.wav",
+    "starts": [
+      0,
+      0.4,
+      0.56,
+      0.72,
+      0.96,
+      1.2,
+      1.44,
+      1.6
+    ]
+  },
+  "mom4": {
+    "text": "I heard you downstairs. Who's on this phone?",
+    "actor": "mom",
+    "voice": "Sarah",
+    "path": "res://stories/curfew/audio/voice_mom4.wav",
+    "starts": [
+      0,
+      0.28,
+      0.44,
+      0.56,
+      1.84,
+      2.08,
+      2.24,
+      2.4
+    ]
+  },
+  "mom5": {
+    "text": "Two knocks, then one. Come in, sweetheart.",
+    "actor": "mom",
+    "voice": "Sarah",
+    "path": "res://stories/curfew/audio/voice_mom5.wav",
+    "starts": [
+      0,
+      0.28,
+      1.2,
+      1.44,
+      2.32,
+      2.56,
+      2.853
+    ]
+  },
+  "mom6": {
+    "text": "That's my voice. I never made that call.",
+    "actor": "mom",
+    "voice": "Sarah",
+    "path": "res://stories/curfew/audio/voice_mom6.wav",
+    "starts": [
+      0,
+      0.4,
+      0.72,
+      1.52,
+      1.84,
+      2.16,
+      2.4,
+      2.56
+    ]
+  },
+  "mom7": {
+    "text": "I'm right behind you. Don't turn around.",
+    "actor": "mom",
+    "voice": "Sarah",
+    "path": "res://stories/curfew/audio/voice_mom7.wav",
+    "starts": [
+      0,
+      0.24,
+      0.48,
+      0.88,
+      1.52,
+      1.84,
+      2.08
+    ]
+  },
+  "vale0": {
+    "text": "Back already? I just saw you walk past with your mother.",
+    "actor": "shaw",
+    "voice": "Lily",
+    "path": "res://stories/curfew/audio/voice_vale0.wav",
+    "starts": [
+      0,
+      0.6,
+      1.36,
+      1.52,
+      1.72,
+      1.92,
+      2.12,
+      2.4,
+      2.64,
+      2.8,
+      3.08
+    ]
+  },
+  "vale1": {
+    "text": "Go left at the barricade. Jump the low board.",
+    "actor": "shaw",
+    "voice": "Lily",
+    "path": "res://stories/curfew/audio/voice_vale1.wav",
+    "starts": [
+      0,
+      0.32,
+      0.72,
+      0.84,
+      0.92,
+      2,
+      2.4,
+      2.56,
+      2.8
+    ]
+  },
+  "vale2": {
+    "text": "Same coat. Same moon on the bag. Even knew my name.",
+    "actor": "shaw",
+    "voice": "Lily",
+    "path": "res://stories/curfew/audio/voice_vale2.wav",
+    "starts": [
+      0,
+      0.48,
+      1.44,
+      1.84,
+      2.12,
+      2.24,
+      2.32,
+      3.12,
+      3.44,
+      3.72,
+      4.08
+    ]
+  },
+  "vale3": {
+    "text": "Check the relay box on your left. I left a tape inside.",
+    "actor": "vale",
+    "voice": "Bill",
+    "path": "res://stories/curfew/audio/voice_vale3.wav",
+    "starts": [
+      0,
+      0.28,
+      0.4,
+      0.8,
+      1.2,
+      1.36,
+      1.52,
+      2.28,
+      2.4,
+      2.6,
+      2.72,
+      3.04
+    ]
+  },
+  "vale4": {
+    "text": "You found it. Play it for your mother before nine.",
+    "actor": "vale",
+    "voice": "Bill",
+    "path": "res://stories/curfew/audio/voice_vale4.wav",
+    "starts": [
+      0,
+      0.32,
+      0.64,
+      1.28,
+      1.48,
+      1.6,
+      1.76,
+      1.92,
+      2.24,
+      2.64
+    ]
+  },
+  "vale6": {
+    "text": "Those knocks? I heard them coming from the water.",
+    "actor": "vale",
+    "voice": "Bill",
+    "path": "res://stories/curfew/audio/voice_vale6.wav",
+    "starts": [
+      0,
+      0.4,
+      1.36,
+      1.52,
+      1.76,
+      1.92,
+      2.24,
+      2.36,
+      2.56
+    ]
+  },
+  "vale7": {
+    "text": "Whatever happens, don't knock back.",
+    "actor": "vale",
+    "voice": "Bill",
+    "path": "res://stories/curfew/audio/voice_vale7.wav",
+    "starts": [
+      0,
+      0.48,
+      1.52,
+      1.84,
+      2.16
+    ]
+  },
+  "shoproute": {
+    "text": "Go left at the barricade. Jump the low board.",
+    "actor": "vale",
+    "voice": "Bill",
+    "path": "res://stories/curfew/audio/voice_shoproute.wav",
+    "starts": [
+      0,
+      0.32,
+      0.72,
+      0.84,
+      0.92,
+      2.08,
+      2.4,
+      2.56,
+      2.8
+    ]
+  },
+  "shawsafe": {
+    "text": "You can wait here till nine. I’ve still got your room.",
+    "actor": "shaw",
+    "voice": "Lily",
+    "path": "res://stories/curfew/audio/voice_shawsafe.wav",
+    "starts": [
+      0,
+      0.24,
+      0.44,
+      0.68,
+      0.84,
+      1.12,
+      1.96,
+      2.2,
+      2.4,
+      2.56,
+      2.8
+    ]
+  },
+  "shawroom": {
+    "text": "I kept your room exactly how you left it.",
+    "actor": "shaw",
+    "voice": "Lily",
+    "path": "res://stories/curfew/audio/voice_shawroom.wav",
+    "starts": [
+      0,
+      0.24,
+      0.48,
+      0.72,
+      1.04,
+      1.76,
+      2,
+      2.2,
+      2.4
+    ]
+  },
+  "message": {
+    "text": "I caught your mom’s call on the relay. Look at the time on it.",
+    "actor": "vale",
+    "voice": "Bill",
+    "path": "res://stories/curfew/audio/voice_message.wav",
+    "starts": [
+      0,
+      0.24,
+      0.4,
+      0.6,
+      1.04,
+      1.24,
+      1.36,
+      1.44,
+      2.48,
+      2.64,
+      2.8,
+      3.04,
+      3.28,
+      3.44
+    ]
+  },
+  "dishes": {
+    "text": "Last one in does the dishes.",
+    "actor": "mom",
+    "voice": "Sarah",
+    "path": "res://stories/curfew/audio/voice_dishes.wav",
+    "starts": [
+      0,
+      0.4,
+      0.56,
+      0.88,
+      1.16,
+      1.24
+    ]
+  },
+  "dad": {
+    "text": "After Dad lost his hearing, we quit knocking.",
+    "actor": "leo",
+    "voice": "Adam",
+    "path": "res://stories/curfew/audio/voice_dad.wav",
+    "starts": [
+      0,
+      0.4,
+      0.72,
+      1.04,
+      1.2,
+      2,
+      2.16,
+      2.4
+    ]
+  },
+  "lesson": {
+    "text": "Dad and I had a signal. Two quick flashes… then one.",
+    "actor": "leo",
+    "voice": "Adam",
+    "path": "res://stories/curfew/audio/voice_lesson.wav",
+    "starts": [
+      0,
+      0.36,
+      0.48,
+      0.72,
+      0.88,
+      1.04,
+      1.92,
+      2.16,
+      2.36,
+      3.44,
+      3.68
+    ]
+  },
+  "chain": {
+    "text": "She’s lifting the chain. He’s got his foot in the door.",
+    "actor": "leo",
+    "voice": "Adam",
+    "path": "res://stories/curfew/audio/voice_chain.wav",
+    "starts": [
+      0,
+      0.32,
+      0.72,
+      1.04,
+      1.72,
+      1.92,
+      2.12,
+      2.32,
+      2.52,
+      2.64,
+      2.92
+    ]
+  },
+  "boy": {
+    "text": "There’s a boy in the upstairs window. He’s wearing my pajamas.",
+    "actor": "leo",
+    "voice": "Adam",
+    "path": "res://stories/curfew/audio/voice_boy.wav",
+    "starts": [
+      0,
+      0.293,
+      0.4,
+      0.72,
+      0.8,
+      0.88,
+      1.36,
+      2.24,
+      2.44,
+      2.8,
+      2.987
+    ]
+  },
+  "shaw": {
+    "text": "Mrs. Shaw used to babysit me. She moved away when Dad died.",
+    "actor": "leo",
+    "voice": "Adam",
+    "path": "res://stories/curfew/audio/voice_shaw.wav",
+    "starts": [
+      0,
+      0.4,
+      0.8,
+      1,
+      1.12,
+      1.68,
+      2.4,
+      2.68,
+      2.96,
+      3.2,
+      3.44,
+      3.76
+    ]
+  },
+  "doubt": {
+    "text": "If I knock too, how will Mom know which of us to let in?",
+    "actor": "leo",
+    "voice": "Adam",
+    "path": "res://stories/curfew/audio/voice_doubt.wav",
+    "starts": [
+      0,
+      0.24,
+      0.4,
+      0.72,
+      1.52,
+      1.76,
+      1.92,
+      2.24,
+      2.48,
+      2.68,
+      2.8,
+      2.96,
+      3.12,
+      3.28
+    ]
+  },
+  "wire": {
+    "text": "This wire goes straight to our kitchen. If I can listen in, so can he.",
+    "actor": "leo",
+    "voice": "Adam",
+    "path": "res://stories/curfew/audio/voice_wire.wav",
+    "starts": [
+      0,
+      0.32,
+      0.72,
+      1.04,
+      1.4,
+      1.52,
+      1.76,
+      2.64,
+      2.8,
+      2.88,
+      3.04,
+      3.36,
+      3.92,
+      4.16,
+      4.32
+    ]
+  },
+  "needle": {
+    "text": "He mouths my words. The needle jumps. He’s on the line.",
+    "actor": "leo",
+    "voice": "Adam",
+    "path": "res://stories/curfew/audio/voice_needle.wav",
+    "starts": [
+      0,
+      0.24,
+      0.72,
+      0.96,
+      1.84,
+      2.04,
+      2.32,
+      3.04,
+      3.28,
+      3.4,
+      3.52
+    ]
+  },
+  "inside": {
+    "text": "The second set of knocks comes from inside.",
+    "actor": "leo",
+    "voice": "Adam",
+    "path": "res://stories/curfew/audio/voice_inside.wav",
+    "starts": [
+      0,
+      0.24,
+      0.56,
+      0.76,
+      0.88,
+      1.36,
+      1.68,
+      1.84
+    ]
+  },
+  "key": {
+    "text": "She turns the key twice and slips it down her sleeve.",
+    "actor": "leo",
+    "voice": "Adam",
+    "path": "res://stories/curfew/audio/voice_key.wav",
+    "starts": [
+      0,
+      0.24,
+      0.56,
+      0.64,
+      0.88,
+      1.6,
+      1.84,
+      2.16,
+      2.36,
+      2.56,
+      2.72
+    ]
+  },
+  "pocket": {
+    "text": "I keep my hands in my pockets.",
+    "actor": "leo",
+    "voice": "Adam",
+    "path": "res://stories/curfew/audio/voice_pocket.wav",
+    "starts": [
+      0,
+      0.24,
+      0.44,
+      0.72,
+      0.96,
+      1.12,
+      1.28
+    ]
+  },
+  "plug": {
+    "text": "I pull the plug. His lips keep moving. The knocking stops.",
+    "actor": "leo",
+    "voice": "Adam",
+    "path": "res://stories/curfew/audio/voice_plug.wav",
+    "starts": [
+      0,
+      0.24,
+      0.44,
+      0.56,
+      1.44,
+      1.68,
+      2.12,
+      2.32,
+      3.24,
+      3.36,
+      3.76
+    ]
+  },
+  "both": {
+    "text": "Mom sets down two bowls. Under the table, another hand reaches for mine.",
+    "actor": "leo",
+    "voice": "Adam",
+    "path": "res://stories/curfew/audio/voice_both.wav",
+    "starts": [
+      0,
+      0.48,
+      0.8,
+      1.04,
+      1.2,
+      2.36,
+      2.56,
+      2.84,
+      3.48,
+      3.84,
+      4.08,
+      4.4,
+      4.76
+    ]
+  },
+  "blanket": {
+    "text": "At nine, she brings me a blanket. My name is sewn into the corner.",
+    "actor": "leo",
+    "voice": "Adam",
+    "path": "res://stories/curfew/audio/voice_blanket.wav",
+    "starts": [
+      0,
+      0.24,
+      0.88,
+      1.04,
+      1.32,
+      1.44,
+      1.52,
+      2.48,
+      2.8,
+      3.04,
+      3.2,
+      3.56,
+      3.72,
+      3.84
+    ]
+  },
+  "chair": {
+    "text": "Through the glass, I watch myself take Dad’s chair.",
+    "actor": "leo",
+    "voice": "Adam",
+    "path": "res://stories/curfew/audio/voice_chair.wav",
+    "starts": [
+      0,
+      0.28,
+      0.4,
+      1.2,
+      1.48,
+      1.68,
+      2.16,
+      2.4,
+      2.8
+    ]
+  },
+  "home": {
+    "text": "Mom lets me in through the kitchen. We eat in the dark, holding hands.",
+    "actor": "leo",
+    "voice": "Adam",
+    "path": "res://stories/curfew/audio/voice_home.wav",
+    "starts": [
+      0,
+      0.44,
+      0.64,
+      0.8,
+      0.96,
+      1.08,
+      1.2,
+      2.16,
+      2.4,
+      2.52,
+      2.6,
+      2.72,
+      3.6,
+      3.84
+    ]
+  },
+  "quiet": {
+    "text": "We unplug the phone. For the first time all night, it’s quiet.",
+    "actor": "leo",
+    "voice": "Adam",
+    "path": "res://stories/curfew/audio/voice_quiet.wav",
+    "starts": [
+      0,
+      0.24,
+      0.68,
+      0.8,
+      1.76,
+      1.92,
+      2.2,
+      2.48,
+      2.72,
+      3.04,
+      3.84,
+      4.08
+    ]
+  }
+}

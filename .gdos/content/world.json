@@ -25,7 +25,7 @@
     ],
     "evidence": "",
     "role": "Family phone and kitchen role. Keep episode continuity local.",
-    "voice": "mom bank in Curfew, Jars Sarah"
+    "voice": "Sarah in Curfew and Jars. Original mom bank in Night Watch."
   },
   {
     "kind": "character",
@@ -51,7 +51,7 @@
     ],
     "evidence": "",
     "role": "Night Mart keeper and source of clues",
-    "voice": "vale3–7 bank, Jars Bill"
+    "voice": "Bill in Curfew and Jars"
   },
   {
     "kind": "character",
@@ -63,7 +63,7 @@
     ],
     "evidence": "",
     "role": "Red door witness and former babysitter",
-    "voice": "vale0–2 bank, check separation"
+    "voice": "Lily"
   },
   {
     "kind": "character",

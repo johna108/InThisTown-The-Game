@@ -1,0 +1,19 @@
+{
+  "id": "curfew",
+  "title": "Rework The Curfew around the family light signal",
+  "scope": [
+    "stories/curfew",
+    "tests/test_story.gd",
+    "AGENTS.md"
+  ],
+  "deps": [],
+  "state": "done",
+  "owner": "",
+  "progress": "Reworked opening, signal practice, radio, shelter and gate. Strict GDOS, 9 headless tests, rendered story tests and WASAPI mix passed. Text-only scenes await recording permission.",
+  "outputs": [
+    "file.stories.curfew.signal.gd",
+    "file.tests.test.story.gd",
+    "story.curfew"
+  ],
+  "acceptance": "Playable practice, relay investigation and gate payoff. Verify endings, recovery, prompts, audio lifecycle and Night Watch."
+}

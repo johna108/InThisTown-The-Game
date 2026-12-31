@@ -1,7 +1,10 @@
 extends SceneTree
 var game
 var d
-var ok := true
+var ok := true:
+	set(value):
+		if ok and not value: print("First failure ",get_stack())
+		ok = value
 func _initialize() -> void:
 	run.call_deferred()
 func key(code:Key) -> void:
@@ -18,11 +21,32 @@ func snap() -> void:
 	img.save_png("res://.godot/"+id+".png")
 	img.resize(560,315)
 	img.save_png("res://.godot/check"+id+".png")
+func solve() -> void:
+	var panel = d.signal_game
+	if panel.tuning:
+		for target in [.66,.29]:
+			panel.age = acos(1.-2.*target)/2.25
+			key(KEY_E)
+	else:
+		key(KEY_E)
+		d._process(.5)
+		key(KEY_E)
+		d._process(1.42)
+		key(KEY_E)
+	d._process(.8)
+
 func through() -> void:
 	var start:float = game.left
 	while d.active:
+		if d.signal_game.visible:
+			d._process(.28)
+			await snap()
+			solve()
+			ok = ok and not d.signal_game.visible
+			if d.signal_game.visible: return
+			continue
 		if not d.spoken.is_empty():
-			ok = ok and d.spoken_text.split(" ").size()==d.Words.STARTS[d.spoken].size()
+			ok = ok and d.spoken_text.split(" ").size()==d.timings[d.spoken].size()
 		if d.choosing:
 			d._process(.02)
 			d._process(.25)
@@ -51,12 +75,24 @@ func run() -> void:
 	ok = ok and game.menu.page=="stories"
 	key(KEY_ENTER)
 	ok = ok and d.current=="opening" and d.score.playing and d.score.stream.loop
+	ok = ok and d.takes.size()==37
+	for name:String in d.takes:
+		var clip:String = "voice_"+name
+		var entry:Dictionary = d.takes[name]
+		ok = ok and d.files[clip].get_length()>entry.starts[-1] and entry.text.split(" ").size()==entry.starts.size()
+	for scene:String in d.SCENES:
+		if scene in d.WATCH_TAKES: continue
+		for row:Array in d.SCENES[scene]:
+			if row.size()==3 or row.size()==4:
+				ok = ok and (row[2] in d.takes or row[2].begins_with("narrator"))
+			elif row[3]!="":
+				ok = ok and row[3].begins_with("[")
 	for id in d.Words.STARTS:
 		var times:Array = d.Words.STARTS[id]
 		ok = ok and times[-1]<d.files[id].get_length()
 		for j in range(1,times.size()): ok = ok and times[j]>times[j-1]
 	d.update_word(.32)
-	ok = ok and d.line.text==d.MOM[0]
+	ok = ok and d.line.text=="Honey?" and d.spoken=="voice_mom0"
 	for i in 10: await physics_frame
 	await through()
 	ok = ok and game.player.arm.get_node("Camera").current
@@ -75,6 +111,10 @@ func run() -> void:
 			game.begin(true)
 			key(KEY_SPACE)
 		game.player.position = Vector3(0,.02,-34)
+		if ending==3:
+			game._physics_process(.01)
+			ok = ok and d.current=="race"
+			await through()
 		match ending:
 			3: key(KEY_E)
 			0:
@@ -84,28 +124,37 @@ func run() -> void:
 				game.player.position = Vector3(9,0,0)
 				key(KEY_E)
 			2: game.update_story(91)
+		if ending==1:
+			ok = ok and d.current=="shelter"
+			key(KEY_E)
+			key(KEY_E)
+			key(KEY_1)
 		ok = ok and d.current=="end"+str(ending)
 		await through()
 		ok = ok and game.state==ending and game.card.visible
+		ok = ok and d.spoken=="voice_"+["both","blanket","chair","home"][ending]
 	key(KEY_ENTER)
 	key(KEY_R)
 	key(KEY_SPACE)
 	ok = ok and not d.active and game.player.is_physics_processing() and game.left==90
 	game.begin(true)
 	for j in d.SCENES.opening.size():
-		d._process(d.duration+.01)
+		if d.signal_game.visible: solve()
+		else: d._process(d.duration+.01)
 	ok = ok and not d.active and game.left==90
 	game.finish(3)
 	for i in 3: key(KEY_E)
 	d._process(6.)
-	ok = ok and d.signaling() and d.taps==0 and not game.kitchen.visible
-	for i in 3:
-		key(KEY_E)
-		ok = ok and d.flashlight.visible and d.taps==i+1
-		d._process(.3)
-		ok = ok and not d.flashlight.visible
-	d._process(.5)
-	d._process(.4)
+	ok = ok and d.signaling() and d.signal_game.count==0 and not game.kitchen.visible
+	key(KEY_E)
+	d._process(.35)
+	key(KEY_E)
+	d._process(.25)
+	key(KEY_E)
+	ok = ok and d.faults==1 and d.signal_game.count==0
+	d._process(.6)
+	solve()
+	d._process(.32)
 	ok = ok and d.index==4 and game.kitchen.visible
 	key(KEY_SPACE)
 	game.begin(true)
@@ -113,18 +162,57 @@ func run() -> void:
 	d.start("barrier")
 	key(KEY_E)
 	key(KEY_2)
-	ok = ok and d.line.text==d.VALE[2] and d.spoken_text==d.VALE[2]
+	ok = ok and d.VALE[2].begins_with(d.line.text) and d.spoken_text==d.VALE[2]
 	key(KEY_SPACE)
 	d.start("relay")
-	for i in 7: key(KEY_E)
+	key(KEY_E)
+	ok = ok and d.signal_game.recovery>0.
+	d._process(.6)
+	solve()
+	for i in 6: key(KEY_E)
 	key(KEY_2)
 	ok = ok and d.live_feed and d.index==7
 	key(KEY_SPACE)
+	game.finish(3)
+	key(KEY_SPACE)
+	ok = ok and d.active and d.index==0
+	for i in 3: key(KEY_E)
+	for miss in 2:
+		key(KEY_E)
+		d._process(1.1)
+		d._process(.6)
+	ok = ok and d.signaling() and d.faults==2
+	solve()
+	key(KEY_SPACE)
+	ok = ok and game.state==3 and d.spoken=="voice_quiet"
+	game.begin(true)
+	key(KEY_SPACE)
+	game.player.position = Vector3(9,0,0)
+	key(KEY_E)
+	key(KEY_E)
+	key(KEY_E)
+	key(KEY_2)
+	ok = ok and game.state==-1 and not d.active and game.player.is_physics_processing()
+	game.finish(3)
+	for i in 3: key(KEY_E)
+	for miss in 2:
+		key(KEY_E)
+		d._process(1.1)
+		d._process(.6)
+	ok = ok and d.current=="end0" and game.state==0 and not d.signal_game.visible
+	key(KEY_SPACE)
+	game.begin(true)
+	key(KEY_SPACE)
+	key(KEY_R)
+	ok = ok and d.score.playing and d.current=="opening" and not d.live_feed
+	key(KEY_SPACE)
 	key(KEY_ESCAPE)
+	ok = ok and not d.score.playing
 	for choice in [KEY_1,KEY_2]:
 		key(KEY_RIGHT)
 		key(KEY_ENTER)
 		ok = ok and d.current=="watch" and d.score.playing and d.spoken=="narrator10"
+		ok = ok and d.files["mom4"]!=d.files["voice_mom4"]
 		d.update_word(.42)
 		ok = ok and d.line.text=="FIRST"
 		for i in 4: key(KEY_E)
@@ -140,7 +228,7 @@ func run() -> void:
 	ok = ok and game.archive.get_section_keys("watch").size()==2
 	game.queue_free()
 	# Fixed-FPS runs can finish before the mixer releases stopped music streams.
-	if DisplayServer.get_name()=="headless": OS.delay_msec(150)
+	OS.delay_msec(250)
 	for i in 5: await process_frame
 	print("Story, camera return, clock, choices and endings ",ok)
 	quit(0 if ok else 1)

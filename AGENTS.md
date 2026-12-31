@@ -14,6 +14,8 @@ Use ElevenLabs for newly generated audio. Use Adam for main-character narration.
 
 ## Standing rules for every game and playable episode
 
+- Use Thursday Jars as the quality benchmark when revisiting older episodes. Let players discover a personal habit through play, test it under pressure and see how it changes the ending.
+
 - Use "Numbers" by Temporex as the default soundtrack. Start playback from the supplied project file `res://audio/inthistown_numbers.mp3` when the episode begins. Respect mute and volume settings, keep dialogue audible, and stop the track on exit so replays never stack music. If the file is missing, ask the user for their copy.
 - Hook players early with an action that reveals the story's central rule. Let players experiment safely, then change the stakes. Each major interaction should reveal a clue, change a relationship, or affect what happens next. Make the climax depend on something the player learned by playing.
 - Keep gameplay text to closed captions for audible dialogue and sounds, plus short action prompts for nearby, available targets. Clear prompts immediately on leaving range or completing the action. Keep act names, control lists, directions, status readouts and explanatory text off the gameplay screen.
