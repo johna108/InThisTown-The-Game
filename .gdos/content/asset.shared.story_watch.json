@@ -1,0 +1,15 @@
+[
+  {
+    "id": "asset.shared.story_watch",
+    "kind": "asset",
+    "name": "shared/art/story_watch.png",
+    "status": "unverified",
+    "evidence": "",
+    "deps": [
+      "story.watch"
+    ],
+    "file": "file.shared.art.story.watch.png",
+    "purpose": "Night Watch story select character key art",
+    "origin": "Generated stylized blocky 3D diorama resized to 1280x720 PNG"
+  }
+]

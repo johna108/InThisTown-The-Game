@@ -1,0 +1,15 @@
+[
+  {
+    "id": "asset.curfew.sfx.wire",
+    "kind": "asset",
+    "name": "stories/curfew/audio/sfx_wire.wav",
+    "status": "unverified",
+    "evidence": "",
+    "deps": [
+      "story.curfew"
+    ],
+    "file": "file.stories.curfew.audio.sfx.wire.wav",
+    "purpose": "Relay wire unplug snap and 60 Hz hum drop",
+    "origin": "Locally synthesized 32 kHz mono PCM via NumPy/SciPy"
+  }
+]

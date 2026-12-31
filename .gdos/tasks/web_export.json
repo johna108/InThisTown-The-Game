@@ -1,0 +1,21 @@
+{
+  "id": "web_export",
+  "title": "Configure and deploy playable web build on Netlify",
+  "scope": [
+    "project.godot",
+    "export_presets.cfg",
+    ".gitignore",
+    ".gdos/MEMORY.md"
+  ],
+  "deps": [
+    "menu_living",
+    "curfewsfx"
+  ],
+  "state": "done",
+  "owner": "",
+  "progress": "Installed Godot 4.8.stable Web export templates, added gl_compatibility Web override in project.godot and single-threaded export_presets.cfg (including *.json dialogue manifests, excluding restricted audio/inthistown_numbers.mp3), fixed 25 stale GLB .import paths (UTF-8 no-BOM), replaced town_menu.gd 760-rect scrim with GradientTexture2D, deployed build/web to Netlify (in-this-town-game.netlify.app, SSO gate disabled), verified publicly in browser, and passed strict GDOS, 9 fixed-step Godot tests, and test_workspace.py.",
+  "outputs": [
+    "file.project.godot"
+  ],
+  "acceptance": "Add web gl_compatibility override and single-threaded Web export preset excluding restricted MP3 and including dialogue JSONs, export build/web, test locally and deploy to Netlify while keeping Git unpushed."
+}

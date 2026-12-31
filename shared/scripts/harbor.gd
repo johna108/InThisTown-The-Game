@@ -140,14 +140,14 @@ func furnished_room(shop:bool,door:Node3D,dx:float) -> void:
 	add_child(jamb)
 	jamb.transform = frame
 	jamb.add_child(hinge)
-	hinge.position = Vector3(dx+.945,0,.018)
+	hinge.position = Vector3(dx-.945,0,.018)
 	door.reparent(hinge)
 	var body := StaticBody3D.new()
 	hinge.add_child(body)
 	var shape := BoxShape3D.new()
 	shape.size = Vector3(1.885,2.7,.17)
 	var collider := CollisionShape3D.new()
-	collider.position = Vector3(-.945,1.35,0)
+	collider.position = Vector3(.945,1.35,0)
 	collider.shape = shape
 	body.add_child(collider)
 	entrances.append({"hinge":hinge,"base":frame,"offset":dx,"shop":shop,"open":false})
@@ -283,17 +283,18 @@ func coast() -> void:
 		add_child(m)
 		m.mesh = mesh
 		m.position = Vector3(0,-.27,-139) if sea else Vector3.ZERO
-	var bank := FogVolume.new()
-	bank.size = Vector3(135,7.5,32)
-	bank.position = Vector3(0,1.35,-55)
-	var sea_fog := FogMaterial.new()
-	sea_fog.density = .043
-	sea_fog.albedo = Color("90baf6")
-	sea_fog.edge_fade = 1.35
-	sea_fog.height_falloff = .24
-	sea_fog.emission = Color(.014,.037,.083)
-	bank.material = sea_fog
-	add_child(bank)
+	if RenderingServer.get_current_rendering_method()=="forward_plus":
+		var bank := FogVolume.new()
+		bank.size = Vector3(135,7.5,32)
+		bank.position = Vector3(0,1.35,-55)
+		var sea_fog := FogMaterial.new()
+		sea_fog.density = .043
+		sea_fog.albedo = Color("90baf6")
+		sea_fog.edge_fade = 1.35
+		sea_fog.height_falloff = .24
+		sea_fog.emission = Color(.014,.037,.083)
+		bank.material = sea_fog
+		add_child(bank)
 	prop("Basalt",Vector3(22,-.7,-85))
 	frame = Transform3D(Basis.IDENTITY,Vector3(22,8.4,-85))
 	prop("Beacon",Vector3.ZERO)
@@ -431,15 +432,16 @@ func _ready() -> void:
 	env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
 	env.ambient_light_color = Color("9cb3dc")
 	env.ambient_light_sky_contribution = .15
-	env.volumetric_fog_enabled = true
+	var forward_plus := RenderingServer.get_current_rendering_method()=="forward_plus"
+	env.volumetric_fog_enabled = forward_plus
 	env.volumetric_fog_density = .0035
 	env.volumetric_fog_length = 108
 	env.volumetric_fog_albedo = Color("819bca")
 	env.fog_enabled = true
 	env.fog_density = .0057
 	env.fog_sky_affect = .03
-	env.ssao_enabled = true
-	env.ssr_enabled = true
+	env.ssao_enabled = forward_plus
+	env.ssr_enabled = forward_plus
 	env.glow_enabled = true
 	env.glow_intensity = .46
 	env.tonemap_exposure = .82

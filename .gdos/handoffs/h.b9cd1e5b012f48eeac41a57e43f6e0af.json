@@ -1,0 +1,13 @@
+{
+  "id": "h.b9cd1e5b012f48eeac41a57e43f6e0af",
+  "task": "kitchenpath",
+  "owner": "codex",
+  "branch": "main",
+  "state": "done",
+  "time": "2026-12-31T20:02:37.322339+00:00",
+  "progress": "Godot 4.8 fixed 60 test_curfew walked the kitchen opening in headless and rendered Compatibility. Checked kitchen_path.png.",
+  "next": "Keep fence gap aligned with kitchen wing.",
+  "outputs": [
+    "file.shared.scripts.harbor.detail.gd"
+  ]
+}

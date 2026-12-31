@@ -1,0 +1,17 @@
+{
+  "id": "h.1fcac17d5b9a4da393edaef38786e65d",
+  "task": "menu_living",
+  "owner": "antigravity",
+  "branch": "main",
+  "state": "done",
+  "time": "2026-12-31T13:45:07.826520+00:00",
+  "progress": "Added matching blocky 3D character key art for The Curfew, Night Watch, Lost Property, and Thursday Jars in shared/art/, upgraded shared/scripts/town_menu.gd with crossfade + Ken Burns backdrop drift, staggered page/button transitions, per-story accent colors, and ambient motes, visually verified live renders in Godot Forward+, and passed strict GDOS, 9 fixed-step Godot tests, and test_workspace.py.",
+  "next": "Playtest the live transitions across Home, Options, and all four stories; push local changes when approved.",
+  "outputs": [
+    "asset.shared.story_curfew",
+    "asset.shared.story_jars",
+    "asset.shared.story_lost",
+    "asset.shared.story_watch",
+    "file.shared.scripts.town.menu.gd"
+  ]
+}

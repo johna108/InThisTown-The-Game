@@ -12,6 +12,9 @@ var layer := CanvasLayer.new()
 var left := LIMIT
 var state := -2
 var raced := false
+var traced := false
+var call_pending := false
+var invited := false
 var tape := false
 var caption: Label
 var clock: Label
@@ -20,6 +23,7 @@ var card: Label
 var hint: Label
 var dim := ColorRect.new()
 var close_count := 0
+var shutter_cooldown := 0.
 var progress := 0
 var director := preload("res://stories/curfew/story_director.gd").new()
 var cinematic := false
@@ -64,6 +68,7 @@ func talk(page:String) -> void:
 	player.set_physics_process(not active)
 	player.set_process_unhandled_input(not active)
 	speech.visible = active
+	director.shop_word.text = ""
 	if active: portrait.render_target_update_mode = SubViewport.UPDATE_ONCE
 	action.dismiss()
 	if active:
@@ -97,6 +102,46 @@ func badge(l:Label) -> void:
 	l.add_theme_constant_override("outline_size",0)
 	l.modulate = Color("fff3db")
 
+var kitchen_hinge := Node3D.new()
+var porch_guard := StaticBody3D.new()
+var walkers:Array[CharacterBody3D] = []
+
+func waterfront() -> void:
+	super()
+	# A recessed kitchen wing behind the blue gate.
+	b(-3.45,1.53,-39.05,3.7,3.1,.18,"593e3a")
+	b(-3.45,3.12,-37.8,4.1,.24,3.2,"28364a")
+	b(-3.45,.01,-37.8,3.7,.06,2.8,"825944")
+	for side in [-1,1]:
+		b(-3.45+side*1.74,1.5,-37.8,.2,3,2.6,"496985")
+		b(-3.45+side*1.33,1.5,-36.5,.98,3,.18,"517a96")
+		b(-3.45+side*.86,1.28,-36.36,.12,2.56,.16,CREAM)
+	b(-3.45,2.78,-36.5,1.8,.5,.18,"517a96")
+	b(-3.45,2.58,-36.36,1.9,.14,.16,CREAM)
+	sign_at(Vector3(-3.45,2.83,-36.38),"12   •   KITCHEN",.003)
+	wall(Vector3(-3.45,1.5,-37.8),Vector3(3.7,3,2.7))
+	light(Vector3(-3.45,2.27,-37.54),6,4)
+	add_child(kitchen_hinge)
+	kitchen_hinge.position = Vector3(-4.25,0,-36.42)
+	var blocks := preload("res://shared/scripts/blocks.gd")
+	blocks.box(kitchen_hinge,Vector3(.8,1.24,0),Vector3(1.6,2.48,.12),"23695e")
+	for i in 3:
+		blocks.box(kitchen_hinge,Vector3(.8,1.46+i*.29,.07),Vector3(1.26,.22,.04),"ffc875")
+	blocks.box(kitchen_hinge,Vector3(1.4,1.08,.13),Vector3(.14,.14,.18),"eda948")
+	# Overlap the ground beyond every landward boundary.
+	b(0,-.53,15,150,.64,110,"304637")
+	for side in [-1,1]:
+		for j in 13:
+			var z := -36.+j*7.
+			var x:float = side*(25.+j%3*3.)
+			ball(Vector3(x,-1,z),Vector3(15,12+j%5,18),"223d40")
+			prop("Elm",Vector3(side*21.,0,z),j*.74,Vector3.ONE*1.65)
+			ball(Vector3(side*j*4.,-1,48+j%3),Vector3(15,14+j%6,18),"254444")
+			if j<6: prop("Elm",Vector3(side*(6+j*3),0,41),j*.65,Vector3.ONE*1.4)
+		for z in [29,14,7,-10,-23,-36]:
+			wall(Vector3(side*10.45,2,z),Vector3(.52,4,.52))
+	wall(Vector3(6.1,.7,24),Vector3(.49,1.4,.53))
+
 func _ready() -> void:
 	super()
 	sound.name = "HarborAudio"
@@ -106,7 +151,29 @@ func _ready() -> void:
 		resident.shopper = entry.shop
 		add_child(resident)
 		resident.configure(entry)
+		# Queue beside the exit, not on the centerline of the doorway.
+		if not entry.shop: resident.route[3] = entry.base*Vector3(1.18,.06,3.85)
 		residents.append(resident)
+		var body := CharacterBody3D.new()
+		add_child(body)
+		var collider := CollisionShape3D.new()
+		var capsule := CapsuleShape3D.new()
+		capsule.radius = .34
+		capsule.height = 1.68
+		collider.shape = capsule
+		collider.position.y = .97
+		body.add_child(collider)
+		body.position = resident.position
+		walkers.append(body)
+	wall(Vector3(8.8,.96,1.13),Vector3(.65,1.88,.65))
+	add_child(porch_guard)
+	porch_guard.position = Vector3(-9.65,.93,-35.21)
+	var guard_shape := CollisionShape3D.new()
+	var guard_box := BoxShape3D.new()
+	guard_box.size = Vector3(.82,1.86,.72)
+	guard_shape.shape = guard_box
+	porch_guard.add_child(guard_shape)
+	porch_guard.collision_layer = 0
 	add_child(keeper)
 	keeper.position = Vector3(-6.52,.055,20.93)
 	keeper.visitor = player
@@ -125,7 +192,10 @@ func _ready() -> void:
 	layer.add_child(action)
 	speech = label(180,493,920,201,20,true)
 	badge(speech)
-	speech.get_theme_stylebox("normal").content_margin_left = 174
+	speech.get_theme_stylebox("normal").content_margin_left = 194
+	speech.get_theme_stylebox("normal").content_margin_top = 30
+	speech.vertical_alignment = VERTICAL_ALIGNMENT_TOP
+	speech.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
 	setup_portrait()
 	speech.hide()
 	add_child(director)
@@ -187,7 +257,7 @@ func menu_choice(i:int) -> void:
 func toggle_audio() -> void:
 	sound.toggle()
 	director.sound.volume_db = -80. if sound.muted else -4.
-	for channel in [director.source,director.score]:
+	for channel in [director.source,director.score,director.fx,director.fx2]:
 		channel.stream_paused = sound.muted
 
 func record_lost(route:String) -> void:
@@ -236,7 +306,25 @@ func scene_done(id:String) -> void:
 		card.text = "DEAD AIR" if id=="turn" else "TAPE 09"
 		hint.text = ("At dawn, Vale finds the lamp still turning. The chair is empty." if id=="turn" else "At 8:53, a phone rings outside Night Mart.")+"\n\nEnter    Replay          Esc    Stories"
 		return
-	if id.begins_with("end"): reveal(state)
+	if id=="barrier" and director.index==director.SCENES.barrier.size():
+		call_pending = true
+	if id=="end3":
+		invited = true
+		raced = true
+		director.crossed = true
+		kitchen_hinge.rotation.y = .35
+		state = -1
+		freeze(false)
+		left = maxf(left,12.)
+		director.twin.position = Vector3(-9.65,.02,-35.21)
+		if player.position.distance_to(porch_guard.position-Vector3.UP*.93)<.95:
+			player.position.z = -34.
+			player.reset_physics_interpolation()
+		porch_guard.collision_layer = 1
+		director.twin.show()
+		return
+	if id=="entry": reveal(3)
+	elif id.begins_with("end"): reveal(state)
 	else: update_story(0.)
 
 func freeze(value:bool) -> void:
@@ -251,8 +339,13 @@ func begin(with_story:=false) -> void:
 	hint.position.y = 302
 	menu.hide()
 	director.stop(false)
+	director.twin.hide()
 	director.voice("")
 	raced = false
+	traced = false
+	call_pending = false
+	invited = false
+	porch_guard.collision_layer = 0
 	director.crossed = false
 	director.live_feed = false
 	director.score.stop()
@@ -261,7 +354,10 @@ func begin(with_story:=false) -> void:
 	keeper.chatting = false
 	speech.hide()
 	sound.reset()
-	for actor in residents: actor.restart()
+	kitchen_hinge.rotation.y = 0.
+	for i in residents.size():
+		residents[i].restart()
+		walkers[i].position = residents[i].position
 	for door in entrances:
 		door.hinge.rotation.y = 0
 		door.open = false
@@ -273,6 +369,7 @@ func begin(with_story:=false) -> void:
 	tape = false
 	progress = 0
 	close_count = 0
+	shutter_cooldown = 0.
 	for pane in windows: pane.show()
 	freeze(false)
 	update_story(0)
@@ -297,12 +394,14 @@ func reveal(which:int) -> void:
 	hint.text = ENDINGS[which][1]+"\n\nEnter    Replay          Esc    Stories"
 
 	if cinematic:
-		var take:String = "quiet" if which==3 and director.live_feed else ["both","blanket","chair","home"][which]
-		hint.text = director.takes[take].text+"\n\nEnter    Replay          Esc    Stories"
-		director.voice("voice_"+take)
+		hint.text = "Enter    Replay          Esc    Stories"
 
 func nearby() -> String:
 	var p := player.position
+	if invited:
+		if p.distance_to(Vector3(-3.45,0,-35.9))<1.95: return "Enter kitchen"
+		if p.distance_to(Vector3(-9.65,0,-35.5))<2.8: return "Knock twice, then once"
+		return ""
 	if p.distance_to(keeper.position)<3 and player.is_on_floor() and dialogue.next_page(tape)!="": return "Talk to Mr. Vale"
 	if p.distance_to(Vector3(9.5,0,0)) < 2.75: return "Accept shelter"
 	if p.distance_to(Vector3(0,0,-35.5)) < 2.8 or p.distance_to(Vector3(-9.65,0,-35.5)) < 2.2: return "Play the tape    /    F   Knock instead" if tape else "Knock twice, then once"
@@ -311,13 +410,16 @@ func nearby() -> String:
 
 func interact() -> void:
 	match nearby():
+		"Enter kitchen":
+			state = 3
+			director.start("entry")
 		"Talk to Mr. Vale": talk(dialogue.next_page(tape))
 		"Accept shelter":
 			if cinematic: director.start("shelter")
 			else: finish(1)
-		"Knock twice, then once", "Play the tape    /    F   Knock instead": finish(3 if tape else 0)
+		"Knock twice, then once", "Play the tape    /    F   Knock instead": finish(3 if tape and not invited else 0)
 		"Take relay tape":
-			sound.click()
+			director.play_fx("sfx_tape",-11.,true,0.02)
 			tape = true
 			if cinematic: director.start("relay")
 
@@ -381,7 +483,7 @@ func _input(event:InputEvent) -> void:
 				library()
 			KEY_SPACE:
 				if director.current=="end3" and director.index<=3: return
-				if director.current=="relay" and director.signal_game.visible: return
+				if director.current in ["relay","end0"] and director.signal_game.visible: return
 				director.stop()
 			KEY_R: launch()
 		return
@@ -407,7 +509,10 @@ func _input(event:InputEvent) -> void:
 func _physics_process(dt:float) -> void:
 	if state == -1 and not director.active and dialogue.current.is_empty():
 		update_story(dt)
-		if cinematic and state==-1 and not director.crossed and player.position.z<9 and player.is_on_floor():
+		if cinematic and state==-1 and call_pending and player.position.z<1. and player.is_on_floor() and nearby().is_empty():
+			call_pending = false
+			if not tape: director.start("trace")
+		elif cinematic and state==-1 and not director.crossed and player.position.z<9 and player.is_on_floor():
 			director.crossed = true
 			director.start("barrier")
 		elif cinematic and state==-1 and not raced and player.position.z < -21.:
@@ -422,7 +527,16 @@ func update_story(dt:float) -> void:
 		return
 	var t := 1-left/LIMIT
 	if dt>0:
-		for actor in residents: actor.tick(dt,player.position)
+		shutter_cooldown = maxf(0.,shutter_cooldown-dt)
+		for i in residents.size():
+			var actor := residents[i]
+			var next:int = actor.index
+			actor.tick(dt,player.position)
+			var body := walkers[i]
+			if body.move_and_collide(actor.position-body.position):
+				actor.index = next
+				actor.done = false
+			actor.position = body.position
 	update_doors(player.position,dt)
 	sound.tick(dt,player,left)
 	lighting(lerpf(.93,1.,t))
@@ -432,7 +546,11 @@ func update_story(dt:float) -> void:
 	var count := int(maxf(t,(28-z)/76)*windows.size())
 	while close_count < mini(count,windows.size()):
 		var pane_index := windows.size()-1-close_count
-		if windows[pane_index] not in [lookout,kitchen]: windows[pane_index].hide()
+		if windows[pane_index] not in [lookout,kitchen]:
+			windows[pane_index].hide()
+			if dt>0 and shutter_cooldown<=0.:
+				director.play_fx("sfx_shutter",-17.,true,0.06)
+				shutter_cooldown = .55
 		close_count += 1
 	clock.text = "8:%02d:%02d PM" % [53+int(420*t)/60,int(420*t)%60]
 	clock.modulate = Color("ff846b") if left < 15 else Color("ffe6b1")
@@ -448,8 +566,8 @@ func _process(dt:float) -> void:
 	if dialogue.current!="":
 		items = dialogue.replies()
 		# Dialogue locks orbit. Use Vale's portrait if the player approached facing away.
-		if camera.is_position_behind(target) or not get_viewport().get_visible_rect().has_point(camera.unproject_position(target)):
-			action.present(dt,speech.position+Vector2(94,0),items,0.)
+		if camera.is_position_behind(target) or not Rect2(0,0,1280,460).has_point(camera.unproject_position(target)):
+			action.present(dt,speech.position+Vector2(460,-6),items,0.)
 			return
 	else:
 		match nearby():
@@ -457,6 +575,9 @@ func _process(dt:float) -> void:
 				if player.is_on_floor() and absf(player.position.x+8.5)<1.65 and player.position.z>-6 and player.position.z<-2.8:
 					target = Vector3(-8.5,1.12,-6)
 					items = ["Space","Jump"]
+			"Enter kitchen":
+				target = Vector3(-3.45,2.38,-36.28)
+				items = ["E","Enter kitchen"]
 			"Talk to Mr. Vale": items = ["E","Talk to Vale"]
 			"Accept shelter":
 				target = Vector3(10.84,2.5,0)
@@ -466,5 +587,5 @@ func _process(dt:float) -> void:
 				items = ["E","Tune relay"]
 			"Knock twice, then once", "Play the tape    /    F   Knock instead":
 				target = Vector3(-9.65,2.48,-35.93) if player.position.x < -5 else Vector3(0,1.98,-35.5)
-				items = ["E","Play tape","F","Knock"] if tape else ["E","Knock"]
+				items = ["E","Play tape","F","Knock"] if tape and not invited else ["E","Knock"]
 	action.track(dt,camera,target,items)

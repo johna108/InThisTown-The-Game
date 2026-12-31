@@ -1,0 +1,15 @@
+{
+  "id": "kitchenpath",
+  "title": "Open kitchen path",
+  "scope": [
+    "shared/scripts/harbor_detail.gd"
+  ],
+  "deps": [],
+  "state": "done",
+  "owner": "",
+  "progress": "Godot 4.8 fixed 60 test_curfew walked the kitchen opening in headless and rendered Compatibility. Checked kitchen_path.png.",
+  "outputs": [
+    "file.shared.scripts.harbor.detail.gd"
+  ],
+  "acceptance": "Align fence and collision with kitchen entrance"
+}

@@ -37,6 +37,8 @@ func run() -> void:
 		var base:Transform3D = d.base
 		var x:float = d.offset
 		var name := "store" if d.shop else "lounge"
+		valid = valid and is_equal_approx(d.hinge.position.x,x-.945)
+		valid = valid and d.hinge.get_child(0).position.length()<.001
 		var start := base*Vector3(x,0,4.35)
 		p.velocity = Vector3.ZERO
 		p.position = start
@@ -58,10 +60,10 @@ func run() -> void:
 		print(name," entry, inside, closed, exit: ",[entered,inside,closed,exited])
 		valid = valid and entered and inside and closed and exited
 	game.begin()
-	for i in 1400: game.update_story(1./60.)
+	for i in 1400: await physics_frame
 	for actor in game.residents:
 		valid = valid and actor.done
-		print("Resident indoors: ",actor.done)
+		print("Resident indoors: ",actor.done, " ",actor.position)
 	game.begin()
 	for actor in game.residents: valid = valid and not actor.done
 	quit(0 if valid else 1)

@@ -8,7 +8,7 @@ path="res://.godot/imported/Lantern.glb-554abc56399138fb514d99745dbbb352.scn"
 
 [deps]
 
-source_file="res://harbor_kit/Lantern.glb"
+source_file="res://shared/assets/harbor_kit/Lantern.glb"
 dest_files=["res://.godot/imported/Lantern.glb-554abc56399138fb514d99745dbbb352.scn"]
 
 [params]

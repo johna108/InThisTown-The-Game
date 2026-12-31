@@ -8,7 +8,7 @@ path="res://.godot/imported/Mercantile.glb-8db2a82f5cb4e580a5d2918f83e6387f.scn"
 
 [deps]
 
-source_file="res://architecture/Mercantile.glb"
+source_file="res://shared/assets/architecture/Mercantile.glb"
 dest_files=["res://.godot/imported/Mercantile.glb-8db2a82f5cb4e580a5d2918f83e6387f.scn"]
 
 [params]

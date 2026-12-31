@@ -8,7 +8,7 @@ path="res://.godot/imported/Elm.glb-2624fd2414f96fcbde337408f9af6aa9.scn"
 
 [deps]
 
-source_file="res://harbor_kit/Elm.glb"
+source_file="res://shared/assets/harbor_kit/Elm.glb"
 dest_files=["res://.godot/imported/Elm.glb-2624fd2414f96fcbde337408f9af6aa9.scn"]
 
 [params]

@@ -8,7 +8,7 @@ path="res://.godot/imported/Hand.glb-4ff1f069f32a396bd4265ce46cfd9767.scn"
 
 [deps]
 
-source_file="res://harbor_kit/Hand.glb"
+source_file="res://shared/assets/harbor_kit/Hand.glb"
 dest_files=["res://.godot/imported/Hand.glb-4ff1f069f32a396bd4265ce46cfd9767.scn"]
 
 [params]

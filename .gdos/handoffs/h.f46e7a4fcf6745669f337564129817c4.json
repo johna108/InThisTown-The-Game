@@ -1,0 +1,13 @@
+{
+  "id": "h.f46e7a4fcf6745669f337564129817c4",
+  "task": "web_compat",
+  "owner": "antigravity",
+  "branch": "main",
+  "state": "done",
+  "time": "2026-12-31T14:13:08.747586+00:00",
+  "progress": "Guarded Forward+-only FogVolume, volumetric fog, SSR, and SSAO in shared/scripts/harbor.gd when not on forward_plus. Verified test_curfew.gd passes cleanly in gl_compatibility with zero errors.",
+  "next": "Maintain Forward+ parity whenever adding new post-processing or fog effects.",
+  "outputs": [
+    "file.shared.scripts.harbor.gd"
+  ]
+}

@@ -8,7 +8,7 @@ path="res://.godot/imported/Cardinal.glb-399bbe95d9989c723b0c99aff95ccee2.scn"
 
 [deps]
 
-source_file="res://architecture/Cardinal.glb"
+source_file="res://shared/assets/architecture/Cardinal.glb"
 dest_files=["res://.godot/imported/Cardinal.glb-399bbe95d9989c723b0c99aff95ccee2.scn"]
 
 [params]

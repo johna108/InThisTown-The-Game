@@ -1,0 +1,15 @@
+[
+  {
+    "id": "asset.curfew.sfx.tune_tick",
+    "kind": "asset",
+    "name": "stories/curfew/audio/sfx_tune_tick.wav",
+    "status": "unverified",
+    "evidence": "",
+    "deps": [
+      "story.curfew"
+    ],
+    "file": "file.stories.curfew.audio.sfx.tune.tick.wav",
+    "purpose": "Analog radio dial detent click and RF scratch",
+    "origin": "Locally synthesized 32 kHz mono PCM via NumPy/SciPy"
+  }
+]

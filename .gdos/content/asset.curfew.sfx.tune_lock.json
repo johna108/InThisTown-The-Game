@@ -1,0 +1,15 @@
+[
+  {
+    "id": "asset.curfew.sfx.tune_lock",
+    "kind": "asset",
+    "name": "stories/curfew/audio/sfx_tune_lock.wav",
+    "status": "unverified",
+    "evidence": "",
+    "deps": [
+      "story.curfew"
+    ],
+    "file": "file.stories.curfew.audio.sfx.tune.lock.wav",
+    "purpose": "Magnetic relay clunk and carrier lock chime",
+    "origin": "Locally synthesized 32 kHz mono PCM via NumPy/SciPy"
+  }
+]

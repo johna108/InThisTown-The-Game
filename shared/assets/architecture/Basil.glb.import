@@ -8,7 +8,7 @@ path="res://.godot/imported/Basil.glb-4747fbd192138670a78a5d8001c9605e.scn"
 
 [deps]
 
-source_file="res://architecture/Basil.glb"
+source_file="res://shared/assets/architecture/Basil.glb"
 dest_files=["res://.godot/imported/Basil.glb-4747fbd192138670a78a5d8001c9605e.scn"]
 
 [params]

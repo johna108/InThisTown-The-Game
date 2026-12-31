@@ -1,0 +1,13 @@
+{
+  "id": "h.88ce61a70eef410c94aba75823dab38b",
+  "task": "web_export",
+  "owner": "antigravity",
+  "branch": "main",
+  "state": "done",
+  "time": "2026-12-31T14:13:09.843483+00:00",
+  "progress": "Installed Godot 4.8.stable Web export templates, added gl_compatibility Web override in project.godot and single-threaded export_presets.cfg (including *.json dialogue manifests, excluding restricted audio/inthistown_numbers.mp3), fixed 25 stale GLB .import paths (UTF-8 no-BOM), replaced town_menu.gd 760-rect scrim with GradientTexture2D, deployed build/web to Netlify (in-this-town-game.netlify.app, SSO gate disabled), verified publicly in browser, and passed strict GDOS, 9 fixed-step Godot tests, and test_workspace.py.",
+  "next": "Playtest full story routes in a top-level browser tab and push local Git changes only when approved.",
+  "outputs": [
+    "file.project.godot"
+  ]
+}

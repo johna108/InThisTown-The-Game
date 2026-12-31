@@ -8,7 +8,7 @@ path="res://.godot/imported/StripedCanvas.glb-66c2b1b37ad277f679defa461c504414.s
 
 [deps]
 
-source_file="res://harbor_kit/StripedCanvas.glb"
+source_file="res://shared/assets/harbor_kit/StripedCanvas.glb"
 dest_files=["res://.godot/imported/StripedCanvas.glb-66c2b1b37ad277f679defa461c504414.scn"]
 
 [params]

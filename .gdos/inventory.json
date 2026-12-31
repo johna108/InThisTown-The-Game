@@ -111,7 +111,7 @@
     "deps": [
       "file.stories.curfew.curfew.tscn"
     ],
-    "sha256": "69c2b841c1f14fa0b83424e0900c1baa48e034b13e9a2021ff558610cf6c0ad1"
+    "sha256": "14313b0bd85b6db24d000ddd7fe1a33201c44331c02c114fa6613fe99e9a78de"
   },
   {
     "id": "file.scenes.gameplaylab.tscn",
@@ -134,6 +134,46 @@
       "file.shared.scripts.player.gd"
     ],
     "sha256": "95cc2ca79b9dfe1a67de2228b91925ee638c78cec4c04ba64948208aad1a2765"
+  },
+  {
+    "id": "file.shared.art.menu.backdrop.png",
+    "path": "shared/art/menu_backdrop.png",
+    "kind": "art",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "7a3b37bc15a546ffa2082f84deeda4476a61fcf4352aca73d05bf2eead89cfa3"
+  },
+  {
+    "id": "file.shared.art.story.curfew.png",
+    "path": "shared/art/story_curfew.png",
+    "kind": "art",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "01c48cd464c7377a0ff30641239726a7fda551d20a2dbeff16849db30b1d6df2"
+  },
+  {
+    "id": "file.shared.art.story.jars.png",
+    "path": "shared/art/story_jars.png",
+    "kind": "art",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "766251eced895ad2b18f1fe71a0a0e48ed27f653dd66869002d717d1f7c57466"
+  },
+  {
+    "id": "file.shared.art.story.lost.png",
+    "path": "shared/art/story_lost.png",
+    "kind": "art",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "4d9e620386df66e267db2866419db36199de0f2054dcdb7a5fc735126a51f1ec"
+  },
+  {
+    "id": "file.shared.art.story.watch.png",
+    "path": "shared/art/story_watch.png",
+    "kind": "art",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "384b376e24a46632b9df288b9b02a47f0cb689f5f03f54c3085049d4572cf3d8"
   },
   {
     "id": "file.shared.assets.architecture.basil.glb",
@@ -951,7 +991,7 @@
       "file.shared.shaders.pavement.gdshader",
       "file.shared.shaders.siding.gdshader"
     ],
-    "sha256": "014b6b57f319da4df7d4f20b2183908f2504baec7d30872499fbb4d74dd25a54",
+    "sha256": "67d17c24f3f3157ad6a4c413b50e272e34430857310d0e800dafa247f34c1e4b",
     "functions": [
       "part",
       "b",
@@ -1012,7 +1052,7 @@
     "deps": [
       "file.shared.scripts.harbor.gd"
     ],
-    "sha256": "263de8e2a56609ffb26a3a88bec4b5732fbc99bd49860aff7c3a8d55d5f1e257",
+    "sha256": "acf3c6c64b3f6405d615d8320a8ec9cae4c1cb2ba0f67826906e89bb37e94bfb",
     "functions": [
       "shrub",
       "tree",
@@ -1148,15 +1188,27 @@
     "path": "shared/scripts/town_menu.gd",
     "kind": "system",
     "status": "unverified",
-    "deps": [],
-    "sha256": "13cfd86fcdb13cf46c4489ebed90916a80e0c2b38c01573d6429a8cfa8b37cfd",
+    "deps": [
+      "file.shared.art.menu.backdrop.png",
+      "file.shared.art.story.curfew.png",
+      "file.shared.art.story.jars.png",
+      "file.shared.art.story.lost.png",
+      "file.shared.art.story.watch.png"
+    ],
+    "sha256": "f005af56d898e31602a2b85a75da9aa0326d0eb6b308ce31eeb0263680829dd8",
     "functions": [
+      "load_tex",
+      "block_style",
+      "style_display",
+      "init_motes",
+      "switch_backdrop",
       "_ready",
       "show_page",
       "highlight",
       "select",
       "navigate",
-      "shape",
+      "_process",
+      "draw_ken_burns",
       "_draw"
     ]
   },
@@ -1625,6 +1677,116 @@
     "hz": 24000,
     "channels": 1,
     "frames": 105801
+  },
+  {
+    "id": "file.stories.curfew.audio.sfx.dishes.wav",
+    "path": "stories/curfew/audio/sfx_dishes.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "06fc458d41f83c3ddee2e2ca244b656247bc59f98f10971e7bc93421ff72b0da",
+    "hz": 32000,
+    "channels": 1,
+    "frames": 30400
+  },
+  {
+    "id": "file.stories.curfew.audio.sfx.dread.wav",
+    "path": "stories/curfew/audio/sfx_dread.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "9d61edda1cab3d3f52a41cbba205b3a3cc458cd1fb30bda06b6ab0f67e87f217",
+    "hz": 32000,
+    "channels": 1,
+    "frames": 44800
+  },
+  {
+    "id": "file.stories.curfew.audio.sfx.flash.wav",
+    "path": "stories/curfew/audio/sfx_flash.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "a4689a0e88005b21e1643a9487f919fc0e0fab4a5224d07a63d7b077428ef842",
+    "hz": 32000,
+    "channels": 1,
+    "frames": 5760
+  },
+  {
+    "id": "file.stories.curfew.audio.sfx.phone.wav",
+    "path": "stories/curfew/audio/sfx_phone.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "d49901992212f0db255e88d584800169dc1a3c9a4528e972c0e0b8bdb8acb8f8",
+    "hz": 32000,
+    "channels": 1,
+    "frames": 40000
+  },
+  {
+    "id": "file.stories.curfew.audio.sfx.shutter.wav",
+    "path": "stories/curfew/audio/sfx_shutter.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "4fdb7db55a9bf24fca02a869ce9bfd2faf44f87f2351e0ca33cab8caeb6836d9",
+    "hz": 32000,
+    "channels": 1,
+    "frames": 13440
+  },
+  {
+    "id": "file.stories.curfew.audio.sfx.signal.ok.wav",
+    "path": "stories/curfew/audio/sfx_signal_ok.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "0f53363738d74ad414e8b50129f0399bae2594f268672bd5ea365c1aeb2b32c6",
+    "hz": 32000,
+    "channels": 1,
+    "frames": 16640
+  },
+  {
+    "id": "file.stories.curfew.audio.sfx.tape.wav",
+    "path": "stories/curfew/audio/sfx_tape.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "88eec54456af26624df749a9664b83ca41ba2195c3f8a9e63e4de74c104fd111",
+    "hz": 32000,
+    "channels": 1,
+    "frames": 16640
+  },
+  {
+    "id": "file.stories.curfew.audio.sfx.tune.lock.wav",
+    "path": "stories/curfew/audio/sfx_tune_lock.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "41dc3999ac2fbca8c6c55355f6657ab0ad1a2814dc8ef719d37c6d7cba7e568b",
+    "hz": 32000,
+    "channels": 1,
+    "frames": 21760
+  },
+  {
+    "id": "file.stories.curfew.audio.sfx.tune.tick.wav",
+    "path": "stories/curfew/audio/sfx_tune_tick.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "52b219adb37b11a4a0424bed2059f6f055e84e6454aa0520e2537d475da70540",
+    "hz": 32000,
+    "channels": 1,
+    "frames": 5120
+  },
+  {
+    "id": "file.stories.curfew.audio.sfx.wire.wav",
+    "path": "stories/curfew/audio/sfx_wire.wav",
+    "kind": "audio",
+    "status": "unverified",
+    "deps": [],
+    "sha256": "10e949dacff49a70ed0de049a6db6e09b4f57857d38549f1f310810a14a73a7f",
+    "hz": 32000,
+    "channels": 1,
+    "frames": 18560
   },
   {
     "id": "file.stories.curfew.audio.static.wav",
@@ -2139,6 +2301,7 @@
     "status": "unverified",
     "deps": [
       "file.scenes.gameplaylab.tscn",
+      "file.shared.scripts.blocks.gd",
       "file.shared.scripts.harbor.audio.gd",
       "file.shared.scripts.harbor.detail.gd",
       "file.shared.scripts.keeper.dialogue.gd",
@@ -2150,12 +2313,13 @@
       "file.stories.lost.property.scripts.lost.property.gd",
       "file.stories.thursday.jars.scripts.jars.gd"
     ],
-    "sha256": "18915be9cc6f4f24478ccb504116530322e1670179d4c3221f3f28e4bf8a4a12",
+    "sha256": "e74f39864a84855c5a51b9337ff84da0bf465c8fbb31c180701a28676714b541",
     "functions": [
       "setup_portrait",
       "talk",
       "label",
       "badge",
+      "waterfront",
       "_ready",
       "library",
       "menu_choice",
@@ -2215,9 +2379,21 @@
     "status": "unverified",
     "deps": [
       "file.audio.inthistown.numbers.mp3",
+      "file.shared.audio.coastal.timber.wav",
+      "file.shared.scripts.blocks.gd",
       "file.shared.scripts.hero.gd",
       "file.shared.scripts.resident.gd",
       "file.stories.curfew.audio.dialogue.json",
+      "file.stories.curfew.audio.sfx.dishes.wav",
+      "file.stories.curfew.audio.sfx.dread.wav",
+      "file.stories.curfew.audio.sfx.flash.wav",
+      "file.stories.curfew.audio.sfx.phone.wav",
+      "file.stories.curfew.audio.sfx.shutter.wav",
+      "file.stories.curfew.audio.sfx.signal.ok.wav",
+      "file.stories.curfew.audio.sfx.tape.wav",
+      "file.stories.curfew.audio.sfx.tune.lock.wav",
+      "file.stories.curfew.audio.sfx.tune.tick.wav",
+      "file.stories.curfew.audio.sfx.wire.wav",
       "file.stories.curfew.signal.gd",
       "file.stories.curfew.story.words.gd",
       "file.stories.lost.property.scripts.lost.prompt.gd",
@@ -2225,23 +2401,31 @@
       "file.stories.curfew.audio.static.wav",
       "file.stories.curfew.audio.knock.wav"
     ],
-    "sha256": "918cf4e1f82ce1a98efae7d6df5ae14bbb3cc83a5a5fa1a3bca821e24e5ee0ec",
+    "sha256": "e2d086d8bc410c2d1420d77b9934a24b53322ffd881f216be36aebd24ff4de48",
     "functions": [
       "dress_adult",
       "build_relay",
       "signaling",
+      "play_fx",
+      "signal_solved",
       "signal_hit",
       "signal_miss",
+      "build_interior",
+      "stage_finale",
+      "interior_shot",
       "setup",
       "title",
       "update_word",
       "voice",
       "start",
+      "play_scene_sfx",
       "show_line",
       "frame_shot",
       "choose",
       "advance",
+      "_exit_tree",
       "stop",
+      "knock_pose",
       "_process"
     ]
   },
@@ -2251,7 +2435,7 @@
     "kind": "system",
     "status": "unverified",
     "deps": [],
-    "sha256": "319a35e57e0f8109fe722f4e5cceae9336356d8823e02c5feb8b9acb9540dc16",
+    "sha256": "a436dac864979cb888bd3f6af540cd3a9bddb113ee86b7395914d2f071fb2527",
     "functions": []
   },
   {
@@ -3869,7 +4053,7 @@
     "deps": [
       "file.stories.curfew.curfew.tscn"
     ],
-    "sha256": "d7e0e1041c6618a048402650b98e1ab6322a9690fe0305a6869cdaafc81ef9ac",
+    "sha256": "73e23a84e5e8500fb5cf0dbcb42dcd7f0048e2f138592247234b5dd8538db1b8",
     "functions": [
       "_initialize",
       "shot",
@@ -3936,7 +4120,7 @@
     "deps": [
       "file.stories.curfew.curfew.tscn"
     ],
-    "sha256": "6ff35b96b6c1a8339b47b42a6677bf2cb680eef0545470080525a49c858470bc",
+    "sha256": "69edff7275171294f50ade2bc02a818d3faf5f91af5d97f317db70b3e8eaedd7",
     "functions": [
       "_initialize",
       "key",
@@ -3998,7 +4182,7 @@
     "deps": [
       "file.stories.curfew.curfew.tscn"
     ],
-    "sha256": "07fa82607b95ee306b4751fd770cf0b72fbcafcce42c3fd99e265fb89e617d4e",
+    "sha256": "b0731e596e6677fbb30560eb4e082ac08849e1745a3415fc759dae18b8c1474e",
     "functions": [
       "_initialize",
       "walk",
@@ -4014,7 +4198,7 @@
     "deps": [
       "file.stories.curfew.curfew.tscn"
     ],
-    "sha256": "0d30b5d47e7fe53976e26fbca1bd2d5b20a8f48559e8ed1ee08966de4ba76262",
+    "sha256": "663ada9a390e25d90580b3b9908980cf6e2d1e34174d50c5feb54ff1e592645c",
     "functions": [
       "_initialize",
       "key",
@@ -4610,7 +4794,37 @@
     "status": "unverified"
   },
   {
-    "id": "caption.opening.2",
+    "id": "caption.trace.2",
+    "kind": "caption",
+    "label": "",
+    "text": "[ A phone rings under the waves. ]",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ]
+  },
+  {
+    "id": "caption.trace.4",
+    "kind": "caption",
+    "label": "",
+    "text": "[ Two quick knocks. Then one. ]",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ]
+  },
+  {
+    "id": "caption.trace.5",
+    "kind": "caption",
+    "label": "",
+    "text": "[ The relay clicks back. ]",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ]
+  },
+  {
+    "id": "caption.opening.4",
     "kind": "caption",
     "label": "NUMBER 12",
     "text": "[ Two quick knocks. Then one. ]",
@@ -4630,27 +4844,44 @@
     ]
   },
   {
-    "id": "caption.end0.0",
+    "id": "caption.race.4",
     "kind": "caption",
-    "label": "MY SIDE OF THE DOOR",
-    "text": "[ Two quick knocks. Then one. ]",
+    "label": "",
+    "text": "[ A bolt slides back. ]",
     "status": "unverified",
     "deps": [
       "file.stories.curfew.story.director.gd"
     ]
   },
   {
-    "id": "cue.archive.adam1",
-    "kind": "dialogue",
-    "text": "See that thing out in the bay? We call it the Bellkeeper.",
-    "speaker": "character.leo",
-    "audio": "file.stories.curfew.audio.adam1.wav",
+    "id": "caption.end0.2",
+    "kind": "caption",
+    "label": "",
+    "text": "[ The front door clicks. ]",
+    "status": "unverified",
     "deps": [
-      "file.stories.curfew.audio.adam.txt",
-      "character.leo",
-      "file.stories.curfew.audio.adam1.wav"
-    ],
-    "status": "unverified"
+      "file.stories.curfew.story.director.gd"
+    ]
+  },
+  {
+    "id": "caption.end2.1",
+    "kind": "caption",
+    "label": "",
+    "text": "[ The chain drops. ]",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ]
+  },
+  {
+    "id": "caption.entry.0",
+    "kind": "caption",
+    "label": "",
+    "text": "[ The kitchen door opens. ]",
+    "status": "unverified",
+    "deps": [
+      "file.stories.curfew.story.director.gd"
+    ]
   },
   {
     "id": "cue.curfew.narrator0",
@@ -4662,6 +4893,20 @@
       "file.stories.curfew.story.director.gd",
       "character.leo",
       "file.stories.curfew.audio.adam0.wav",
+      "file.stories.curfew.story.words.gd"
+    ],
+    "status": "unverified"
+  },
+  {
+    "id": "cue.curfew.narrator1",
+    "kind": "dialogue",
+    "text": "See that thing out in the bay? We call it the Bellkeeper.",
+    "speaker": "character.leo",
+    "audio": "file.stories.curfew.audio.adam1.wav",
+    "deps": [
+      "file.stories.curfew.story.director.gd",
+      "character.leo",
+      "file.stories.curfew.audio.adam1.wav",
       "file.stories.curfew.story.words.gd"
     ],
     "status": "unverified"

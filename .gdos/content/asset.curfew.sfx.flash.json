@@ -1,0 +1,15 @@
+[
+  {
+    "id": "asset.curfew.sfx.flash",
+    "kind": "asset",
+    "name": "stories/curfew/audio/sfx_flash.wav",
+    "status": "unverified",
+    "evidence": "",
+    "deps": [
+      "story.curfew"
+    ],
+    "file": "file.stories.curfew.audio.sfx.flash.wav",
+    "purpose": "Flashlight and kitchen signal switch click",
+    "origin": "Locally synthesized 32 kHz mono PCM via NumPy/SciPy"
+  }
+]

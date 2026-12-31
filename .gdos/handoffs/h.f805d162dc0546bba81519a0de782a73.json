@@ -1,0 +1,13 @@
+{
+  "id": "h.f805d162dc0546bba81519a0de782a73",
+  "task": "doorpivot",
+  "owner": "codex",
+  "branch": "main",
+  "state": "done",
+  "time": "2026-12-31T20:35:44.907374+00:00",
+  "progress": "Godot rooms and keeper tests passed. Rendered checkkeeper.png confirms separate title and caption lines.",
+  "next": "Retain hinge regression when updating architecture.",
+  "outputs": [
+    "file.shared.scripts.harbor.gd"
+  ]
+}

@@ -8,7 +8,7 @@ path="res://.godot/imported/Ribs.glb-f839d8ad6fc9a0932fd3acf44a7e7ccb.scn"
 
 [deps]
 
-source_file="res://harbor_kit/Ribs.glb"
+source_file="res://shared/assets/harbor_kit/Ribs.glb"
 dest_files=["res://.godot/imported/Ribs.glb-f839d8ad6fc9a0932fd3acf44a7e7ccb.scn"]
 
 [params]

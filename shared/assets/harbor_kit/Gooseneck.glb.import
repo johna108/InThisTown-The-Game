@@ -8,7 +8,7 @@ path="res://.godot/imported/Gooseneck.glb-3f1e59d7eb5fcade462098e26744f45f.scn"
 
 [deps]
 
-source_file="res://harbor_kit/Gooseneck.glb"
+source_file="res://shared/assets/harbor_kit/Gooseneck.glb"
 dest_files=["res://.godot/imported/Gooseneck.glb-3f1e59d7eb5fcade462098e26744f45f.scn"]
 
 [params]

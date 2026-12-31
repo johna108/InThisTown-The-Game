@@ -1,0 +1,13 @@
+{
+  "id": "h.5133ffd497954b3ea1cad63d530b548b",
+  "task": "curfewroute",
+  "owner": "codex",
+  "branch": "main",
+  "state": "done",
+  "time": "2026-12-31T20:35:56.688780+00:00",
+  "progress": "Godot 4.8 fixed 60 lab, curfew, rooms, keeper, story pass including natural shot timing simulation. Forward+ rendered keeper and story pass with five finale frames. Opening WASAPI voice/music .556/.024. No uninterrupted human listening or blind playtest.",
+  "next": "Human pacing and full listening review before release.",
+  "outputs": [
+    "story.curfew"
+  ]
+}

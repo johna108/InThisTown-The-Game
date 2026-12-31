@@ -48,6 +48,18 @@ func run() -> void:
 		if secret: game.interact()
 		await walk(0,-18)
 		await walk(0,-34)
+		if secret:
+			await walk(-3.45,-34)
+			await walk(-3.45,-35.74)
+			await shot("kitchen_path")
+			await walk(-3.45,-34)
+			await walk(0,-34)
+			for i in 180: await physics_frame
+			for person in game.residents:
+				if not person.done:
+					push_error("Resident blocked at "+str(person.position))
+					quit(1)
+					return
 		game.interact()
 		states.append(game.state)
 	game.begin()

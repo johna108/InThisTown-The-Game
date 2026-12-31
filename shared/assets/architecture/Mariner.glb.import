@@ -8,7 +8,7 @@ path="res://.godot/imported/Mariner.glb-dffc3533817a32d2848ab319876bf651.scn"
 
 [deps]
 
-source_file="res://architecture/Mariner.glb"
+source_file="res://shared/assets/architecture/Mariner.glb"
 dest_files=["res://.godot/imported/Mariner.glb-dffc3533817a32d2848ab319876bf651.scn"]
 
 [params]

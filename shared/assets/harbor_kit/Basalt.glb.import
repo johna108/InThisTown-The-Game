@@ -8,7 +8,7 @@ path="res://.godot/imported/Basalt.glb-2b1de62c5ad58d37fc4ff8156e75a1a2.scn"
 
 [deps]
 
-source_file="res://harbor_kit/Basalt.glb"
+source_file="res://shared/assets/harbor_kit/Basalt.glb"
 dest_files=["res://.godot/imported/Basalt.glb-2b1de62c5ad58d37fc4ff8156e75a1a2.scn"]
 
 [params]

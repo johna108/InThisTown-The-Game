@@ -1,0 +1,15 @@
+[
+  {
+    "id": "asset.curfew.sfx.shutter",
+    "kind": "asset",
+    "name": "stories/curfew/audio/sfx_shutter.wav",
+    "status": "unverified",
+    "evidence": "",
+    "deps": [
+      "story.curfew"
+    ],
+    "file": "file.stories.curfew.audio.sfx.shutter.wav",
+    "purpose": "Distant street window shutter closing thud",
+    "origin": "Locally synthesized 32 kHz mono PCM via NumPy/SciPy"
+  }
+]

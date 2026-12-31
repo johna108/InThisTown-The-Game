@@ -34,10 +34,15 @@ func waterfront() -> void:
 	sign_at(Vector3(0,.8,-35.24),"12",.0032)
 	wall(Vector3(0,.6,-35.5),Vector3(3,1.2,.19))
 	light(Vector3(0,1.85,-34.85),3.5,5)
-	for j in 27:
-		b(-1.7-j*.28,.55,-35.5,.17,1.1,.13,CREAM)
-	b(-5.34,.78,-35.51,7.52,.12,.15,CREAM)
-	wall(Vector3(-5.34,.51,-35.5),Vector3(7.52,1.04,.18))
+	# Keep the kitchen path clear between the two runs of fence.
+	for span:Vector2 in [Vector2(-9.1,-4.52),Vector2(-2.38,-1.58)]:
+		var width := span.y-span.x
+		var center := (span.x+span.y)*.5
+		var count := ceili(width/.28)
+		for j in count:
+			b(span.x+(j+.5)*width/count,.55,-35.5,.17,1.1,.13,CREAM)
+		b(center,.78,-35.51,width,.12,.15,CREAM)
+		wall(Vector3(center,.51,-35.5),Vector3(width,1.04,.18))
 	for i in 38:
 		var x := rng.randf_range(-56,58)
 		var z := rng.randf_range(-82,-47)

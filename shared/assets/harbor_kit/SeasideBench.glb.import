@@ -8,7 +8,7 @@ path="res://.godot/imported/SeasideBench.glb-3059e6f144c05173e2f8d122c163dd49.sc
 
 [deps]
 
-source_file="res://harbor_kit/SeasideBench.glb"
+source_file="res://shared/assets/harbor_kit/SeasideBench.glb"
 dest_files=["res://.godot/imported/SeasideBench.glb-3059e6f144c05173e2f8d122c163dd49.scn"]
 
 [params]

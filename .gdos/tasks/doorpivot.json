@@ -1,0 +1,17 @@
+{
+  "id": "doorpivot",
+  "title": "Correct harbor door hinge and collider",
+  "scope": [
+    "shared/scripts/harbor.gd",
+    "tests/test_rooms.gd",
+    "tests/test_keeper.gd"
+  ],
+  "deps": [],
+  "state": "done",
+  "owner": "",
+  "progress": "Godot rooms and keeper tests passed. Rendered checkkeeper.png confirms separate title and caption lines.",
+  "outputs": [
+    "file.shared.scripts.harbor.gd"
+  ],
+  "acceptance": "Door swings at hinge edge and Vale name clears captions"
+}

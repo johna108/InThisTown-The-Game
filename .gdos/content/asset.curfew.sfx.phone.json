@@ -1,0 +1,15 @@
+[
+  {
+    "id": "asset.curfew.sfx.phone",
+    "kind": "asset",
+    "name": "stories/curfew/audio/sfx_phone.wav",
+    "status": "unverified",
+    "evidence": "",
+    "deps": [
+      "story.curfew"
+    ],
+    "file": "file.stories.curfew.audio.sfx.phone.wav",
+    "purpose": "Nocturnal telephone ring pulse and pickup click",
+    "origin": "Locally synthesized 32 kHz mono PCM via NumPy/SciPy"
+  }
+]

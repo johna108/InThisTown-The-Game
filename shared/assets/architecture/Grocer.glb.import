@@ -8,7 +8,7 @@ path="res://.godot/imported/Grocer.glb-a5bc1aa35cf682419a34903caec374f5.scn"
 
 [deps]
 
-source_file="res://architecture/Grocer.glb"
+source_file="res://shared/assets/architecture/Grocer.glb"
 dest_files=["res://.godot/imported/Grocer.glb-a5bc1aa35cf682419a34903caec374f5.scn"]
 
 [params]

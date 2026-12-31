@@ -1,0 +1,13 @@
+[
+  {
+    "id": "asset.shared.menu_backdrop",
+    "kind": "asset",
+    "name": "shared/art/menu_backdrop.png",
+    "status": "unverified",
+    "evidence": "",
+    "deps": [],
+    "file": "file.shared.art.menu.backdrop.png",
+    "purpose": "Stylized blocky Harbor Street Dusk main menu backdrop (Option 5)",
+    "origin": "Generated stylized Harbor Street Dusk illustration resized to 1280x720 PNG"
+  }
+]

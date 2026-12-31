@@ -8,7 +8,7 @@ path="res://.godot/imported/Juniper.glb-3fe8dd6cb1e1d0b0a34aa6f8e59a786a.scn"
 
 [deps]
 
-source_file="res://architecture/Juniper.glb"
+source_file="res://shared/assets/architecture/Juniper.glb"
 dest_files=["res://.godot/imported/Juniper.glb-3fe8dd6cb1e1d0b0a34aa6f8e59a786a.scn"]
 
 [params]

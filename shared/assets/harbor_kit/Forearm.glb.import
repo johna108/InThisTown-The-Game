@@ -8,7 +8,7 @@ path="res://.godot/imported/Forearm.glb-bde18fdee61386f8634611f9b9642e1e.scn"
 
 [deps]
 
-source_file="res://harbor_kit/Forearm.glb"
+source_file="res://shared/assets/harbor_kit/Forearm.glb"
 dest_files=["res://.godot/imported/Forearm.glb-bde18fdee61386f8634611f9b9642e1e.scn"]
 
 [params]

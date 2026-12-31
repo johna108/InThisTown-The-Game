@@ -21,6 +21,8 @@ func run() -> void:
 	for i in 12: await physics_frame
 	var valid:bool = game.left==before and game.dialogue.current=="start"
 	valid = valid and game.action.visible and game.action.parts.has("1")
+	valid = valid and game.speech.vertical_alignment==VERTICAL_ALIGNMENT_TOP
+	valid = valid and game.director.shop_word.position.y>=game.speech.get_theme_stylebox("normal").content_margin_top+36
 	key(KEY_1)
 	valid = valid and game.dialogue.current=="route"
 	key(KEY_1)

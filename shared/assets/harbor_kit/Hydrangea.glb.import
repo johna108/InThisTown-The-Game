@@ -8,7 +8,7 @@ path="res://.godot/imported/Hydrangea.glb-68fc044d9476924216897f9c6553b85c.scn"
 
 [deps]
 
-source_file="res://harbor_kit/Hydrangea.glb"
+source_file="res://shared/assets/harbor_kit/Hydrangea.glb"
 dest_files=["res://.godot/imported/Hydrangea.glb-68fc044d9476924216897f9c6553b85c.scn"]
 
 [params]

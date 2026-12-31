@@ -8,7 +8,7 @@ path="res://.godot/imported/Saltbox.glb-ed450232b0e7c0aa51908b911e2ed111.scn"
 
 [deps]
 
-source_file="res://architecture/Saltbox.glb"
+source_file="res://shared/assets/architecture/Saltbox.glb"
 dest_files=["res://.godot/imported/Saltbox.glb-ed450232b0e7c0aa51908b911e2ed111.scn"]
 
 [params]

@@ -8,7 +8,7 @@ path="res://.godot/imported/Bell.glb-ec97a0206a00448a66d9ce3ea3f24a61.scn"
 
 [deps]
 
-source_file="res://harbor_kit/Bell.glb"
+source_file="res://shared/assets/harbor_kit/Bell.glb"
 dest_files=["res://.godot/imported/Bell.glb-ec97a0206a00448a66d9ce3ea3f24a61.scn"]
 
 [params]

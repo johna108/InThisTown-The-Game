@@ -1,0 +1,18 @@
+{
+  "id": "curfewroute",
+  "title": "Curfew mystery and neighborhood",
+  "scope": [
+    "stories/curfew",
+    "tests/test_curfew.gd",
+    "tests/test_story.gd",
+    "AGENTS.md"
+  ],
+  "deps": [],
+  "state": "done",
+  "owner": "",
+  "progress": "Godot 4.8 fixed 60 lab, curfew, rooms, keeper, story pass including natural shot timing simulation. Forward+ rendered keeper and story pass with five finale frames. Opening WASAPI voice/music .556/.024. No uninterrupted human listening or blind playtest.",
+  "outputs": [
+    "story.curfew"
+  ],
+  "acceptance": "Clarify double, extend playable mystery, check boundaries and routes"
+}

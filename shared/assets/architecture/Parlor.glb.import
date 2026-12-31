@@ -8,7 +8,7 @@ path="res://.godot/imported/Parlor.glb-540786706b1cae55d50553f0885f0098.scn"
 
 [deps]
 
-source_file="res://architecture/Parlor.glb"
+source_file="res://shared/assets/architecture/Parlor.glb"
 dest_files=["res://.godot/imported/Parlor.glb-540786706b1cae55d50553f0885f0098.scn"]
 
 [params]

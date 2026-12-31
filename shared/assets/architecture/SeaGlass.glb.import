@@ -8,7 +8,7 @@ path="res://.godot/imported/SeaGlass.glb-f354cd68ab953d55f54181296f64150b.scn"
 
 [deps]
 
-source_file="res://architecture/SeaGlass.glb"
+source_file="res://shared/assets/architecture/SeaGlass.glb"
 dest_files=["res://.godot/imported/SeaGlass.glb-f354cd68ab953d55f54181296f64150b.scn"]
 
 [params]

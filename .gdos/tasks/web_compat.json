@@ -1,0 +1,15 @@
+{
+  "id": "web_compat",
+  "title": "Guard Forward+-only environment effects for WebGL2 compatibility",
+  "scope": [
+    "shared/scripts/harbor.gd"
+  ],
+  "deps": [],
+  "state": "done",
+  "owner": "",
+  "progress": "Guarded Forward+-only FogVolume, volumetric fog, SSR, and SSAO in shared/scripts/harbor.gd when not on forward_plus. Verified test_curfew.gd passes cleanly in gl_compatibility with zero errors.",
+  "outputs": [
+    "file.shared.scripts.harbor.gd"
+  ],
+  "acceptance": "Guard FogVolume, volumetric fog, SSR, and SSAO on non-Forward+ renderers so WebGL2 exports run cleanly without shader errors."
+}

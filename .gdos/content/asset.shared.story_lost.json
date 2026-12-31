@@ -1,0 +1,15 @@
+[
+  {
+    "id": "asset.shared.story_lost",
+    "kind": "asset",
+    "name": "shared/art/story_lost.png",
+    "status": "unverified",
+    "evidence": "",
+    "deps": [
+      "story.lost"
+    ],
+    "file": "file.shared.art.story.lost.png",
+    "purpose": "Lost Property story select character key art",
+    "origin": "Generated stylized blocky 3D diorama resized to 1280x720 PNG"
+  }
+]

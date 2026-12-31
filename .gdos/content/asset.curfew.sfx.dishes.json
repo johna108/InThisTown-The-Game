@@ -1,0 +1,15 @@
+[
+  {
+    "id": "asset.curfew.sfx.dishes",
+    "kind": "asset",
+    "name": "stories/curfew/audio/sfx_dishes.wav",
+    "status": "unverified",
+    "evidence": "",
+    "deps": [
+      "story.curfew"
+    ],
+    "file": "file.stories.curfew.audio.sfx.dishes.wav",
+    "purpose": "Ceramic bowls set down on kitchen table in end3",
+    "origin": "Locally synthesized 32 kHz mono PCM via NumPy/SciPy"
+  }
+]

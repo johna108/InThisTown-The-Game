@@ -1,0 +1,15 @@
+[
+  {
+    "id": "asset.shared.story_curfew",
+    "kind": "asset",
+    "name": "shared/art/story_curfew.png",
+    "status": "unverified",
+    "evidence": "",
+    "deps": [
+      "story.curfew"
+    ],
+    "file": "file.shared.art.story.curfew.png",
+    "purpose": "The Curfew story select character key art",
+    "origin": "Generated stylized blocky 3D diorama resized to 1280x720 PNG"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "id": "menuart",
+  "title": "Create and wire new main menu artwork",
+  "scope": [
+    "shared/art",
+    "shared/scripts/town_menu.gd",
+    ".gdos/MEMORY.md"
+  ],
+  "deps": [],
+  "state": "done",
+  "owner": "",
+  "progress": "Generated stylized low-poly 16:9 coastal twilight backdrop (shared/art/menu_backdrop.png, 1280x720), integrated into shared/scripts/town_menu.gd with a left readability scrim and text outlines, visually verified rendered home and story menus in Godot Forward+, and passed strict GDOS, 9 fixed-step Godot tests, and test_workspace.py.",
+  "outputs": [
+    "asset.shared.menu_backdrop",
+    "file.shared.scripts.town.menu.gd"
+  ],
+  "acceptance": "Generate stylized blocky In This Town menu backdrop matching the game aesthetic, integrate into town_menu.gd with clean button/text contrast, and verify headless and rendered menu."
+}

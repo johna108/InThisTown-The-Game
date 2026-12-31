@@ -8,7 +8,7 @@ path="res://.godot/imported/Beacon.glb-dc7ff1ea08ab3961b32a0e5cc4f572fe.scn"
 
 [deps]
 
-source_file="res://harbor_kit/Beacon.glb"
+source_file="res://shared/assets/harbor_kit/Beacon.glb"
 dest_files=["res://.godot/imported/Beacon.glb-dc7ff1ea08ab3961b32a0e5cc4f572fe.scn"]
 
 [params]

@@ -1,0 +1,21 @@
+{
+  "id": "menu_blocky",
+  "title": "Apply Option 5 Blocky Diorama menu art and UI styling",
+  "scope": [
+    "shared/art",
+    "shared/scripts/town_menu.gd",
+    ".gdos/content/asset.shared.menu_backdrop.json",
+    ".gdos/MEMORY.md"
+  ],
+  "deps": [
+    "menuart"
+  ],
+  "state": "done",
+  "owner": "",
+  "progress": "Replaced menu_backdrop.png with Harbor Street Dusk 1280x720 art, restyled town_menu.gd with Option 5 Blocky Diorama title lockup and 3D-beveled key-block buttons across home, stories, and options pages, visually verified all three rendered pages in Godot Forward+, and passed strict GDOS, 9 fixed-step Godot tests, and test_workspace.py.",
+  "outputs": [
+    "asset.shared.menu_backdrop",
+    "file.shared.scripts.town.menu.gd"
+  ],
+  "acceptance": "Replace backdrop with Harbor Street Dusk art, restyle town_menu.gd with Option 5 chunky outlined title and 3D-beveled key-block buttons across home, stories and options pages, visually verify rendered pages and pass strict GDOS and Godot checks."
+}

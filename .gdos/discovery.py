@@ -329,7 +329,7 @@ def scan(errors, gaps):
             s
             for s in dirs
             if (not s.startswith(".") or s == ".agents")
-            and s not in ("logs", "venv", "node_modules", "__pycache__")
+            and s not in ("logs", "venv", "node_modules", "__pycache__", "build")
         ]
         candidates.extend(
             Path(parent) / n

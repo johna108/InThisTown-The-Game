@@ -1,0 +1,23 @@
+{
+  "id": "h.ff7be6474780415ba91443dca396a282",
+  "task": "curfewsfx",
+  "owner": "antigravity",
+  "branch": "main",
+  "state": "done",
+  "time": "2026-12-31T13:16:23.675345+00:00",
+  "progress": "Synthesized 10 32 kHz mono SFX WAVs for The Curfew, wired them with shared timber.wav across curfew.gd and story_director.gd, updated AGENTS.md and MEMORY.md, and verified strict GDOS, 9 headless fixed-step tests, test_workspace.py, test_story_mix.gd, test_mix.gd, and WASAPI capture for all 11 SFX cues.",
+  "next": "Playtest The Curfew on speakers/headphones to evaluate SFX balance against Numbers and ElevenLabs dialogue, and push changes when approved.",
+  "outputs": [
+    "asset.curfew.sfx.dishes",
+    "asset.curfew.sfx.dread",
+    "asset.curfew.sfx.flash",
+    "asset.curfew.sfx.phone",
+    "asset.curfew.sfx.shutter",
+    "asset.curfew.sfx.signal_ok",
+    "asset.curfew.sfx.tape",
+    "asset.curfew.sfx.tune_lock",
+    "asset.curfew.sfx.tune_tick",
+    "asset.curfew.sfx.wire",
+    "story.curfew"
+  ]
+}

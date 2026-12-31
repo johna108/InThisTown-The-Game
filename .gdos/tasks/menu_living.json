@@ -1,0 +1,23 @@
+{
+  "id": "menu_living",
+  "title": "Add animated story-select showcase with per-story character art and transitions",
+  "scope": [
+    "shared/art",
+    "shared/scripts/town_menu.gd",
+    ".gdos/MEMORY.md"
+  ],
+  "deps": [
+    "menu_blocky"
+  ],
+  "state": "done",
+  "owner": "",
+  "progress": "Added matching blocky 3D character key art for The Curfew, Night Watch, Lost Property, and Thursday Jars in shared/art/, upgraded shared/scripts/town_menu.gd with crossfade + Ken Burns backdrop drift, staggered page/button transitions, per-story accent colors, and ambient motes, visually verified live renders in Godot Forward+, and passed strict GDOS, 9 fixed-step Godot tests, and test_workspace.py.",
+  "outputs": [
+    "asset.shared.story_curfew",
+    "asset.shared.story_jars",
+    "asset.shared.story_lost",
+    "asset.shared.story_watch",
+    "file.shared.scripts.town.menu.gd"
+  ],
+  "acceptance": "Add matching blocky 3D key art for all four stories, smoothly transition from Home into Story Select and across stories with Ken Burns drift, staggered button animations, and per-story ambient particles, verify rendered frames in Godot Forward+ and pass strict GDOS and Godot checks."
+}

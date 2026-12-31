@@ -1,0 +1,15 @@
+[
+  {
+    "id": "asset.curfew.sfx.tape",
+    "kind": "asset",
+    "name": "stories/curfew/audio/sfx_tape.wav",
+    "status": "unverified",
+    "evidence": "",
+    "deps": [
+      "story.curfew"
+    ],
+    "file": "file.stories.curfew.audio.sfx.tape.wav",
+    "purpose": "Cassette deck snap and tape spool engage",
+    "origin": "Locally synthesized 32 kHz mono PCM via NumPy/SciPy"
+  }
+]

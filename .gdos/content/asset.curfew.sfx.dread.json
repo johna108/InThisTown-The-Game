@@ -1,0 +1,15 @@
+[
+  {
+    "id": "asset.curfew.sfx.dread",
+    "kind": "asset",
+    "name": "stories/curfew/audio/sfx_dread.wav",
+    "status": "unverified",
+    "evidence": "",
+    "deps": [
+      "story.curfew"
+    ],
+    "file": "file.stories.curfew.audio.sfx.dread.wav",
+    "purpose": "Low coastal dread swell for copy arrival and endings",
+    "origin": "Locally synthesized 32 kHz mono PCM via NumPy/SciPy"
+  }
+]

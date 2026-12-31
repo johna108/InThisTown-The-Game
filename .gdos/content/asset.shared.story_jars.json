@@ -1,0 +1,15 @@
+[
+  {
+    "id": "asset.shared.story_jars",
+    "kind": "asset",
+    "name": "shared/art/story_jars.png",
+    "status": "unverified",
+    "evidence": "",
+    "deps": [
+      "story.jars"
+    ],
+    "file": "file.shared.art.story.jars.png",
+    "purpose": "Thursday Jars story select character key art",
+    "origin": "Generated stylized blocky 3D diorama resized to 1280x720 PNG"
+  }
+]

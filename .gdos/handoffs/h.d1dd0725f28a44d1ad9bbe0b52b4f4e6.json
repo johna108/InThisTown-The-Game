@@ -1,0 +1,14 @@
+{
+  "id": "h.d1dd0725f28a44d1ad9bbe0b52b4f4e6",
+  "task": "menu_blocky",
+  "owner": "antigravity",
+  "branch": "main",
+  "state": "done",
+  "time": "2026-12-31T13:34:05.703646+00:00",
+  "progress": "Replaced menu_backdrop.png with Harbor Street Dusk 1280x720 art, restyled town_menu.gd with Option 5 Blocky Diorama title lockup and 3D-beveled key-block buttons across home, stories, and options pages, visually verified all three rendered pages in Godot Forward+, and passed strict GDOS, 9 fixed-step Godot tests, and test_workspace.py.",
+  "next": "Playtest the main menu in-game and push local changes when approved.",
+  "outputs": [
+    "asset.shared.menu_backdrop",
+    "file.shared.scripts.town.menu.gd"
+  ]
+}

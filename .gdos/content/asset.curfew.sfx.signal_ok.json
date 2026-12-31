@@ -1,0 +1,15 @@
+[
+  {
+    "id": "asset.curfew.sfx.signal_ok",
+    "kind": "asset",
+    "name": "stories/curfew/audio/sfx_signal_ok.wav",
+    "status": "unverified",
+    "evidence": "",
+    "deps": [
+      "story.curfew"
+    ],
+    "file": "file.stories.curfew.audio.sfx.signal.ok.wav",
+    "purpose": "Three-note confirmation chime for completed light signal",
+    "origin": "Locally synthesized 32 kHz mono PCM via NumPy/SciPy"
+  }
+]

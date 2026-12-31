@@ -8,7 +8,7 @@ path="res://.godot/imported/Shin.glb-b662a1edc2900c5daa7099b28ab0d730.scn"
 
 [deps]
 
-source_file="res://harbor_kit/Shin.glb"
+source_file="res://shared/assets/harbor_kit/Shin.glb"
 dest_files=["res://.godot/imported/Shin.glb-b662a1edc2900c5daa7099b28ab0d730.scn"]
 
 [params]

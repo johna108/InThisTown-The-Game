@@ -8,7 +8,7 @@ path="res://.godot/imported/Pickets.glb-48b595cd01b313eae66e23e138f43f7e.scn"
 
 [deps]
 
-source_file="res://harbor_kit/Pickets.glb"
+source_file="res://shared/assets/harbor_kit/Pickets.glb"
 dest_files=["res://.godot/imported/Pickets.glb-48b595cd01b313eae66e23e138f43f7e.scn"]
 
 [params]

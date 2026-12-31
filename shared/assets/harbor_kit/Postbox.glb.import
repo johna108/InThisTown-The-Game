@@ -8,7 +8,7 @@ path="res://.godot/imported/Postbox.glb-07f9b0a28d1f0f0bf00f95f4963695be.scn"
 
 [deps]
 
-source_file="res://harbor_kit/Postbox.glb"
+source_file="res://shared/assets/harbor_kit/Postbox.glb"
 dest_files=["res://.godot/imported/Postbox.glb-07f9b0a28d1f0f0bf00f95f4963695be.scn"]
 
 [params]
